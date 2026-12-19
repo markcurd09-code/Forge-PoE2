@@ -1,0 +1,542 @@
+﻿Support	Sample ability	Compatibility	F8 changed sample	Passive changed sample ID	Mechanic
+Abiding Hex	Enfeeble	Approximate	Yes	22710	Spend power charge for longer curses
+Abundant Remnants I	Grim Feast	Approximate	No	42339	Extra remnants
+Abundant Remnants II	Grim Feast	Approximate	No	42339	Extra remnants
+Accelerated Growth	Repulsion	Approximate	Yes	36737	Bloom explosion on overgrowth
+Acrimony	Contagion	Approximate	Yes	-	Non-ailment damage and reduced enemy regeneration
+Acute Affliction	Blade Conduit	Listed	Yes	-	Non-ailment effects up to one second
+Adhesive Grenades I	Explosive Grenade	Approximate	No	-	Grenades stop on landing
+Adhesive Grenades II	Explosive Grenade	Approximate	Yes	2200	More damage after sitting still
+Admixture	Charged Slash	Listed	Yes	3896	Cross-ailment payoff
+Advancing Storm	Mana Tempest	Approximate	No	-	Storm starts at caster and moves
+Aftershock I	Earthquake	Approximate	Yes	13937	Chance of another slam impact
+Aftershock II	Earthquake	Approximate	Yes	13937	Chance of another slam impact
+Ahn's Citadel	Contagion	Approximate	No	-	Creation along fissure
+Ailith's Chimes	Contagion	Approximate	No	65204	Conditional power charge
+Alignment I	Escape Shot	Approximate	Yes	2200	Match indicated bow direction
+Alignment II	Escape Shot	Approximate	Yes	2200	Match indicated bow direction
+Alignment III	Escape Shot	Approximate	Yes	2200	Match indicated bow direction
+Amanamu's Tithe	Charged Slash	Listed	No	20467	Abyss modifier on cull
+Ambrosia I	Charged Slash	Listed	Yes	16329	Spend mana flask charges for lightning
+Ambrosia II	Charged Slash	Listed	Yes	16329	Spend mana flask charges for lightning
+Ammo Conservation I	Explosive Shot	Approximate	No	3995	Chance to conserve bolt and reduce reload pressure
+Ammo Conservation II	Explosive Shot	Approximate	No	3995	Chance to conserve bolt and reduce reload pressure
+Amplification	Charged Slash	Listed	No	14724	Greater shock effect
+Ancestral Advantage	Bloodied Blade	Listed	Yes	589	Boost next strike or slam
+Ancestral Call I	Charged Slash	Listed	Yes	589	Periodic ancestral boost
+Ancestral Call II	Charged Slash	Listed	Yes	589	Periodic ancestral boost
+Ancestral Crescendo	Engage	Approximate	Yes	589	Boost final strike
+Ancestral Inferno	Fireball	Listed	Yes	290	Periodic ancestral boost
+Arakaali's Lust	Charged Slash	Listed	Yes	2134	Scales with poison stacks
+Arbiter's Ignition	Fireball	Listed	Yes	15522	Ignite grants Archon
+Arbiter's Reach	Raging Spirits	Approximate	Yes	-	Periodic guard for allies
+Arcane Surge	Fireball	Listed	Yes	16466	Surge after spending mana
+Arjun's Medal	Explosive Shot	Approximate	No	3995	Load ammunition on kill
+Armour Break II	Charged Slash	Listed	Yes	8260	Physical break can grant endurance
+Armour Break III	Charged Slash	Listed	Yes	8260	Physical break can grant endurance
+Armour Explosion	Charged Slash	Listed	Yes	290	Explosion on full break
+Armour Implosion	Charged Slash	Listed	Yes	35739	Implosion requires external full break
+Astral Projection	Blade Conduit	Listed	No	-	Centre skill on target
+Atalui's Bloodletting	Charged Slash	Listed	Yes	13311	Pay some life for extra physical
+Atmospheric Mana	Grim Feast	Approximate	Yes	-	Low mana casting window
+Atziri's Allure	Enfeeble	Approximate	No	-	Bypass curse limit and reflect curse
+Atziri's Call	-	Disabled	-	-	Unused record
+Atziri's Communion	Skeletal Sniper	Approximate	Yes	13311	Reserve life instead of spirit
+Atziri's Impatience	Blade Conduit	Listed	Yes	12451	Faster cooldowns drain resources
+Auto Reload	Explosive Shot	Approximate	Yes	22976	Reload on heavy stun
+Barbs I	Charged Slash	Listed	Yes	-	Add thorns to hits
+Barbs II	Charged Slash	Listed	Yes	-	Add thorns to hits
+Barbs III	Charged Slash	Listed	Yes	-	Apply thorns twice
+Battershout	Bloodhound's Mark	Approximate	Yes	976	Consume full break for explosion
+Beguiling Shades	Contagion	Approximate	No	19206	Sacrifice a shade to avoid detection
+Behead I	Charged Slash	Listed	No	-	Steal one rare modifier on kill
+Behead II	Charged Slash	Listed	No	-	Steal two rare modifiers on kill
+Bhatair's Vengeance	Charged Slash	Listed	Yes	19751	Freeze grants cold infusion
+Bidding I	Skeletal Sniper	Approximate	Yes	95	Stronger and more frequent commands
+Bidding II	Skeletal Sniper	Approximate	Yes	95	Stronger and more frequent commands
+Biting Frost I	Charged Slash	Listed	Yes	2200	Consume freeze for damage
+Biting Frost II	Charged Slash	Listed	Yes	2200	Consume freeze and leave chill
+Blazing Critical	Charged Slash	Listed	Yes	630	Critical hits imbue attacks
+Blindside	Charged Slash	Listed	Yes	42347	Crit payoff requires external blind
+Blood Reave	Charged Slash	Listed	Yes	3896	Kill externally bleeding foe for Blood-Soaked
+Bloodlust	Charged Slash	Listed	Yes	3896	Damage against externally bleeding foes
+Bloodthirst	Charged Slash	Listed	Yes	315	Rage on hit against bleeding
+Bone Shrapnel	Charged Slash	Listed	Yes	18470	Pinned kill explodes for target life
+Boundless Energy I	Barrier Invocation	Approximate	No	8522	Faster meta energy
+Boundless Energy II	Barrier Invocation	Approximate	No	8522	Faster meta energy
+Bounty	Charged Slash	Listed	Yes	16329	Charges on kill
+Bounty II	Charged Slash	Listed	Yes	16329	Charges on kill
+Brambleslam	Arcane Parry	Approximate	Yes	36737	Trigger damaging brambles
+Branching Fissures I	Contagion	Approximate	Yes	17711	Extra narrower branches
+Branching Fissures II	Contagion	Approximate	Yes	17711	Extra narrower branches
+Breachlord's Amalgam	Charged Slash	Listed	Yes	12451	Return with pierce and new cooldown
+Breachlord's Rift	Trinity	Approximate	Yes	19751	Break and expose after control
+Break Endurance	Charged Slash	Listed	No	8260	Full break can grant endurance
+Break Posture	Charged Slash	Listed	No	8260	Daze on full break
+Breaking Pin	Charged Slash	Listed	No	18470	Hits break pinned enemies
+Brittle Armour	Charged Slash	Listed	Yes	19751	Physical payoff against frozen enemies
+Brutus' Brain	Skeletal Sniper	Approximate	Yes	95	Minions neither take nor deal damage
+Burgeon I	Bloodied Blade	Listed	Yes	2200	Scale with channel time
+Burgeon II	Bloodied Blade	Listed	Yes	2200	Scale with channel time
+Burning Inscription	Poison Trap	Approximate	Yes	15522	Expiry creates mana-scaled burning ground
+Burst Nova	Charged Slash	Listed	Yes	12451	Circular extra shots with cooldown and lower damage
+Bursting Plague	Charged Slash	Listed	Yes	2134	Poison builds plague for death burst
+Cadence	Charged Slash	Listed	Yes	97	Speed ramps with lockout risk
+Calculated Traps	Freezing Trap	Approximate	No	-	Manual trap detonation
+Caltrops	Trail of Caltrops	Approximate	Yes	4313	Spear endpoints drop caltrops
+Cannibalism I	Grim Feast	Approximate	Yes	15374	Life on kill
+Cannibalism II	Grim Feast	Approximate	Yes	15374	Life on kill
+Catalysing Elements	Explosive Transmutation	Approximate	Yes	290	Discharge from allied ground boost
+Catha's Brilliance	Skeletal Sniper	Approximate	Yes	1218	Companion life scales nearby burns
+Chain Reaction	Freezing Trap	Approximate	No	8644	Sequential ambush payoff
+Chaotic Freeze	Contagion	Approximate	Yes	19751	Chaos hits build freeze during debuff
+Charge Inhibitor	Charged Slash	Listed	Yes	65204	Keep charges for damage
+Charge Profusion I	Contagion	Approximate	No	65204	Chance of extra charges
+Charge Profusion II	Contagion	Approximate	No	65204	Chance of extra charges
+Charged Mark	Bloodhound's Mark	Approximate	No	14724	Activated mark leaves shocked ground
+Charged Shots I	Escape Shot	Approximate	Yes	14324	Refund mana every third shot
+Charged Shots II	Escape Shot	Approximate	Yes	3544	Extra lightning every third shot
+Charged Sparks	Spark [Unique items variant]	Approximate	Yes	65204	Power gain primes sparks
+Cirel's Cultivation	Ancestral Warrior Totem	Approximate	No	8538	Single enhanced totem
+Clarity I	Grim Feast	Approximate	Yes	-	Increase mana regeneration
+Clarity II	Grim Feast	Approximate	Yes	-	Increase mana regeneration
+Clash	Charged Slash	Listed	Yes	589	Life percentage comparison
+Cleaving Stance	Bloodied Blade	Listed	Yes	5077	Wider while readied
+Close Combat I	Charged Slash	Listed	Yes	2200	Proximity damage
+Close Combat II	Charged Slash	Listed	Yes	2200	Proximity damage
+Cloud Of Vipers	Repulsion	Approximate	Yes	26772	Periodic viper bites
+Cold Inhibitor	Fireball	Listed	Yes	290	Retain cold infusion for damage
+Combo Finisher I	Bloodied Blade	Listed	Yes	589	Require combo for finisher
+Combo Finisher II	Bloodied Blade	Listed	Yes	589	Require combo for finisher
+Combustion	Charged Slash	Listed	Yes	15522	Ignited kills imbue attacks
+Commandment	Kelari's Malediction	Approximate	Yes	12451	Faster minion commands
+Commiserate	Charged Slash	Listed	Yes	2134	Conditional ailment potency
+Compound Fracture	Charged Slash	Listed	Yes	3896	Heavy stun enables aggravation
+Conceal	Contagion	Approximate	No	20445	Gain darkness
+Concoct I	Charged Slash	Listed	Yes	16329	Life flask charges empower bleed
+Concoct II	Charged Slash	Listed	Yes	16329	Life flask charges empower bleed
+Concussive Runes	Charged Slash	Listed	Yes	22976	Spend ward on heavy stun shockwave
+Concussive Spells	Fireball	Listed	Yes	630	Physical spell crits daze
+Considered Casting	Fireball	Listed	Yes	1755	Spell damage for slower casts
+Controlled Hazard	Freezing Trap	Approximate	No	-	Three second hazard arming delay
+Cool Headed	Grim Feast	Approximate	No	-	Shorter incoming ignites
+Corpse Conservation	Detonate Dead	Approximate	No	30539	Chance to preserve corpses
+Corrosion	Charged Slash	Listed	No	2134	Poison breaks armour
+Corrupting Cry I	Contagion	Approximate	Yes	976	Warcry applies corrupted blood
+Corrupting Cry II	Contagion	Approximate	Yes	976	Warcry applies corrupted blood
+Coursing Current	Charged Slash	Listed	Yes	14724	Shock or electrocute triggers current
+Crackling Barrier	Bloodied Blade	Listed	Yes	62185	Maximum mana grants lightning thorns
+Crater	Molten Forge	Approximate	Yes	36737	Crater on landing
+Crazed Minions	Skeletal Sniper	Approximate	Yes	95	Recently revived minions
+Creeping Chill	Ice-Tipped Arrows	Approximate	Yes	65204	Consume power for chilled ground
+Crescendo I	Engage	Approximate	Yes	589	Repeat final strike
+Crescendo II	Engage	Approximate	Yes	589	Repeat finisher and speed earlier attacks
+Crystalline Shards	Contagion	Approximate	No	3418	Crystal explosions impale
+Culmination I	Bloodied Blade	Listed	Yes	7888	Other attacks build combo spent on use
+Culmination II	Bloodied Blade	Listed	Yes	7888	Other attacks build combo spent on use
+Cursed Ground	Enfeeble	Approximate	Yes	33137	Curse within ground zone
+Danse Macabre	Skeletal Sniper	Approximate	Yes	95	Target another skeleton if available
+Daresso's Passion	War Banner	Approximate	No	8107	Lower glory requirement
+Dark Torture	Charged Slash	Listed	No	20445	Spend darkness to attack from stealth
+Darktongue's Reproach	Charged Slash	Listed	Yes	18470	Trigger Bone Spire against externally pinned foes
+Dauntless	Charged Slash	Listed	Yes	2200	Requires standing still to ramp damage
+Deadly Herald	Herald of Ice	Approximate	Yes	2200	Herald damage
+Deadly Resolve	Bloodied Blade	Listed	Yes	589	Stored channel stages retaliate
+Deatheater	Contagion	Approximate	Yes	15374	Consume corpses on stealth
+Deathmarch	Skeletal Sniper	Approximate	Yes	1218	Heal allied minions on death
+Decay	Contagion	Approximate	Yes	2200	More decay at lower damage
+Decaying Hex	Despair	Approximate	Yes	858	Curse triggers profane decay
+Deep Freeze	Charged Slash	Listed	No	19751	Longer freeze
+Defensive Stance	Bloodied Blade	Listed	Yes	-	Gain guard on entering ready stance
+Defy I	Charged Slash	Listed	Yes	2200	Lucky hits while surrounded
+Defy II	Charged Slash	Listed	Yes	2200	Lucky hits while surrounded
+Delayed Gratification	Contagion	Approximate	Yes	2200	Extra use after condition
+Delayed Reaction	Freezing Trap	Approximate	No	-	Hazard triggers at start or expiry
+Deliberation	Blade Conduit	Listed	Yes	2200	More damage while moving slower
+Derange	Fireball	Listed	Yes	30346	Additional shield cost for non-ailment damage
+Dialla's Desire	Contagion	Approximate	Yes	2732	Levels and quality with lower costs
+Direstrike I	Grim Feast	Approximate	Yes	2455	Low life attack boost
+Direstrike II	Grim Feast	Approximate	Yes	2455	Low life attack boost
+Dismember I	Charged Slash	Listed	No	-	Harvest flesh chunks on dismemberment
+Dismember II	Charged Slash	Listed	No	-	Harvest flesh chunks on dismemberment
+Doedre's Undoing	Despair	Approximate	No	22710	Spawn curse-seeking toads
+Dominus' Grasp	Charged Slash	Listed	No	33037	Additional chains
+Double Barrel I	Explosive Shot	Approximate	No	3995	Extra bolt with slower reload
+Double Barrel II	Explosive Shot	Approximate	No	3995	Extra bolt with slower reload
+Double Barrel III	Explosive Shot	Approximate	No	3995	Extra bolt reduces reload pressure
+Drain Ailments	Contagion	Approximate	Yes	-	Consume ailments for debuff damage
+Dreamer's Knell	-	Disabled	-	-	Unused record
+Durability I	Conduit of the Stormy Seas	Listed	No	-	Created objects survive extra hits
+Durability II	Conduit of the Stormy Seas	Listed	No	-	Created objects survive extra hits
+Echoing Cry	Ancestral Cry	Approximate	Yes	5077	Travel to repeat expanding weaker cries
+Einhar's Beastrite	Charged Slash	Listed	Yes	2200	Only harms low-life foes and steals rare mods
+Elemental Army	Skeletal Sniper	Approximate	No	15194	Minion elemental resistance
+Elemental Discharge	Fireball	Listed	Yes	290	Consume ailments for discharge
+Embitter	Charged Slash	Listed	Yes	1700	Redirect gained damage to cold
+Encroaching Ground	Blade Conduit	Listed	Yes	-	Surfaces grow over time
+Enduring Impact I	Charged Slash	Listed	Yes	22976	Heavy stun can grant endurance
+Enduring Impact II	Charged Slash	Listed	Yes	22976	Heavy stun can grant endurance
+Energy Capacitor	Barrier Invocation	Approximate	No	8522	Higher invocation capacity
+Energy Retention	Barrier Invocation	Approximate	No	8522	Chance to refund trigger energy
+Enraged Warcry I	Skeletal Brute	Approximate	Yes	10484	Spend rage to bypass cooldown
+Enraged Warcry II	Skeletal Brute	Approximate	Yes	10484	Spend rage to bypass cooldown
+Eonyr's Thunder	Charged Slash	Listed	Yes	14724	Electrocution replaces shock and enables death burst
+Eroding Sands	Skeletal Sniper	Approximate	No	8260	Sand disks break armour
+Escalating Poison	Charged Slash	Listed	No	2134	Extra stack with shorter duration
+Escalating Totems	Ancestral Warrior Totem	Approximate	Yes	8538	Longer totems ramp skill speed
+Esh's Prowess	Charged Slash	Listed	Yes	3544	Lightning rolls only extremes
+Esh's Radiance	Charged Slash	Listed	Yes	858	Extra chaos contributes to shock
+Essence Harvest	Skeletal Sniper	Approximate	Yes	14324	Recoup based on maximum mana
+Eternal Flame I	Charged Slash	Listed	Yes	15522	Longer ignites
+Eternal Flame II	Charged Slash	Listed	Yes	15522	Longer ignites
+Eternal Mark	Sniper's Mark	Approximate	Yes	-	Preserve first activation
+Excise	Charged Slash	Listed	Yes	630	Critical chance with new cooldown
+Excision	Charged Slash	Listed	No	3418	Remove another impale
+Execrate	Charged Slash	Listed	Yes	2134	Ailment chance with new cooldown
+Execute I	Charged Slash	Listed	Yes	2200	Target on low life
+Execute II	Charged Slash	Listed	Yes	2200	Target on low life
+Execute III	Charged Slash	Listed	Yes	2200	Target or user on low life
+Expand	Fireball	Listed	Yes	17711	Store seals for wider cast
+Expanse	Charged Slash	Listed	Yes	20397	Large area with new cooldown
+Exploit Weakness	Charged Slash	Listed	Yes	35739	Damage against externally broken armour
+Explosive Retreat	Detonating Arrow	Approximate	Yes	4313	Drop bomb on retreat
+Exposing Cry	Whispers of the Damned	Approximate	Yes	6950	Warcry inflicts exposure
+Extraction	Fireball	Listed	Yes	858	Sacrifice life for extra chaos
+Fan The Flames I	Ice-Tipped Arrows	Approximate	Yes	290	Wind hits explode on ignited targets
+Fan The Flames II	Ice-Tipped Arrows	Approximate	Yes	290	Wind hits explode on ignited targets
+Feeding Frenzy I	Skeletal Sniper	Approximate	Yes	95	Minions deal and take more damage
+Feeding Frenzy II	Skeletal Sniper	Approximate	Yes	95	Minions deal and take more damage
+Fiery Death	Charged Slash	Listed	Yes	15522	Ignited death explosions
+Find Weakness	Charged Slash	Listed	Yes	630	Critical weakness against full life
+Fire Inhibitor	Fireball	Listed	Yes	1700	Retain fire infusion for damage
+Fire Penetration II	Charged Slash	Listed	Yes	290	Ignore fire resistance
+Fist Of Kalguur	Arcane Parry	Approximate	Yes	976	Spend ward for slam and delayed rune
+Fist of War I	Earthquake	Approximate	Yes	13937	Periodic ancestral boost
+Fist of War II	Earthquake	Approximate	Yes	13937	Periodic ancestral boost
+Fist of War III	Earthquake	Approximate	Yes	13937	Infrequent stronger boost
+Fluke	Conduit of the Stormy Seas	Listed	Yes	2732	Random triggered damage and cost refund
+Focused Curse	Enfeeble	Approximate	No	22710	Faster application
+Font of Anger	Dark Effigy	Approximate	No	10484	Totem anger aura
+Font of Blood	Dark Effigy	Approximate	Yes	1499	Totem life aura
+Font of Mana	Dark Effigy	Approximate	Yes	-	Totem mana aura
+Fortress I	Contagion	Approximate	Yes	2200	Circular wall with lower hit damage
+Fortress II	Contagion	Approximate	Yes	2200	Circular wall with lower hit damage and area
+Frenzied Riposte	Charged Slash	Listed	No	21537	Consume parry to gain frenzy
+Fresh Clip	Explosive Shot	Approximate	No	3995	Damage per bolt reloaded within eight seconds
+From the Icy Brink	Skeletal Sniper	Approximate	Yes	95	Cold boost after revival
+Frost Nexus	Charged Slash	Listed	Yes	19751	Frozen foes create chilled ground
+Frostfire	Charged Slash	Listed	Yes	15522	Consume freeze to empower ignite
+Frozen Spite	Charged Slash	Listed	Yes	19751	Frozen kills launch fragments
+Galvanising Blades I	Contagion	Approximate	Yes	2200	Damage near buried blades
+Galvanising Blades II	Contagion	Approximate	Yes	2200	Damage per nearby buried blade
+Gambleshot	Charged Slash	Listed	No	33037	Random projectile behaviour
+Garukhan's Resolve	Bloodied Blade	Listed	Yes	7888	Combo gate and bifurcated capped crit
+Glacier	Frost Wall	Approximate	No	55847	Increase crystal life
+Glorious Carnage	War Banner	Approximate	No	8107	Glory on kill
+Gorge	Detonate Dead	Approximate	Yes	30539	Consume corpses for flask charges
+Gouge	Charged Slash	Listed	Yes	3896	Harvest flesh on bleeding
+Greatwolf's Bane	Arcane Parry	Approximate	Yes	5663	Endurance primes beam attacks
+Grounding Rod	Charged Slash	Listed	Yes	16401	Chaining beam bursts on electrocution
+Growing Storm	Firestorm	Approximate	Yes	17711	Area grows each second
+Guatelitzi's Ablation	Contagion	Approximate	Yes	13311	Sacrifice life for charges then regenerate
+Haemocrystals	Charged Slash	Listed	Yes	3896	External bleeding enables fragment bursts
+Hardy Totems I	Ancestral Warrior Totem	Approximate	No	8538	Increase totem life
+Hardy Totems II	Ancestral Warrior Totem	Approximate	No	8538	Increase totem life
+Harmonic Remnants I	Grim Feast	Approximate	No	42339	Greater pickup radius
+Harmonic Remnants II	Grim Feast	Approximate	No	42339	Greater pickup radius
+Hayoxi's Fulmination	Elemental Weakness	Approximate	Yes	12451	Curse zone with cooldown
+Healing Runes	Grim Feast	Approximate	Yes	-	Spend ward to split healing among allies
+Heft	Charged Slash	Listed	Yes	976	Higher maximum physical hit
+Heightened Charges	Bloodied Blade	Listed	No	65204	Chance to double consumption benefit
+Heightened Curse	Enfeeble	Approximate	No	22710	Greater curse effect
+Helbrym's Hide	Arctic Howl	Approximate	No	6222	Composure after changing shape
+Her Declaration	Grim Feast	Approximate	Yes	-	Intimidate entering targets
+Herbalism I	Grim Feast	Approximate	Yes	16329	Life flask recovery
+Herbalism II	Grim Feast	Approximate	Yes	16329	Life flask recovery
+Hex Bloom	Enfeeble	Approximate	No	22710	Spread curse on death
+Hit and Run	Charged Slash	Listed	Yes	9745	Move before fast attack
+Holy Descent	Leap Slam	Approximate	Yes	-	Consecrated ground on landing
+Hourglass	Charged Slash	Listed	Yes	2200	Stronger hit with long cooldown
+Hulking Minions	Skeletal Sniper	Approximate	Yes	1218	Larger minions cost extra spirit
+Hyrri's Draw	Charged Slash	Listed	Yes	9199	More shots with slower attacks and travel
+Ice Bite I	Charged Slash	Listed	Yes	19751	Freeze grants temporary cold damage
+Ice Bite II	Charged Slash	Listed	Yes	19751	Freeze grants temporary cold damage
+Icicle	Frost Wall	Approximate	No	55847	Reduce crystal life
+Imminent Doom	Despair	Approximate	Yes	22710	Delayed blast after curse removal
+Immolate	Charged Slash	Listed	Yes	17885	Extra fire against externally ignited foes
+Impact Shockwave	Charged Slash	Listed	Yes	22976	Heavy stun triggers aftershock
+Impale	Charged Slash	Listed	No	3418	Apply but cannot extract impales
+Impaling Blade I	Charged Slash	Listed	Yes	589	Periodic frontal sword
+Impaling Blade II	Charged Slash	Listed	Yes	589	Periodic impaling sword
+Impaling Blade III	Charged Slash	Listed	Yes	589	Periodic impaling sword
+Impending Doom	Despair	Approximate	Yes	22710	Blast on cursed kill
+Incision	Charged Slash	Listed	Yes	315	Incision builds bleed chance
+Infernal Empowerment	Fire Trap	Approximate	Yes	290	Empowered melee kills combust
+Infernal Legion I	Skeletal Sniper	Approximate	Yes	1218	Minion life fuels self and nearby burns
+Infernal Legion II	Skeletal Sniper	Approximate	Yes	1218	Minion life fuels self and nearby burns
+Infernal Legion III	Skeletal Sniper	Approximate	Yes	1218	Minion life fuels self and nearby burns
+Inferno	Charged Slash	Listed	Yes	630	Crit refreshes ignite
+Infusion Inhibitor	Fireball	Listed	Yes	2200	Keep infusion for damage
+Inner Rage	Charged Slash	Listed	No	20445	Darkness grants rage
+Innocence's Ambition	Charged Slash	Listed	No	4534	Initial shots pierce ignited foes
+Intense Agony	Contagion	Approximate	Yes	-	Shorter debuffs with full-life payoff
+Ixchel's Torment	Conduit of the Stormy Seas	Listed	Yes	2732	Random triggered damage area speed and refund
+Jagged Ground	Molten Forge	Approximate	Yes	5663	Spend endurance for jagged ground
+Kalisa's Crescendo	Enfeeble	Approximate	Yes	22710	Pacify late in curse
+Kaom's Madness	Engage	Approximate	Yes	2200	More fissures but smaller slower hits
+Khatal's Rejuvenation	Grim Feast	Approximate	No	42339	Rejuvenation on pickup
+Knockback	Charged Slash	Listed	No	5163	Hits knock back
+Kulemak's Dominion	Contagion	Approximate	Yes	1755	Cascade to offerings
+Kurgal's Leash	Skeletal Sniper	Approximate	Yes	19644	Command grants unholy might
+Last Gasp	Skeletal Sniper	Approximate	Yes	95	Delayed minion death
+Lasting Shock	Charged Slash	Listed	No	14724	Longer less frequent shocks
+Life Bounty	Charged Slash	Listed	Yes	16329	Life flask charges on kill
+Life Drain	Charged Slash	Listed	Yes	20467	Life on cull
+Lifetap	Charged Slash	Listed	Yes	13311	Replace mana cost with life
+Lightning Inhibitor	Fireball	Listed	Yes	290	Keep lightning infusion for damage
+Lockdown	Charged Slash	Listed	No	18470	Proximity boosts pin
+Long Fuse I	Contagion	Approximate	Yes	2200	Delayed stronger detonations
+Long Fuse II	Contagion	Approximate	Yes	2200	Delayed stronger detonations
+Longshot I	Charged Slash	Listed	Yes	4313	Distance damage
+Longshot II	Charged Slash	Listed	Yes	4313	Distance damage
+Loyalty	Skeletal Sniper	Approximate	Yes	1218	Lower companion life and transfer hits to it
+Lunar Bombardment	Escape Shot	Approximate	Yes	21537	Frenzy primes moonbeams
+Lundara's Gale	Tornado	Approximate	Yes	58096	Repeated twisters gain from ground
+Maim	Charged Slash	Listed	Yes	-	Hits maim
+Malady	Bloodied Blade	Listed	Yes	315	Exchange base bleed and poison chance
+Malignant Growth	Repulsion	Approximate	Yes	36737	Delayed overgrowth explosions
+Mana Bounty	Charged Slash	Listed	Yes	16329	Mana flask charges on kill
+Mana Flare	Charged Slash	Listed	Yes	630	Spell crit consumes mana for flare
+Mark for Death I	Bloodhound's Mark	Approximate	No	8260	Stronger break against marked foes
+Mark for Death II	Bloodhound's Mark	Approximate	No	8260	Stronger break against marked foes
+Mark of Siphoning I	Sniper's Mark	Approximate	Yes	8045	Marked attacks leech mana
+Mark of Siphoning II	Sniper's Mark	Approximate	Yes	8045	Marked attacks leech both resources
+Master's Will	Kelari's Malediction	Approximate	Yes	12451	Faster commands
+Measured Ammo Conservation	Explosive Shot	Approximate	No	3995	Conserve bolts with slower reload
+Meat Shield I	Skeletal Sniper	Approximate	Yes	95	Minions take and deal less damage
+Meat Shield II	Skeletal Sniper	Approximate	Yes	95	Minions take and deal less damage
+Medved's Felling	Charged Slash	Listed	Yes	10484	Rage raises speed and costs life
+Meginord's Pride	Bloodied Blade	Listed	Yes	27638	Build glory on hit and sunder full breaks
+Minion Instability	Skeletal Sniper	Approximate	Yes	1218	Low life minions explode
+Minion Pact I	Bloodied Blade	Listed	Yes	2200	Drain minion life for damage
+Minion Pact II	Bloodied Blade	Listed	Yes	2200	Drain minion life for damage
+Minion Splash I	Engage	Approximate	Yes	5077	Minion strike splash
+Minion Splash II	Engage	Approximate	Yes	5077	Wider minion strike splash
+Mobility	Blade Conduit	Listed	Yes	9745	Faster movement during use
+Momentum	Charged Slash	Listed	Yes	9745	Travel during use without teleport
+Morgana's Tempest	Mana Tempest	Approximate	No	19206	Additional moving storms
+Multishot I	Charged Slash	Listed	Yes	9199	Extra shots at speed and damage cost
+Multishot II	Charged Slash	Listed	Yes	9199	Extra shots at speed and damage cost
+Multitrap	Freezing Trap	Approximate	Yes	8644	Extra trap spends another cooldown
+Murderous Intent	Contagion	Approximate	No	20467	Empowered skills cull
+Muster	Skeletal Sniper	Approximate	Yes	95	Scale with undead variety
+Mysticism I	Grim Feast	Approximate	Yes	3281	Spell boost at full shield
+Mysticism II	Grim Feast	Approximate	Yes	3281	Spell boost at full shield
+Mórrigan's Insight	Charged Slash	Listed	Yes	2200	Consume freeze for exchange
+Neural Overload	Charged Slash	Listed	No	64770	Mark and electrocute primed foes
+Ngamahu's Fire	Fireball	Listed	Yes	5663	Spend endurance for ancestral boost
+Nimble Reload	Explosive Shot	Approximate	No	3995	Faster bolt reload
+Nova Projectiles	Charged Slash	Listed	No	-	Fire radially
+Oisín's Oath	Charged Slash	Listed	Yes	22314	Mana leech uses elemental instead of physical
+Olroth's Conviction	Ancestral Cry	Approximate	No	3988	Empower extra uses
+Olroth's Hubris	Charged Slash	Listed	Yes	976	Ward cost scales hits and physical builds freeze
+Open Wound	Charged Slash	Listed	Yes	3896	Bleeding amplifies physical damage
+Open Wound II	Charged Slash	Listed	Yes	3896	Longer bleed amplifies physical damage
+Opening Move	Contagion	Approximate	No	47514	Travel hits daze full-life foes
+Overabundance I	Conduit of the Stormy Seas	Listed	Yes	19206	More instances for shorter time
+Overabundance II	Conduit of the Stormy Seas	Listed	Yes	19206	Higher limit shorter duration
+Overabundance III	Conduit of the Stormy Seas	Listed	No	19206	Double limit but self-curse
+Overamplification	Charged Slash	Listed	No	14724	Stronger shocks also reflected
+Overchannel	Bloodied Blade	Listed	Yes	2200	Sustained channel bonus
+Overextend	Charged Slash	Listed	Yes	630	Stronger crits daze user
+Overpowering Fury	Charged Slash	Listed	Yes	22976	Heavy stun grants physical boost
+Overreach	Charged Slash	Listed	Yes	21213	Larger area with nearby accuracy penalty
+Paquate's Pact	Contagion	Approximate	Yes	976	Life cost for corrupted blood warcry
+Payload	Explosive Grenade	Approximate	Yes	18115	Chance to repeat with longer cooldown
+Perfected Endurance	Bonestorm	Approximate	No	5663	Perfect timing grants endurance
+Perfection	Contagion	Approximate	Yes	2200	Perfect timing streak lost on miss
+Perpetual Charge	Bloodied Blade	Listed	No	65204	Chance to retain spent charges
+Pervasive Profanity	Bloodied Blade	Listed	Yes	30539	Consume corpse to boost chaos
+Phasing	Charged Slash	Listed	No	33713	Faster shots miss nearby foes
+Pierce I	Charged Slash	Listed	Yes	4534	Lower damage after piercing
+Pierce II	Charged Slash	Listed	No	4534	Pierce one enemy
+Pierce III	Charged Slash	Listed	Yes	4534	Unlimited pierce with damage decay
+Pinned	Charged Slash	Listed	No	18470	Extend pin
+Pinpoint Critical	Charged Slash	Listed	Yes	630	More frequent weaker crits
+Planned Fuse	Explosive Grenade	Approximate	No	18115	Manual detonation for damage
+Poison Spores	Toxic Domain	Approximate	Yes	2134	Trigger poison pustule
+Polar Sparks	Ice-Tipped Arrows	Approximate	Yes	65204	Power primes polar sparks
+Potent Exposure	Charged Slash	Listed	Yes	6950	Stronger exposure
+Practical Magic	Fireball	Listed	Yes	22976	Heavy stun grants spell damage
+Practical Magic II	Fireball	Listed	Yes	22976	Heavy stun grants spell damage
+Practiced Combo	Bloodied Blade	Listed	No	7888	Chance of extra combo
+Precision I	Grim Feast	Approximate	Yes	1144	Increase accuracy
+Precision II	Grim Feast	Approximate	Yes	1144	Increase accuracy
+Profanity	Bloodied Blade	Listed	Yes	30539	Consume corpse to boost chaos
+Prolonged Electrocution	Charged Slash	Listed	Yes	16401	Longer electrocution enables jolt
+Prototype Seventeen	Charged Slash	Listed	Yes	10484	Rage grants crit then resets
+Punch Through	Charged Slash	Listed	Yes	4313	Boost next projectile attack
+Puppet Master I	Skeletal Sniper	Approximate	Yes	95	Revival can grant Puppet Master
+Puppet Master II	Skeletal Sniper	Approximate	Yes	95	Revival can grant Puppet Master
+Pursuit I	Charged Slash	Listed	Yes	589	Melee payoff after projectile hit
+Pursuit II	Charged Slash	Listed	Yes	589	Melee payoff after projectile hit
+Pursuit III	Charged Slash	Listed	Yes	589	Projectile setup within two seconds and no projectile damage
+Quench	Ice-Tipped Arrows	Approximate	Yes	21537	Consume frenzy to enhance buried blades
+Quill Burst	Charged Slash	Listed	Yes	36737	Area burst from thorns
+Rageforged I	Charged Slash	Listed	Yes	10484	Spend rage for damage
+Rageforged II	Charged Slash	Listed	Yes	10484	Rage payoff with chance to conserve
+Raging Cry	Ancestral Cry	Approximate	No	10484	Warcry gains rage by power
+Rakiata's Flow	Charged Slash	Listed	Yes	22314	Invert enemy resistances
+Rapid Clip	Explosive Shot	Approximate	No	3995	Damage per bolt reloaded in four seconds
+Ratha's Assault	Explosive Shot	Approximate	Yes	97	Roll to reload extra bolts
+Rearm I	Freezing Trap	Approximate	No	11015	Chance to rearm
+Rearm II	Freezing Trap	Approximate	No	11015	Chance to rearm
+Refraction I	Grim Feast	Approximate	Yes	62427	Plating extends armour to elemental hits
+Refraction II	Grim Feast	Approximate	Yes	62427	Plating extends armour to elemental hits
+Reinforced Totems I	Ancestral Warrior Totem	Approximate	No	38172	Totem elemental resistance
+Reinforced Totems II	Ancestral Warrior Totem	Approximate	No	38172	Totem elemental resistance
+Remnant Potency	Grim Feast	Approximate	No	42339	Stronger remnants
+Remnant Potency III	Grim Feast	Approximate	No	42339	Delayed stronger remnants
+Remnant Resonance	Grim Feast	Approximate	No	42339	Delayed stronger remnants
+Rending Apex	Engage	Approximate	No	8260	Final strike breaks armour
+Reprieve	Charged Slash	Listed	No	26772	Brief area slow
+Resilient Shades I	Contagion	Approximate	No	19206	Greater shade life
+Resilient Shades II	Contagion	Approximate	No	19206	Greater shade life and resistances
+Retaliate I	Charged Slash	Listed	Yes	2200	Requires incoming heavy stun buildup
+Retaliate II	Charged Slash	Listed	Yes	2200	Damage and stun during incoming buildup
+Retreat I	Charged Slash	Listed	Yes	4313	Projectile payoff after melee
+Retreat II	Charged Slash	Listed	Yes	4313	Projectile payoff after melee
+Retreat III	Charged Slash	Listed	Yes	4313	Melee setup with no melee damage
+Ricochet I	Charged Slash	Listed	No	33037	Chain on terrain
+Ricochet II	Charged Slash	Listed	No	33037	Chain on terrain
+Ricochet III	Charged Slash	Listed	No	33037	Terrain chains and pierce without extra shots
+Rigwald's Ferocity	Charged Slash	Listed	No	-	Weapon-dependent speed versus damage trade
+Rip	Charged Slash	Listed	Yes	1499	Bleeding kills drop regeneration remnants
+Rising Tempest	Charged Slash	Listed	Yes	22314	Different elemental types used within eight seconds
+Ritualistic Curse	Enfeeble	Approximate	Yes	-	Wider but slower curse
+Romira's Requital	Skeletal Sniper	Approximate	Yes	1218	Companion absorbs hits with life recoup
+Runeforged Blades	Charged Slash	Listed	Yes	4313	Spend ward and full break for secondary nova
+Runic Extraction	Charged Slash	Listed	Yes	-	Kills can drop runic remnants
+Runic Infusion	Charged Slash	Listed	Yes	976	Ward cost grants physical damage
+Rusted Spikes	Charged Slash	Listed	Yes	3896	Aggravate bleeding
+Sacrificial Lamb I	Skeletal Sniper	Approximate	No	-	Prioritise for sacrifice
+Sacrificial Lamb II	Skeletal Sniper	Approximate	No	-	Prioritise and allow detonation
+Sacrificial Offering	Contagion	Approximate	Yes	15374	Sacrifice life for damage and buffs
+Salvo	Charged Slash	Listed	No	9199	Build seals for extra shots
+Sand and Death	Charged Slash	Listed	No	42347	Blind kills grant Sand-Ingrained
+Sandstorm	Skeletal Storm Mage	Approximate	No	4442	Sand disks gain lightning
+Scouring Flame	Charged Slash	Listed	Yes	15522	Ward cost boosts ignite
+Searing Flame I	Charged Slash	Listed	Yes	15522	Trade hit damage for ignite
+Searing Flame II	Charged Slash	Listed	Yes	15522	Trade hit damage for ignite
+Searing Flame III	Charged Slash	Listed	Yes	15522	Trade hit damage for ignite
+Second Wind I	Blade Conduit	Listed	Yes	12451	Additional cooldown uses
+Second Wind II	Blade Conduit	Listed	Yes	12451	Additional cooldown uses
+Second Wind III	Blade Conduit	Listed	Yes	12451	Additional uses and life recovery
+Seismic Upheaval	Contagion	Approximate	Yes	2200	Extra fissures with slower weaker hits
+Selfless Remnants	Grim Feast	Approximate	Yes	-	Remnants affect allies instead
+Seraph's Heart	Grim Feast	Approximate	No	-	Chance to defend at 90% resistance without changing sheet
+Sevira's Devotion	Charged Slash	Listed	Yes	976	Blood nova on hit
+Sevira's Malice	Bloodied Blade	Listed	Yes	976	Consume freeze for corrupted blood
+Sharpened Blades	Charged Slash	Listed	Yes	976	Dismember grants physical buff
+Shifting Rapid Casting	Fireball	Listed	Yes	1543	Per distinct spell in eight seconds
+Shock Siphon	Charged Slash	Listed	Yes	14724	Recover shield on shocked kill
+Shocking Leap	Contagion	Approximate	Yes	630	First crit creates shocked ground
+Short Fuse I	Contagion	Approximate	No	-	Earlier detonation
+Short Fuse II	Contagion	Approximate	Yes	2200	Faster detonation at damage cost
+Silas' Hunger	Charged Slash	Listed	Yes	15374	Vampiric boost inflicts corrupted blood on user
+Sin's Lament	Charged Slash	Listed	No	19751	First impact forks on externally frozen foes
+Sione's Temper	Fireball	Listed	No	9199	Increasing chance of extra spell shots
+Sitting Duck	Charged Slash	Listed	Yes	18470	Pinned foes take more physical damage
+Skitterbots	Freezing Trap	Approximate	No	-	Traps move towards enemies
+Skittering Stone I	Skeletal Sniper	Approximate	Yes	95	Shattered formations summon minions
+Skittering Stone II	Skeletal Sniper	Approximate	Yes	95	Shattered formations summon minions
+Slow Potency	Charged Slash	Listed	No	26772	Stronger slows
+Solerai's Spite	Fireball	Listed	Yes	15522	Consume and spread external ignite
+Soul Drain	Charged Slash	Listed	Yes	20467	Mana on cull
+Spar	Charged Slash	Listed	Yes	22976	Proximity stun bonus
+Spectral Staggershot	Escape Shot	Approximate	Yes	4313	Delayed spectral shots
+Spectral Twinshot	Escape Shot	Approximate	Yes	4313	Stored spectral shot after pause
+Spectral Volley	Escape Shot	Approximate	Yes	4313	Spectral volley
+Spell Cascade	Contagion	Approximate	Yes	36737	Side cascades on random axis
+Spell Echo	Contagion	Approximate	Yes	1755	Repeat spell
+Splinter Totem I	Ancestral Warrior Totem	Approximate	No	8538	One primary totem that splits
+Splinter Totem II	Ancestral Warrior Totem	Approximate	No	8538	One primary totem that splits
+Splintering Ice	Ice-Tipped Arrows	Approximate	Yes	1700	Crystal life loss triggers fragments
+Steadfast I	Bloodied Blade	Listed	Yes	917	Stun resistance while channelled
+Steadfast II	Bloodied Blade	Listed	Yes	917	Channelled stun and ailment thresholds
+Stoicism I	Charged Slash	Listed	Yes	2200	Ramp until travel or dodge
+Stoicism II	Charged Slash	Listed	Yes	2200	Ramp until travel or dodge
+Stomping Ground	Escape Shot	Approximate	Yes	36737	Footstep shockwaves
+Stormchain	Charged Slash	Listed	No	14724	Initial chain on externally shocked foes
+Stormfire	Charged Slash	Listed	Yes	14724	Ignite damage on shocked foes adds lightning
+Streamlined Rounds	Explosive Shot	Approximate	Yes	97	Faster larger magazine but weaker hits and slower reload
+Strong Hearted	Grim Feast	Approximate	No	-	Shorter incoming shocks
+Stunforged	Charged Slash	Listed	Yes	22976	Strike heavy stunned foes for Forged in Flame
+Styrn's Ferocity	Parry	Listed	Yes	976	Physical hits break crushed foes
+Styrn's Mountain	Parry	Listed	Yes	589	Block to empower other melee attacks
+Subjugation	Grim Feast	Approximate	Yes	48935	Lower nearby enemy elemental resistances
+Supercritical	Charged Slash	Listed	Yes	630	Stronger less frequent crits
+Syzygy	Earthquake	Approximate	Yes	13937	Crush ignited fully broken foes and intimidate on heavy stun
+Tacati's Ire	Charged Slash	Listed	No	10484	Rage accelerates poison
+Tangmazu's Thurible	Skeletal Sniper	Approximate	Yes	13828	Minion inherits avoidance
+Tasalio's Rhythm	Contagion	Approximate	Yes	2200	Perfect timing streak narrows window
+Tawhoa's Tending	Ancestral Warrior Totem	Approximate	Yes	8538	Totem death explodes
+Tear	Charged Slash	Listed	Yes	-	Bleeding kills may repeat kill effects
+Tecrod's Revenge	Skeletal Sniper	Approximate	Yes	95	Last stand with speed and Soul Eater
+Tectonic Ground	Molten Forge	Approximate	Yes	13937	Aftershocks create jagged ground
+Tectonic Slams	Earthquake	Approximate	Yes	13937	Extra weaker smaller aftershocks
+Thornskin I	Grim Feast	Approximate	Yes	-	Increase thorns
+Thornskin II	Grim Feast	Approximate	Yes	-	Increase thorns
+Thrill of the Kill I	Charged Slash	Listed	Yes	20467	Cull shocked or electrocuted enemy
+Thrill of the Kill II	Charged Slash	Listed	Yes	20467	Cull grants lightning and shock chance
+Tireless	Ancestral Cry	Approximate	No	3988	Chance to preserve empowerment
+Trickster's Shard	Fireball	Listed	Yes	1755	Mimic casts at threshold
+Tul's Avalanche	Contagion	Approximate	Yes	1755	Blocks store echoes
+Tul's Stillness	Charged Slash	Listed	Yes	858	Extra chaos contributes to freeze
+Uhtred's Augury	Charged Slash	Listed	Yes	-	Level boost with exactly two other supports
+Uhtred's Constellation	Blade Conduit	Listed	Yes	12451	Two extra uses and cooldown skill variety bonus
+Uhtred's Exodus	Charged Slash	Listed	Yes	-	Level boost while sole support
+Uhtred's Omen	Charged Slash	Listed	Yes	-	Level boost with one other support
+Uhtred's Rite	Blade Conduit	Listed	Yes	16329	Life flask damage window
+Unleash	Fireball	Listed	Yes	1755	Store seals for spell repeats
+Unstable Ground	Earthquake	Approximate	Yes	33137	Enemies on jagged ground take more damage
+Upheaval	Contagion	Approximate	Yes	2200	Extra fissure with slower weaker hits
+Upwelling I	Skeletal Sniper	Approximate	Yes	95	Minion bonus below full mana
+Upwelling II	Skeletal Sniper	Approximate	Yes	95	Minion bonus below full mana
+Urgent Totems I	Ancestral Warrior Totem	Approximate	No	10534	Faster totem placement
+Urgent Totems II	Ancestral Warrior Totem	Approximate	No	10534	Faster totem placement
+Urgent Totems III	Ancestral Warrior Totem	Approximate	No	10534	Faster placement and totem actions
+Uruk's Smelting	Skeletal Sniper	Approximate	Yes	8260	Repeated full breaks amplify physical up to cap
+Uul-Netol's Embrace	Charged Slash	Listed	Yes	858	Chaos contributes to break
+Vampirism	Charged Slash	Listed	Yes	2200	Periodic vampiric boost
+Vanguard I	Parry	Listed	Yes	-	Stun grants guard
+Vanguard II	Parry	Listed	Yes	-	Stun grants guard
+Varashta's Blessing	Charged Slash	Listed	Yes	2200	Recent distinct commands
+Verglas	Bloodied Blade	Listed	Yes	55847	Crystal destruction grants cold
+Vilenta's Propulsion	Fireball	Listed	Yes	1543	Cast speed also scales projectile speed
+Viridi's Lead	Skeletal Sniper	Approximate	Yes	15809	User crit empowers companion crit
+Vitality I	Grim Feast	Approximate	Yes	1499	Life regeneration
+Vitality II	Grim Feast	Approximate	Yes	1499	Life regeneration
+Volatile Shades	Arcane Parry	Approximate	Yes	19206	Death explosion
+Volatility	Charged Slash	Listed	Yes	630	Critical hits grant volatility
+Volcanic Eruption	Charged Slash	Listed	Yes	290	Hit ignited target for eruption
+Volt	Charged Slash	Listed	Yes	9745	Move to charge extra lightning
+Vorana's Siege	Charged Slash	Listed	Yes	15913	Larger area with isolated target damage
+Vruun's Aftermath	Ancestral Cry	Approximate	No	55847	Destroy crystals for extra empowered attacks
+Vruun's Inevitability	Bloodied Blade	Listed	Yes	7888	Spend combo for area
+Warm Blooded	Grim Feast	Approximate	No	-	Shorter incoming freeze
+Wasting Hex	Despair	Approximate	Yes	-	Curse triggers damaging debuff
+Wildfire	Charged Slash	Listed	Yes	15522	Delayed ignite spread
+Wildshards I	Fireball	Listed	No	9199	Chance for radial spell shots
+Wildshards II	Fireball	Listed	No	9199	Chance for radial spell shots
+Wind Blades	Charged Slash	Listed	Yes	976	Physical hit damage feeds wind blades
+Window of Opportunity I	Bonestorm	Approximate	Yes	2200	Perfect release bonus with narrower window
+Window of Opportunity II	Bonestorm	Approximate	Yes	2200	Perfect release bonus with narrower window
+Withering Touch	Charged Slash	Listed	Yes	52245	Hits can wither
+Xibaqua's Rending	Fire Trap	Approximate	Yes	290	Fire trigger on landing
+Xoph's Pyre	Charged Slash	Listed	Yes	858	Extra chaos contributes to ignite
+Zarokh's Refrain	Contagion	Approximate	Yes	1755	Three echoes and new cooldown
+Zarokh's Revolt	Fireball	Listed	Yes	1755	Store seals with new cooldown
+Zenith I	Fireball	Listed	Yes	1755	Spell bonus above 90% mana
+Zenith II	Fireball	Listed	Yes	2732	Mana efficiency and high mana bonus
+Zerphi's Infamy	Bloodied Blade	Listed	Yes	27638	Spend life for glory to use stronger wide attack

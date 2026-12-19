@@ -1,0 +1,202 @@
+﻿Node ID	Name	Coverage	Automatic inputs (where applicable)	Other inputs	Can reuse manual scenario values	Source text
+52	Zealot's Oath	Context		Excess life regen/s, Missing ES		Excess Life Recovery from Regeneration is applied to Energy Shield | Energy Shield does not Recharge
+1502	Draiocht Cleansing	Context		Seconds channelled, #Curses on you	#Curses on you	Channelling Skills deal 20% increased Damage | Remove a Curse after Channelling for 2 seconds
+1594	Spring Forest	Context		?Flask used, #Eligible allied plants nearby		Mana Flasks gain 0.25 charges per Second | Overgrow allied Plants in your Presence when you use a Flask
+2814	Engineered Blaze	Context		#Enemies ignited in 8s		4% increased Area of Effect for Attacks per Enemy you've Ignited in the past 8 seconds, up to 40%
+2967	Eternal Agony	Context		?Enemy pinned		Enemies Pinned by you deal 25% reduced Damage | Curses on Enemies Pinned by you do not expire
+4331	Guided Hand	Partial	?Slam, ?Strike	?Next attack after qualifying stun, Seconds since stun		The next Attack you use within 4 seconds after Heavy Stunning a Rare or Unique Enemy is Ancestrally Boosted | Ancestrally Boosted Attacks deal 30% increased Damage
+4544	Distilled Power	Context		Seconds since mana flask	Seconds since mana flask	25% increased Mana Cost Efficiency of Attacks if you've | used a Mana Flask in the past 8 seconds | +10 to Intelligence
+4661	Inspiring Leader	Context		?Target affected		Banners also grant +25% to all Elemental Resistances for affected targets
+4810	Crypt Keeper	Context		Seconds elapsed, #Corpses available at ticks		Every 3 seconds, Consume a Corpse in your Presence to gain 1 Defiler
+4959	Heavy Frost	Context		?Frozen target, ~Enemy elemental resistance %		20% increased Freeze Buildup | Hits ignore non-negative Elemental Resistances of Frozen Enemies
+5332	Crystallised Immunities	Context		#Red supports, #Green supports, #Blue supports	#Red supports, #Green supports, #Blue supports	Gain immunity to an Elemental Ailment if you have more socketed Support Gems of one colour than any other: | Red: Ignite | Green: Shock | Blue: Chill
+5580	Kitava's Voracity	Context		Seconds since totem hit, Normal leech amount		Enemies Cannot Leech Life From you while you have a Totem | Your Totems apply Ravenous on Hit for 8 seconds
+6088	First Sting	Context		?Target already poisoned	?Target already poisoned	50% chance to Poison on Hit against Enemies that are not Poisoned | 30% increased Magnitude of Poison you inflict on targets that are not Poisoned
+6655	Aggravation	Context		Bleed age in seconds, ?Attack hits		Attack Hits Aggravate any Bleeding on targets which is older than 4 seconds
+6695	Mana Flask Recovery and Damage from Mana	Context		Seconds since mana flask, Damage taken, Available mana	Seconds since mana flask	20% increased Mana Recovery from Flasks | 2% of Damage is taken from Mana before Life if you've | used a Mana Flask in the past 8 seconds
+7062	Reusable Ammunition	Context		?Reloaded recently, #Bolts fired		Bolts fired by Crossbow Attacks have 30% chance to not | expend Ammunition if you've Reloaded Recently
+8607	Lavianga's Brew	Context		Seconds since mana flask	Seconds since mana flask	30% increased Mana Cost Efficiency of Attacks if you've | used a Mana Flask in the past 8 seconds
+8916	Bashing Beast	Context		Seconds since shifted heavy stun		Enemies you Heavy Stun while Shapeshifted are Intimidated for 6 seconds
+9085	Crimson Assault	Context		Base bleed DPS, ~Duration increase %, Seconds between applications		Bleeding you inflict is Aggravated | Base Bleeding Duration is 1 second | 50% more Magnitude of Bleeding you inflict
+9290	Coagulation	Build	~Net bleed magnitude increase %			Increases and reductions to Magnitude of Bleeding also apply to Blood Ground damage over time | 20% more Area of Effect of Ground Surfaces you create
+9323	Craving Slaughter	Context		Seconds since Glory skill		+15 maximum Rage if you've used a Skill that Requires Glory in the past 20 seconds
+9444	One with the Storm	Context		#Power charges consumed		Quarterstaff Skills that consume Power Charges count as consuming an additional Power Charge
+10451	Teachings of the Brotherhood	Context		?Entering stealth, ES recharge delay s		-1 second to Energy Shield Recharge Delay when you enter Stealth | 40% increased Mana Regeneration rate while in Stealth
+10500	Mighty Tower	Build	@Block, %Block cap			3% increased Damage with Shield Skills per 2% Chance to Block Attack Damage
+10873	Bestial Rage	Context		#Rage		Gain 1 Rage on Melee Hit | Every 10 Rage also grants 12% increased Physical Damage
+11392	Molten Being	Context		Physical damage incoming		Gain 5% of Damage as Extra Fire Damage | 5% of Physical Damage taken as Fire Damage
+11526	Sniper	Context		Distance in metres		Arrows gain Critical Damage Bonus as they travel farther, up to | 50% increased Critical Damage Bonus after 7 metres
+11645	Glaciated	Context		Detonation time s		Fragment Skills have 10% increased Area of Effect per second of Detonation Time
+12324	Infusion Chance	Context		#Infusions collected	#Infusions collected	5% chance when collecting an Elemental Infusion to gain an | additional Elemental Infusion of the same type
+12750	Vale Shelter	Context		Seconds elapsed		Charms gain 0.2 charges per Second
+12906	Sitting Duck	Context		Seconds since unpin		40% increased Attack Damage against Maimed Enemies | Enemies are Maimed for 4 seconds after becoming Unpinned
+13228	Gain Maximum Power Charges on Gaining Power Charge	Context		#Power charges after normal gain, #Power charge limit	#Power charges after normal gain, #Power charge limit	2% chance that if you would gain Power Charges, you instead gain up to | your maximum number of Power Charges
+13468	Give Up Your Essence	Partial	Maximum life	#Allies affected	#Allies affected	Allies in your Presence Regenerate 2% of your Maximum Life per second | 30% increased Life Cost of Skills
+13542	Loose Flesh	Context		Elemental damage taken		20% of Elemental Damage taken Recouped as Life
+13693	Rhythm of Ice	Context		#Monster power		20% increased Cold Damage | 5% Surpassing chance per monster Power for Freeze you inflict to be Consumable +1 time before being removed
+14540	Unwavering Stance	Context		Normal heavy stun buildup, ?Sprinting		Cannot be Light Stunned | Hits taken while Sprinting only cause 35% Heavy Stun buildup | Movement Speed bonus from Sprinting is halved
+14793	Embrace the Night	Partial	#Character level	Nightguard reserved, Eligible incoming loss		You have no Spirit | Base Maximum Nightguard is 100 | +10 to Maximum Nightguard per Level | If you would lose Energy Shield or Life from taking Damage, Reserve that much Nightguard instead if able | Nightguard Reservation lasts for 5 seconds
+15287	Might of the Ossuary	Context		?Pinned monster, %Physical damage reduction		Hits ignore Physical Damage Reduction of Pinned Enemy Monsters
+15606	Thrill of the Fight	Context		#Glory consumed within 6s		Consuming Glory grants you 3% increased Attack damage per Glory consumed for 6 seconds, up to 60%
+15617	Heavy Drinker	Context		Life flask recovery applied, Seconds since use		30% increased Life Recovery from Flasks | Life Flasks applied to you grant Guard for 4 seconds equal to 8% of the Life Recovery they apply
+16150	Inspiring Ally	Build	~Net companion damage increase %			Increases and Reductions to Companion Damage also apply to you
+16618	Jack of all Trades	F7	@Strength, @Dexterity, @Intelligence			2% increased Damage per 5 of your lowest Attribute
+17600	Brother in Arms	Context		Life leeched from hits		Leeching Life from your Hits causes your Companion to also Leech the same amount of Life
+17825	Tactical Retreat	Context		?Surrounded		+0.5 metres to Dodge Roll distance while Surrounded | 10% increased Movement Speed while Surrounded
+18081	Call Upon the Deep	Context		#Glory skill uses in 6s		Damage Penetrates 20% Elemental Resistances for each time you've used a Skill that Requires Glory in the past 6 seconds
+18357	Torturer's Thrill	Context		#Impales extracted in 8s		4% increased Impale Magnitude per Impale you have extracted in the past 8 seconds, up to 40%
+18419	Tawhoa's Cultivation	Context		?Totem active	?Totem active	Regenerate 1% of maximum Life per second while you have a Totem | +1% to Maximum Elemental Resistances while you have a Totem | +10% to Cold Resistance while you have a Totem | +10% to Fire Resistance while you have a Totem | +10% to Lightning Resistance while you have a Totem
+19044	Arcane Intensity	F7	@Mana			3% increased Spell Damage per 100 maximum Mana
+19288	Glancing Blows	Context		%Evade chance, %Deflect chance		Chance to Evade is Unlucky | Chance to Deflect is Lucky
+20677	Oath of the Brotherhood	Context		?Stealth broken, #Remnants nearby		Collect all Remnants in your Presence when Stealth breaks | Remnants you create have 20% increased effect
+21206	Explosive Impact	Context		#Burning kills, Average monster max life		15% increased Area of Effect | Burning Enemies you kill have a 5% chance to Explode, dealing a | tenth of their maximum Life as Fire Damage
+21877	Whispers from the Dark	Context		Metres from nearest shade		Enemies within 2 metres of your Shades are Haunted
+22247	Vial of Tainted Blood	Context		?Next strike after life flask, Physical hit before boost		Your next Strike Skill is Vampirically Boosted after using a Life Flask
+22532	Fearful Paralysis	Context		Seconds since immobilisation		Enemies are Intimidated for 4 seconds when you Immobilise them
+22967	Vigilance	Context		#Successful blocks	#Successful blocks	12% increased Block chance | 10 Life gained when you Block | +2% to maximum Block chance
+23362	Slippery Ice	Context		?Dodge rolling		25% reduced Effect of Chill on you | You are Unaffected by Chill while Dodge Rolling
+23537	Champion of Theopolis	Context		Seconds since entering blood stance		Gain Champion of Theopolis for 8 seconds when you enter a Blood Stance
+23557	Tawhoa's Overgrowth	Partial	?Fissure, ?Strike, ?Slam	?Overgrown melee totem		Your Melee Totems can be Overgrown | nSkills used by Overgrown Totems have: | Fissures Branch an additional time | Strikes deal Splash Damage | Slams have 25% chance to cause an additional Aftershock
+23630	Self Immolation	Context		#Ignites inflicted		Ignites you cause are reflected back to you | 40% reduced Magnitude of Ignite on you
+23685	Emergency Cork	Context		?Life flask used, ?Bleeding, ?Corrupted Blood		Remove Corrupted Blood from you when you use a Life Flask | 40% of Life Flask Recovery applied Instantly when on Low Life | Remove Bleeding on you when you use a Life Flask
+23939	Glazed Flesh	Context		Damage taken		4% of Damage Taken Recouped as Life, Mana and Energy Shield
+24764	Infusing Power	Context		#Infusions collected	#Infusions collected	10% chance when collecting an Elemental Infusion to gain an | additional Elemental Infusion of the same type
+25100	Oasis	Context		Flask recovery		Cannot use Charms | 30% more Recovery from Flasks
+25362	Chakra of Impact	Context		#Combo consumed		20% increased Attack Damage | Skills deal 8% increased Damage per Combo consumed, up to 40%
+25619	Sand in the Eyes	Context		?Blind inflicted by hit		9% increased Attack Speed | Blind you inflict with Hits against Enemies is also applied to You
+25823	Rongokurai's Grace	Context		?Totem active	?Totem active	50% more Armour from Equipped Boots while you have a Totem | Hits against you have 50% reduced Critical Damage Bonus while you have a Totem | 25% of Armour also applies to Elemental Damage while you have a Totem
+26563	Bone Spike	Context		#Defilers available	#Defilers available	Bone Spells remove 1 Defiler if able to gain 30% increased Critical Hit Chance
+27290	Heavy Blade	Context		#Enemies killed recently	#Enemies killed recently	Sword Skills have 3% increased Area of Effect per Enemy killed Recently, up to a maximum of 30%
+27417	Prospero's Pact	Context		#Trap order after stealth	#Trap order after stealth	Traps Triggered by breaking Stealth grant bonuses to the skills they Trigger based on order Triggered: | First Trap: 11% chance for Damage with Hits to be Lucky | Second Trap: 33% chance for Damage with Hits to be Lucky | Third Trap: 66% chance for Damage with Hits to be Lucky
+27491	Heavy Buffer	Context		Damage taken		40% increased maximum Energy Shield | 5% of Damage taken bypasses Energy Shield
+27512	Viridi's Boon	Context		?Onslaught from flask active, ?Life flask used while poisoned		Gain Onslaught when you use a Flask | Remove Poison on you when you use a Life Flask
+28329	Hoarfrost	Context		?Fragment triggered recently		Fragment Skills fire 3 additional Projectiles if no Fragments have been triggered Recently | Fragment Skills have 25% increased Freeze Buildup
+28408	Invigorating Hate	Partial	Maximum life	#Rage spent returning to human, Missing life		Consume all Rage when Shapeshifting to Human form to recover 1% of maximum life per Rage Consumed
+28492	Iron Reflexes	Build	Evasion before conversion			Converts all Evasion Rating to Armour
+28542	The Molten One's Gift	Context		?Target armour fully broken, %Effective fire damage taken increase		+10% to Fire Resistance | 15% increased effect of Fully Broken Armour | Fully Broken Armour you inflict also increases Fire Damage Taken from Hits
+28613	Roaring Cries	Context		#Warcry power		Warcries have a minimum of 10 Power
+28975	Pure Power	Context		Maximum lightning damage		10% more Maximum Lightning Damage
+29726	Catalytic Trigger	Context		#Ailments on kill		10% chance per Ailment on Enemies you kill to gain a Cooldown use of your Traps
+29762	Guttural Roar	Context		?Enemy debilitated by warcry		25% increased Warcry Speed | Warcries Debilitate Enemies | Warcry Skills have 25% increased Area of Effect
+29875	Fortified Flask	Context		Seconds since mana flask, Damage taken, Available mana	Seconds since mana flask	20% of Damage is taken from Mana before Life if you've | used a Mana Flask in the past 8 seconds
+29881	Surging Beast	Context		?Returned to human, Seconds shifted		Gain Arcane Surge when you Shapeshift to Human form after | being Shapeshifted for at least 8 seconds
+30985	Infusion Chance	Context		#Infusions collected	#Infusions collected	5% chance when collecting an Elemental Infusion to gain an | additional Elemental Infusion of the same type
+31172	Falcon Technique	F7	@Dexterity			1% increased Attack Speed per 20 Dexterity, up to a maximum of 12%
+31433	Catalysis	Context		Incoming physical hit		20% increased Elemental Damage with Attacks | 5% of Physical Damage from Hits taken as Damage of a Random Element
+31925	Warding Fetish	Context		#Curses on you	#Curses on you	30% increased Damage per Curse on you | 30% reduced effect of Curses on you | 60% increased Energy Shield from Equipped Focus
+31955	Voll's Protection	Context		#Successful blocks	#Successful blocks	+15% of Armour also applies to Elemental Damage | 10% faster start of Energy Shield Recharge | 10% increased Block chance | Gain 10 Energy Shield when you Block | Recover 10 Life when you Block
+32151	Crystalline Resistance	Context		#Red supports, #Green supports, #Blue supports	#Red supports, #Green supports, #Blue supports	+1% to all Maximum Elemental Resistances if you have at | least 5 Red, Green and Blue Support Gems Socketed
+32349	Giant's Blood	Context		Base martial requirement, Life from strength before penalty		You can wield Two-Handed Axes, Maces and Swords in one hand | Triple Attribute requirements of Martial Weapons | Inherent Life granted by Strength is halved
+32655	Hunting Companion	Context		?Beast target, ?Companion nearby	?Companion nearby	20% increased Culling Strike Threshold | Culling Strike against Beasts while your Companion is in your Presence
+33229	Bone Armour	Context		#Defilers available, Physical hit	#Defilers available	Take -150 Physical Damage from Hits while you have Defiler | Lose 1 Defiler when you take Physical Damage from a Hit
+33255	Emergency Aid	Context		?Companion reaches low life, ?Life flask usable		Your Companions use your Life Flasks when reaching Low Life
+33369	Vaal Pact	Context		Normal life leech amount		50% more amount of Life Leeched | Leech Life 67% less quickly | Cannot Recover Life other than from Leech | Life Leech effects are not removed when Unreserved Life is Filled
+33420	Trarthan Ingenuity	Context		#Mana flask charges		You can use Grenade Skills with any Main Hand Martial Weapon | Grenade Skills require consuming 10 Mana Flask charges
+33496	Chance for Branching Fissures	Build	?Using fissures			12% Surpassing Chance for Fissures to Branch an additional time
+33755	Instilled Venom	Context		#Necrotic poisons	#Necrotic poisons	15% increased Poison Duration | 10% chance to Wither on Hit for 4 seconds per Necrotic Poison on targets
+33922	Stripped Defences	Context		?Applying exposure		Exposure you inflict lowers Resistances by an additional 5%
+34340	Mass Rejuvenation	Partial	Maximum life	#Allies affected	#Allies affected	Allies in your Presence Regenerate 1% of your Maximum Life per second | Regenerate 0.5% of maximum Life per second
+34497	Heartstopper	Context		Damage over time, Seconds since DoT started		Take 50% less Damage over Time if you've started taking Damage over Time in the past second | Take 50% more Damage over Time if you haven't started taking Damage over Time in the past second
+35220	Ruination	Build	?Using fissures			30% Surpassing Chance for Fissures to Branch an additional time
+35809	Reinvigoration	Context		Seconds since life flask		5% increased Skill Speed | 20% increased Flask Effect Duration | Regenerate 1% of maximum Life per Second if you've used a Life Flask in the past 10 seconds
+35966	Heart Tissue	Context		?Hit recently		Regenerate 0.5% of maximum Life per second if you have been Hit Recently | 10% of Damage taken Recouped as Life
+36507	Vile Mending	Context		Minion maximum life		Minions have 20% increased maximum Life | Minions Regenerate 3% of maximum Life per second | Minions have +13% to Chaos Resistance
+36776	Veil Beyond Death	Context		Shade physical damage		Your Shades are Spectral
+36976	Marked for Death	Context		?Target marked		Culling Strike against Enemies you Mark
+37484	Primal Hunger	Context		Base maximum rage, #Rage spent recently		100% more Maximum Rage | Regenerate 1 Rage per second per 4 Rage spent Recently | No Rage effect
+37514	Whirling Assault	Context		?Critical hit		8% increased Attack Speed with Quarterstaves | Knocks Back Enemies if you get a Critical Hit with a Quarterstaff
+37688	Devastating Devices	Context		#Trap order after stealth	#Trap order after stealth	Traps Triggered by breaking Stealth gain bonuses based on order Triggered: | First Trap: +10% Surpassing chance to Rearm | Second Trap: +20% Surpassing chance to Rearm | Third Trap: +40% Surpassing chance to Rearm
+37787	Mana Flask Recovery and Damage from Mana	Context		Seconds since mana flask, Damage taken, Available mana	Seconds since mana flask	20% increased Mana Recovery from Flasks | 2% of Damage is taken from Mana before Life if you've | used a Mana Flask in the past 8 seconds
+37872	Presence Present	Context		#Nearby allies		Allies in your Presence have +100 to Accuracy Rating | 35% increased Attack Damage while you have an Ally in your Presence
+38545	Mana Flask Recovery and Damage from Mana	Context		Seconds since mana flask, Damage taken, Available mana	Seconds since mana flask	20% increased Mana Recovery from Flasks | 2% of Damage is taken from Mana before Life if you've | used a Mana Flask in the past 8 seconds
+38570	Demolitionist	Context		#Different grenades fired in 8s		Gain 4% of Damage as Extra Fire Damage for | every different Grenade fired in the past 8 seconds
+38628	Escalating Toxins	Context		#Poisons inflicted recently		10% increased Poison Duration for each Poison you have inflicted Recently, up to a maximum of 100%
+39102	Gain Maximum Power Charges on Gaining Power Charge	Context		#Power charges after normal gain, #Power charge limit	#Power charges after normal gain, #Power charge limit	2% chance that if you would gain Power Charges, you instead gain up to | your maximum number of Power Charges
+40292	Nimble Strength	F7	@Strength			10% increased Attack Damage | Gain Accuracy Rating equal to your Strength
+40926	Despoliation	Context		?Empowered fissure		Fissures created by Empowered Attacks create Jagged Ground with a radius of 2 metres at the end of the Fissures
+41394	Invigorating Archon	Context		?Archon active		Archon Buffs also grant +20% to all Elemental Resistances | Archon Buffs also grant 10% increased Movement Speed
+41601	Festering Wounds	Context		#Impales on target	#Impales on target	20% increased Poison Duration | 1% increased Magnitude of Poison you inflict per Impale on target
+41935	Hide of the Bear	Context		?Shapeshifted	?Shapeshifted	25% increased Stun Threshold while Shapeshifted | 40% increased Armour while Shapeshifted | +1% to Maximum Fire Resistance while Shapeshifted
+42045	Archon of the Blizzard	Context		?ES recharge began		Gain Elemental Archon when your Energy Shield Recharge begins
+42680	Blackflame Covenant	Context		Fire spell base fire damage		Fire Spells Convert 100% of Fire Damage to Chaos Damage | Chaos Damage from Fire Spells Contributes to Flammability and Ignite Magnitudes | Ignite inflicted with Fire Spells deals Chaos Damage instead of Fire Damage
+42959	Low Tolerance	Context		?Target already poisoned	?Target already poisoned	60% increased Magnitude of Poison you inflict on targets that are not Poisoned
+43235	Chance for Branching Fissures	Build	?Using fissures			12% Surpassing Chance for Fissures to Branch an additional time
+43250	Adaptive Skin	Context		?Hit by fire recently, ?Hit by cold recently, ?Hit by lightning recently		+1% to Maximum Resistances of each Elemental Damage Type you have been Hit with Recently
+43370	Champion of Sarn	Context		Seconds since entering sand stance		Gain Champion of Sarn for 8 seconds when you enter a Sand Stance
+43486	Gain Maximum Power Charges on Gaining Power Charge	Context		#Power charges after normal gain, #Power charge limit	#Power charges after normal gain, #Power charge limit	2% chance that if you would gain Power Charges, you instead gain up to | your maximum number of Power Charges
+43711	Thornhide	Build	?Using thorns			+6% to Thorns Critical Hit Chance
+44017	Resolute Technique	Context		Base accuracy		Accuracy Rating is Doubled | Never deal Critical Hits
+44322	Substitution	Context		Damage taken by shades		You Recoup 10% of damage taken by your Shades as Life | Shades have 25% increased maximum Life
+44373	Wither Away	Context		?Unwithered enemy entering presence		Unwithered enemies are Withered for 8 seconds when they enter your Presence | 20% increased Withered Magnitude
+44424	For Battle	Context		Seconds since boosted killing blow		Gain Onslaught for 8 seconds on Killing Blow with Boosted Skills
+44765	Momentum	Context		Armour movement penalty %		Ignore all Movement Penalties from Armour | 5% reduced Slowing Potency of Debuffs on You
+45202	Ancestral Bond	Context		#Base totem limit, Available spirit		Your Totem Limit is doubled | No Charge requirement for placing Totems | Totems reserve 75 Spirit each
+45599	Lay Siege	Build	@Block, %Block cap			1% increased Damage per 1% Chance to Block
+45612	Defensive Reflexes	Context		#Successful blocks	#Successful blocks	12% increased Block chance | 5 Mana gained when you Block
+45874	Proliferating Weeds	Build	?Using fissures			Fissure Skills have +1 to Limit
+46124	Arcane Remnants	Partial	Maximum mana	?Remnant collected recently		Regenerate 2% of maximum Mana per second if you have collected a Remnant Recently
+47418	Warding Potions	Context		?Used mana flask, #Curses on you	#Curses on you	10% reduced Flask Charges used from Mana Flasks | Remove a Curse on you when you use a Mana Flask
+47490	For Honour	Context		#Boosted skill uses		Skills gain 1 Glory when you use a Boosted Skill
+47635	Overload	Context		?Low mana		Damage Penetrates 10% Lightning Resistance if on Low Mana | Damage Penetrates 15% Lightning Resistance
+47759	Whispers of Doom	Context		Base curse activation delay s		You can apply an additional Curse | Double Activation Delay of Curses
+47994	Careful Planning	Context		#Trap order after stealth	#Trap order after stealth	Traps Triggered by breaking Stealth grant bonuses to the skills they Trigger based on order Triggered: | First Trap: 50% increased Damage | Second Trap: 50% increased Immobilisation Buildup | Third Trap: 50% increased Magnitude of Non-Damaging Ailments
+48418	Hefty Unit	F7	@Strength			+3 to Stun Threshold per Strength
+48549	Aspect of the Sisters	Context		?Enemy has elemental ailment, ?Exposure applied		20% increased Exposure Effect | 20% increased Magnitude of Non-Damaging Ailments you inflict | Exposure you inflict does not expire on Enemies affected by an Elemental Ailment
+48925	Blessing of the Moon	Context		#Enemies frozen in 8s		8% increased Skill Effect Duration per Enemy you've Frozen in the past 8 seconds, up to 40%
+49214	Blood of the Wolf	Context		?Shapeshifted	?Shapeshifted	15% increased amount of Life Leeched while Shapeshifted | 15% increased Life Regeneration rate while Shapeshifted | +1% to Maximum Cold Resistance while Shapeshifted
+49363	Wildsurge Incantation	Partial	?Storm or plant spell	Base damage, Cost, Duration s		Storm and Plant Spells: | deal 50% more damage | cost 50% less | have 75% less duration
+49467	Vampiric Embrace	Context		?At maximum Satiated		You have Onslaught while at maximum Satiated
+49547	Scarred Faith	Context		Physical damage prevented, #Monster power		5% of Physical Damage prevented Recouped as Energy Shield per monster Power | Energy Shield does not Recharge | You cannot Recover Energy Shield from Regeneration | You cannot Recover Energy Shield to above Armour
+49770	Blade Transistor	Context		#Buried blades nearby	#Buried blades nearby	2% increased Magnitude of Shock you inflict per Buried Blade in your Presence
+49819	Commandments of Silence	Context		Darkness spent in 8s		1% Increased Blind Effect per Darkness spent in the last 8 seconds up to 30% | 1% Increased Chaos Damage per Darkness spent in the last 8 seconds up to 30%
+51602	Unsight	Context		#Enemies near marked target, ?Mark active		Enemies near Enemies you Mark are Blinded | Enemies you Mark cannot deal Critical Hits
+51850	Path of the Renegade	Build	Armour			+8% to Chaos Resistance | +20% of Armour also applies to Chaos Damage
+51868	Molten Carapace	Context		?Ignited		50% increased Armour while Ignited | +2% to Maximum Fire Resistance while Ignited | 50% increased Fire Damage while Ignited
+52618	Boon of the Beast	Context		Seconds spent shifted, Seconds since return to human		When you Shapeshift to Human form, gain 10% increased Spell Damage per second you were Shapeshifted, up to a maximum of 80%, for 8 seconds
+52684	Blistering Sandstorm	Context		#Blinded enemies nearby		5% increased Physical Damage per Blinded Enemy in your Presence
+52880	Vampiric Transfusion	F7	Maximum life			Regenerate 1% of maximum Life per second | Remove Corrupted Blood equal to 2% of your maximum Life per second
+53187	Warlord Berserker	Context		?Gained rage recently, #Nearby allies		40% reduced Presence Area of Effect | Allies in your Presence Regenerate 5 Rage per second if you have gained Rage Recently
+53237	Bladekeeper	Context		#Buried blades nearby	#Buried blades nearby	2% increased Rage effect per Buried Blade in your Presence
+53607	Fortified Location	Context		#Summoned totems nearby		10% increased Armour and Evasion Rating per Summoned Totem in your Presence | 10% increased Attack Damage per Summoned Totem in your Presence
+53683	Efficient Loading	Context		Reload time s		30% chance when you Reload a Crossbow to be immediate
+53910	Forbidden Path	Build	?Using minions			5% reduced maximum Life | -10% to all Elemental Resistances | Minions Recoup 30% of Damage taken as Life | Minions Gain 20% of Elemental Damage as Extra Chaos Damage
+54031	The Great Boar	F7	@Dexterity			+1 to Stun Threshold per Dexterity | +1 Life per 4 Dexterity | +5 to Strength
+54289	Gift of the Plains	Context		#Power charges after normal gain, #Power charge limit	#Power charges after normal gain, #Power charge limit	10% chance that if you would gain Power Charges, you instead gain up to | your maximum number of Power Charges
+54425	Celestial Concoction	Partial	~Mana regen rate increase %	Flask mana before modifier		Increases and Reductions to Mana Regeneration Rate also | apply to amount of Mana Recovered by Flasks
+54603	Cataclysm	Context		Fissure lifetime s		Your Molten Fissures Aftershock every 4 seconds
+54911	Firestarter	Context		?Target ignited		80% increased Flammability Magnitude | Enemies Ignited by you have -5% to Fire Resistance
+55048	Pain Attunement	Context		Seconds since hit on low life		Deal 20% more Damage for 8 seconds when you are Hit by an Enemy when on Low Life | Hits against you have 50% more Critical Damage Bonus
+55114	Specialty Sapper	Context		?Electrocute applied, ?Freeze applied		Electrocute you inflict with Hazards can be Consumed an additional time | Freeze you inflict with Hazards can be Consumed an additional time | Hazards have 10% Surpassing Chance to Rearm
+55208	Arcane Archery	Partial	?Wand present	Normal wand bonus		You can equip a Wand while wielding a Bow | 50% less bonuses gained from Equipped Wand
+55450	Rallying Form	Context		?Shapeshifted, ?Companion nearby	?Shapeshifted, ?Companion nearby	Companions in your Presence have Onslaught while you are Shapeshifted
+55958	Sanguinic Corruption	Context		Enemy maximum life, Seconds on blood ground		Your Blood Ground applies Blood Fever on enemies, causing them to gain 2% of their maximum Life as Corrupted Blood per second
+55982	Necrosectomy	Context		#Necrotic poisons	#Necrotic poisons	15% increased Impale Magnitude per Necrotic Poison on target, up to a maximum of 45%
+56016	Passthrough Rounds	Context		?Armour fully broken		Projectiles Pierce enemies with Fully Broken Armour | 20% increased Physical Damage
+56112	Extinguishing Exhalation	Context		?Warcry while ignited		Remove Ignite when you Warcry
+56388	Reinforced Rallying	Context		?Banner placed, #Damaging ailments		Banner Skills have 15% increased Aura Magnitudes | Remove all Damaging Ailments on you when you place a Banner
+56997	Heavy Contact	Context		?Hit heavy stuns		Hits that Heavy Stun Enemies have Culling Strike
+57388	Overwhelming Strike	Context		?Critical hit, Normal stun buildup		25% increased Critical Damage Bonus for Attack Damage | 30% more Stun Buildup with Critical Hits
+57513	Eldritch Battery	Context		Maximum ES before conversion, Maximum mana before conversion, Base mana cost		Convert 100% of maximum Energy Shield to maximum Mana | Mana Costs are Doubled
+57538	Blighted Barbs	Context		#Impales on target	#Impales on target	2% increased Magnitude of Curses you inflict on targets per Impale on them up to 20%
+58817	Artillery Strike	Build	?Ballista in use			+1 to Ballista Totem Limit | 15% increased Area of Effect while you have a Totem
+59263	Ripping Blade	Context		#Enemies killed recently	#Enemies killed recently	2% increased Attack Speed with Swords per Enemy killed Recently, up to a maximum of 20%
+59387	Infusion of Power	Context		#Elemental infusions consumed		Gain a Power Charge when you consume an Elemental Infusion
+59451	Withering Disintegration	Context		#Withered stacks		Withered you inflict also increases Chaos Hit Damage Taken | You deal no Damage over Time
+60267	The Cup Runneth Over	Context		?Low mana at flask use, ?Unreserved mana filled		Mana Flask Effects are not removed when Unreserved Mana is Filled if used while on Low Mana | Mana Flasks gain 0.5 charges per Second while they have less than 10 charges
+60404	Perfect Opportunity	Context		?Target heavy stunned, Minimum hit, Maximum hit		30% increased Stun Buildup | Damage with Hits is Lucky against Heavy Stunned Enemies
+60619	Scales of the Wyvern	Context		?Shapeshifted	?Shapeshifted	20% faster start of Energy Shield Recharge while Shapeshifted | 20% increased Energy Shield Recharge Rate while Shapeshifted | +1% to Maximum Lightning Resistance while Shapeshifted
+60764	Feathered Fletching	Build	~Net projectile speed increase %			Increases and Reductions to Projectile Speed also apply to Damage with Bows
+60955	Kaom's Roar	Context		#Active molten fissures		Your Warcries cause your Molten Fissures to Aftershock
+60992	Nurturing Guardian	Context		Life recovery from flask		Life Recovery from your Flasks also applies to your Companions
+61197	Sanguine Rite	Context		Seconds standing on Blood Ground		Gain 1 Satiated each second while standing on Blood Ground
+61942	Lord of the Wilds	Partial	?Non-unique sceptre, ?Talisman equipped	Base spirit		You can equip a non-Unique Sceptre while wielding a Talisman | 50% less Spirit | Non-Minion Skills have 50% less Reservation Efficiency
+62455	Bannerman	Context		Seconds since leaving banner		Banner Buffs linger on you for 2 seconds after you leave the Area
+62609	Ramako's Solstice	Context		Totem age s, #Nearby allies, ?Totem active	?Totem active	8% increased Attack Speed while you have a Totem | Your Totems grant Onslaught to allies in their Presence if they have been Summoned for 4 seconds
+63031	Glorious Anticipation	Context		Seconds elapsed, #Rare and unique monsters nearby		Skills gain 1 Glory every 2 seconds for each Rare or Unique monster in your Presence
+63451	Cranial Impact	Context		#Heavy stuns on rare or unique enemies		30% increased Stun Buildup | Gain an Endurance Charge when you Heavy Stun a Rare or Unique Enemy
+63541	Brush Off	Context		Deflected critical hit before prevention		15% increased Armour | Prevent +15% of Damage from Deflected Critical Hits
+63739	Vigorous Remnants	Context		?Collected remnant recently		Regenerate 2% of maximum Life per second if you have collected a Remnant Recently
+64327	Defender's Resolve	Context		Time to empty heavy stun buildup s		12% increased Block chance | Your Heavy Stun buildup empties 50% faster
+64601	Hollow Palm Technique	Partial	?Both hands empty	#Skill level 1-40		Can Attack as though using a Quarterstaff while both of your hand slots are empty | Unarmed Attacks that would use an Equipped Quarterstaff's damage have: | Base Unarmed Physical damage replaced with damage based on their Skill Level | 1% more Attack Speed per 75 Item Evasion on Equipped Armour Items | +0.1% to Critical Hit Chance per 10 Item Energy Shield on Equipped Armour Items
+65193	Viciousness	Context		#Enemies within two metres		3% increased Attack Speed per Enemy within 2 metres | +10 to Dexterity
+65256	Pefected Priming	Context		Seconds armed		Hazards gain 25% Critical Damage Bonus per second while armed, up to 100%

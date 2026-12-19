@@ -1,0 +1,642 @@
+﻿Support	Tier	Tags	Handling	Interaction	Parry	Bloodied Blade	Blade Conduit	Conduit of the Stormy Seas	Charged Slash	Fireball
+Abiding Hex	2	Curse	Conditional estimate	Spend power charge for longer curses  /  Conditional estimate  ?Duration ?Power	-	-	-	-	-	-
+Abundant Remnants I	2	Remnant	Estimate / source	Extra remnants  /  Estimate / source  +Remnant	-	-	-	-	-	-
+Abundant Remnants II	4	Remnant	Estimate / source	Extra remnants  /  Estimate / source  +Remnant	-	-	-	-	-	-
+Accelerated Growth	2	Spell, Attack, Trigger, AoE, Physical, Plant	Conditional estimate	Bloom explosion on overgrowth  /  Conditional estimate  ?Area ?Plant	-	-	-	-	-	-
+Acrimony	2		Estimate / source	Non-ailment damage and reduced enemy regeneration  /  Estimate / source  +DoT	-	-	-	-	-	-
+Acute Affliction	5	Duration	Conditional estimate	Non-ailment effects up to one second  /  Conditional estimate  ?DoT	Listed	Listed	Listed	Listed	Listed	Listed
+Adhesive Grenades I	2	Grenade	Behaviour only	Grenades stop on landing  /  Behaviour only	-	-	-	-	-	-
+Adhesive Grenades II	3	Grenade	Conditional estimate	More damage after sitting still  /  Conditional estimate  ?Hit	-	-	-	-	-	-
+Admixture	1	Physical, Chaos	Conditional estimate	Cross-ailment payoff  /  Conditional estimate  ?BleedScale ?PoisonScale	Listed	Listed	Listed	Listed	Listed	Listed
+Advancing Storm	4	Storm	Behaviour only	Storm starts at caster and moves  /  Behaviour only	-	-	-	-	-	-
+Aftershock I	2	Attack, Melee, Slam	Conditional estimate	Chance of another slam impact  /  Conditional estimate  +Aftershock ?Slam	-	-	-	-	-	-
+Aftershock II	4	Attack, Melee, Slam	Conditional estimate	Chance of another slam impact  /  Conditional estimate  +Aftershock ?Slam	-	-	-	-	-	-
+Ahn's Citadel	1	Lineage	Behaviour only	Creation along fissure  /  Behaviour only	-	-	-	-	-	-
+Ailith's Chimes	1	Lineage	Conditional estimate	Conditional power charge  /  Conditional estimate  ?Power	-	-	-	-	-	-
+Alignment I	3	Attack, Projectile	Conditional estimate	Match indicated bow direction  /  Conditional estimate  ?Hit	-	-	-	-	-	-
+Alignment II	4	Attack, Projectile	Conditional estimate	Match indicated bow direction  /  Conditional estimate  ?Hit	-	-	-	-	-	-
+Alignment III	1	Attack, Projectile	Conditional estimate	Match indicated bow direction  /  Conditional estimate  ?Hit	-	-	-	-	-	-
+Amanamu's Tithe	1	Lineage	Conditional estimate	Abyss modifier on cull  /  Conditional estimate  ?Cull	Listed	Listed	Listed	Listed	Listed	Listed
+Ambrosia I	2		Conditional estimate	Spend mana flask charges for lightning  /  Conditional estimate  ?Flask ?Lightning	Listed	Listed	Listed	Listed	Listed	Listed
+Ambrosia II	3		Conditional estimate	Spend mana flask charges for lightning  /  Conditional estimate  ?Flask ?Lightning	Listed	Listed	Listed	Listed	Listed	Listed
+Ammo Conservation I	2	Ammunition, Projectile	Estimate / source	Chance to conserve bolt and reduce reload pressure  /  Estimate / source  +Ammo ~Reload	-	-	-	-	-	-
+Ammo Conservation II	4	Ammunition, Projectile	Estimate / source	Chance to conserve bolt and reduce reload pressure  /  Estimate / source  +Ammo ~Reload	-	-	-	-	-	-
+Amplification	2	Lightning	Estimate / source	Greater shock effect  /  Estimate / source  +Shock	Listed	Listed	Listed	Listed	Listed	Listed
+Ancestral Advantage	3	Attack, Melee	Conditional estimate	Boost next strike or slam  /  Conditional estimate  ?Melee	-	Listed	-	-	-	-
+Ancestral Call I	4	Attack, Melee, Strike	Conditional estimate	Periodic ancestral boost  /  Conditional estimate  ?Melee	-	Listed	-	-	Listed	-
+Ancestral Call II	5	Attack, Melee, Strike	Conditional estimate	Periodic ancestral boost  /  Conditional estimate  ?Melee	-	Listed	-	-	Listed	-
+Ancestral Crescendo	5	Attack, Melee, Strike	Conditional estimate	Boost final strike  /  Conditional estimate  ?Melee	-	-	-	-	-	-
+Ancestral Inferno	4	Spell, Fire	Conditional estimate	Periodic ancestral boost  /  Conditional estimate  ?Fire ?Spell	-	-	-	-	-	Listed
+Arakaali's Lust	1	Lineage	Conditional estimate	Scales with poison stacks  /  Conditional estimate  ?PoisonScale ?Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Arbiter's Ignition	1	Lineage, Spell, Fire	Conditional estimate	Ignite grants Archon  /  Conditional estimate  ?Ignite ?Elemental	-	-	-	-	-	Listed
+Arbiter's Reach	1	Lineage, Buff, Persistent, Duration	Conditional estimate	Periodic guard for allies  /  Conditional estimate  ?Presence	-	-	-	-	-	-
+Arcane Surge	1	Spell, Duration	Conditional estimate	Surge after spending mana  /  Conditional estimate  ?ManaRegen ?CastSpeed	-	-	-	-	-	Listed
+Arjun's Medal	1	Lineage, Ammunition, Projectile	Conditional estimate	Load ammunition on kill  /  Conditional estimate  ?Ammo ?AmmoSustain	-	-	-	-	-	-
+Armour Break II	1	Physical	Conditional estimate	Physical break can grant endurance  /  Conditional estimate  +ArmourBreak +Physical ?Endurance	Listed	Listed	Listed	Listed	Listed	Listed
+Armour Break III	1	Physical	Conditional estimate	Physical break can grant endurance  /  Conditional estimate  +ArmourBreak +Physical ?Endurance	Listed	Listed	Listed	Listed	Listed	Listed
+Armour Demolisher I	1		Estimate / source	Score estimate    +ArmourBreak	Listed	Listed	Listed	Listed	Listed	Listed
+Armour Demolisher II	3		Estimate / source	Score estimate    +ArmourBreak	Listed	Listed	Listed	Listed	Listed	Listed
+Armour Explosion	1	Attack, Warcry, Trigger, AoE, Fire, Payoff	Conditional estimate	Explosion on full break  /  Conditional estimate  ?Fire ?Area +ArmourBreak	Listed	Listed	Listed	Listed	Listed	-
+Armour Implosion	3	Attack, Warcry, Trigger, AoE, Payoff	Conditional estimate	Implosion requires external full break  /  Conditional estimate  -ArmourBreak ?Area	Listed	Listed	Listed	Listed	Listed	-
+Astral Projection	3		Behaviour only	Centre skill on target  /  Behaviour only	-	-	Listed	-	-	-
+Atalui's Bloodletting	1	Lineage, Physical	Estimate / source	Pay some life for extra physical  /  Estimate / source  +Life +Physical	Listed	Listed	Listed	Listed	Listed	Listed
+Atmospheric Mana	5	Buff, Persistent	Conditional estimate	Low mana casting window  /  Conditional estimate  ?Mana	-	-	-	-	-	-
+Atziri's Allure	1	Lineage, Curse	Behaviour only	Bypass curse limit and reflect curse  /  Behaviour only	-	-	-	-	-	-
+Atziri's Call	1	Lineage, Spell, Trigger, AoE	Disabled	Unused record  /  Disabled	-	-	-	-	-	Listed
+Atziri's Communion	1	Lineage, Persistent	Estimate / source	Reserve life instead of spirit  /  Estimate / source  +Life -Spirit	-	-	-	-	-	-
+Atziri's Impatience	1	Lineage	Estimate / source	Faster cooldowns drain resources  /  Estimate / source  +Cooldown +Life +Mana +ES	-	-	Listed	Listed	-	-
+Auto Reload	1	Ammunition, Projectile	Conditional estimate	Reload on heavy stun  /  Conditional estimate  ?StunBuildup ?Ammo	-	-	-	-	-	-
+Barbs I	3	Attack, Melee, Strike	Estimate / source	Add thorns to hits  /  Estimate / source  +Thorns	-	Listed	-	-	Listed	-
+Barbs II	5	Attack, Melee, Strike	Estimate / source	Add thorns to hits  /  Estimate / source  +Thorns	-	Listed	-	-	Listed	-
+Barbs III	1	Attack, Melee, Strike	Estimate / source	Apply thorns twice  /  Estimate / source  ^Thorns	-	Listed	-	-	Listed	-
+Battershout	1	Warcry, Trigger, AoE, Physical, Payoff	Conditional estimate	Consume full break for explosion  /  Conditional estimate  ?Physical ?Area	-	-	-	-	-	-
+Beguiling Shades	3		Conditional estimate	Sacrifice a shade to avoid detection  /  Conditional estimate  ?Shade	-	-	-	-	-	-
+Behead I	2	Attack, Melee, Strike	Behaviour only	Steal one rare modifier on kill  /  Behaviour only	-	Listed	-	-	Listed	-
+Behead II	3	Attack, Melee, Strike	Behaviour only	Steal two rare modifiers on kill  /  Behaviour only	-	Listed	-	-	Listed	-
+Bhatair's Vengeance	1	Attack, Warcry, Cold, Duration	Conditional estimate	Freeze grants cold infusion  /  Conditional estimate  ?Freeze ?Cold	Listed	Listed	Listed	Listed	Listed	-
+Bidding I	2	Minion, Command	Estimate / source	Stronger and more frequent commands  /  Estimate / source  +MinionDamage +Cooldown	-	-	-	-	-	-
+Bidding II	4	Minion, Command	Estimate / source	Stronger and more frequent commands  /  Estimate / source  +MinionDamage +Cooldown	-	-	-	-	-	-
+Biting Frost I	3	Cold, Payoff	Conditional estimate	Consume freeze for damage  /  Conditional estimate  ?Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Biting Frost II	5	Cold, Payoff	Conditional estimate	Consume freeze and leave chill  /  Conditional estimate  ?Hit ?Chill	Listed	Listed	Listed	Listed	Listed	Listed
+Blade Eruption	1	Attack, Trigger, Melee, Sustained, Duration	Estimate / source	Can trigger Buried Blades. Set a nearby count in Blade Transistor for a combat scenario. No assumed uptime.	Listed	Listed	-	Listed	Listed	-
+Blazing Critical	4	Attack, Fire, Duration	Conditional estimate	Critical hits imbue attacks  /  Conditional estimate  ?Crit ?Fire	Listed	Listed	Listed	Listed	Listed	Listed
+Bleed I	1	Physical	Estimate / source	Score estimate    +Bleed	Listed	Listed	Listed	Listed	Listed	Listed
+Bleed II	1	Physical	Estimate / source	Score estimate    +Bleed	Listed	Listed	Listed	Listed	Listed	Listed
+Bleed III	1	Physical	Estimate / source	Score estimate    +Bleed	Listed	Listed	Listed	Listed	Listed	Listed
+Bleed IV	1	Physical	Estimate / source	Score estimate    blocks Bleed	Listed	Listed	Listed	Listed	Listed	Listed
+Blinding Potency	5		Estimate / source	Score estimate    +Blind	Listed	Listed	Listed	Listed	Listed	Listed
+Blindside	1		Conditional estimate	Crit payoff requires external blind  /  Conditional estimate  -Blind ?Crit	Listed	Listed	Listed	Listed	Listed	Listed
+Blood Reave	4	Attack, Melee, Physical	Estimate / source	Kill externally bleeding foe for Blood-Soaked  /  Estimate / source  -Bleed	Listed	Listed	-	Listed	Listed	-
+Bloodlust	1	Attack, Melee, Physical	Conditional estimate	Damage against externally bleeding foes  /  Conditional estimate  -Bleed ?Hit	Listed	Listed	-	Listed	Listed	-
+Bloodthirst	2	Attack, Melee	Conditional estimate	Rage on hit against bleeding  /  Conditional estimate  ?BleedScale ?Rage	Listed	Listed	-	Listed	Listed	-
+Bone Shrapnel	2	Spell, Trigger, AoE, Physical	Conditional estimate	Pinned kill explodes for target life  /  Conditional estimate  -Pin ?Area ?Physical	Listed	Listed	Listed	Listed	Listed	Listed
+Boundless Energy I	2		Estimate / source	Faster meta energy  /  Estimate / source  +EnergyGen	-	-	-	-	-	-
+Boundless Energy II	4		Estimate / source	Faster meta energy  /  Estimate / source  +EnergyGen	-	-	-	-	-	-
+Bounty	2		Conditional estimate	Charges on kill  /  Conditional estimate  ?Flask ?Charm	Listed	Listed	Listed	Listed	Listed	Listed
+Bounty II	1		Conditional estimate	Charges on kill  /  Conditional estimate  ?Flask ?Charm	Listed	Listed	Listed	Listed	Listed	Listed
+Brambleslam	5	Attack, Trigger, Melee, Slam, AoE, Physical, Duration, Hazard, Plant	Conditional estimate	Trigger damaging brambles  /  Conditional estimate  ?Area ?Maim	-	-	-	-	-	-
+Branching Fissures I	1		Estimate / source	Extra narrower branches  /  Estimate / source  +Fissure ~AreaSize	-	-	-	-	-	-
+Branching Fissures II	1		Estimate / source	Extra narrower branches  /  Estimate / source  +Fissure ~AreaSize	-	-	-	-	-	-
+Breachlord's Amalgam	1	Lineage, Projectile, Lightning, Cold	Estimate / source	Return with pierce and new cooldown  /  Estimate / source  +Cooldown +Projectile	-	-	-	-	Listed	-
+Breachlord's Rift	1	Lineage, Lightning, Cold	Conditional estimate	Break and expose after control  /  Conditional estimate  ?Freeze ?Electrocute ?ArmourBreak ?Cold ?Lightning	-	-	-	-	-	-
+Break Endurance	2		Conditional estimate	Full break can grant endurance  /  Conditional estimate  ?ArmourBreak ?Endurance	Listed	Listed	Listed	Listed	Listed	Listed
+Break Posture	3	Attack	Conditional estimate	Daze on full break  /  Conditional estimate  ?ArmourBreak ?Daze	Listed	Listed	Listed	Listed	Listed	-
+Breaking Pin	1	Physical	Conditional estimate	Hits break pinned enemies  /  Conditional estimate  ?Pin ?ArmourBreak	Listed	Listed	Listed	Listed	Listed	Listed
+Brink I	1	Attack, Melee	Estimate / source	Score estimate    +StunBuildup HeavyStunRestricted	Listed	Listed	-	Listed	Listed	-
+Brink II	3	Attack, Melee	Estimate / source	Score estimate    +StunBuildup HeavyStunRestricted	Listed	Listed	-	Listed	Listed	-
+Brittle Armour	3	Physical, Cold	Conditional estimate	Physical payoff against frozen enemies  /  Conditional estimate  ?Freeze ?Physical	Listed	Listed	Listed	Listed	Listed	Listed
+Brutality I	1	Physical	Estimate / source	Score estimate    +Physical less Lightning less Fire less Cold less Chaos less Elemental	Listed	Listed	Listed	Listed	Listed	Listed
+Brutality II	2	Physical	Estimate / source	Score estimate    +Physical less Lightning less Fire less Cold less Chaos less Elemental	Listed	Listed	Listed	Listed	Listed	Listed
+Brutus' Brain	1	Lineage, Minion	Estimate / source	Minions neither take nor deal damage  /  Estimate / source  -MinionDamage	-	-	-	-	-	-
+Burgeon I	1	Channelling	Conditional estimate	Scale with channel time  /  Conditional estimate  ?Hit	Listed	Listed	-	-	-	-
+Burgeon II	4	Channelling	Conditional estimate	Scale with channel time  /  Conditional estimate  ?Hit	Listed	Listed	-	-	-	-
+Burning Inscription	4	Trigger, AoE, Fire, Duration	Conditional estimate	Expiry creates mana-scaled burning ground  /  Conditional estimate  +Mana ?Ignite ?GroundDuration	-	-	-	-	-	-
+Burst Nova	4	Projectile	Estimate / source	Circular extra shots with cooldown and lower damage  /  Estimate / source  +Cooldown ~Hit +ProjectileCount	-	-	-	-	Listed	Listed
+Bursting Plague	2	Trigger, AoE, Physical, Chaos, Payoff	Conditional estimate	Poison builds plague for death burst  /  Conditional estimate  ?PoisonScale ?Area	Listed	Listed	Listed	Listed	Listed	Listed
+Cadence	2	Attack	Conditional estimate	Speed ramps with lockout risk  /  Conditional estimate  ?AttackSpeed	Listed	Listed	Listed	Listed	Listed	-
+Calculated Traps	4	Trap	Behaviour only	Manual trap detonation  /  Behaviour only	-	-	-	-	-	-
+Caltrops	3	Attack, Trigger, Projectile, AoE, Duration, Hazard	Conditional estimate	Spear endpoints drop caltrops  /  Conditional estimate  ?Projectile ?Slow	-	-	-	-	-	-
+Cannibalism I	3	Buff, Persistent	Conditional estimate	Life on kill  /  Conditional estimate  ?LifeRecovery	-	-	-	-	-	-
+Cannibalism II	4	Buff, Persistent	Conditional estimate	Life on kill  /  Conditional estimate  ?LifeRecovery	-	-	-	-	-	-
+Catalysing Elements	5	Spell, Attack, Trigger, AoE, Lightning, Cold, Fire	Conditional estimate	Discharge from allied ground boost  /  Conditional estimate  ?Elemental ?Area	-	-	-	-	-	-
+Catha's Brilliance	1	Lineage, Minion, AoE, Fire	Conditional estimate	Companion life scales nearby burns  /  Conditional estimate  +MinionLife ?Blind ?Ignite	-	-	-	-	-	-
+Catharsis	1	Conditional	Disabled	Unavailable	Listed	Listed	Listed	Listed	Listed	Listed
+Chain I	1	Projectile, Chaining	Estimate / source	Score estimate    +Chaining	-	-	-	Listed	Listed	Listed
+Chain II	2	Projectile, Chaining	Estimate / source	Score estimate    +Chaining	-	-	-	Listed	Listed	Listed
+Chain III	5	Projectile, Chaining	Estimate / source	Score estimate    +Chaining	-	-	-	Listed	Listed	Listed
+Chain Reaction	3	Trap	Conditional estimate	Sequential ambush payoff  /  Conditional estimate  ?Trap	-	-	-	-	-	-
+Chaos Attunement	3	Chaos	Estimate / source	Score estimate    +Chaos	Listed	Listed	Listed	Listed	Listed	Listed
+Chaos Mastery	5	Chaos	Estimate / source	Score estimate    +Chaos	-	-	-	-	-	-
+Chaotic Freeze	3	Spell, Chaos	Conditional estimate	Chaos hits build freeze during debuff  /  Conditional estimate  ?Freeze +Chaos	-	-	-	-	-	-
+Charge Inhibitor	2	Spell	Conditional estimate	Keep charges for damage  /  Conditional estimate  ?Charge ?Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Charge Profusion I	1		Estimate / source	Chance of extra charges  /  Estimate / source  +Charge	-	-	-	-	-	-
+Charge Profusion II	5		Estimate / source	Chance of extra charges  /  Estimate / source  +Charge	-	-	-	-	-	-
+Charged Mark	5	Spell, Trigger, AoE, Mark, Duration	Conditional estimate	Activated mark leaves shocked ground  /  Conditional estimate  ?Shock ?GroundDuration	-	-	-	-	-	-
+Charged Shots I	3	Attack, Projectile	Conditional estimate	Refund mana every third shot  /  Conditional estimate  ?ManaRecovery	-	-	-	-	-	-
+Charged Shots II	5	Attack, Projectile	Conditional estimate	Extra lightning every third shot  /  Conditional estimate  ?Lightning	-	-	-	-	-	-
+Charged Sparks	2	Trigger, Projectile, Lightning, Duration	Conditional estimate	Power gain primes sparks  /  Conditional estimate  ?Power ?Lightning	-	-	-	-	-	-
+Cirel's Cultivation	1	Lineage, Totem	Estimate / source	Single enhanced totem  /  Estimate / source  +Totem -TotemLimit	-	-	-	-	-	-
+Clarity I	1	Buff, Persistent	Estimate / source	Increase mana regeneration  /  Estimate / source  +ManaRegen	-	-	-	-	-	-
+Clarity II	4	Buff, Persistent	Estimate / source	Increase mana regeneration  /  Estimate / source  +ManaRegen	-	-	-	-	-	-
+Clash	3	Attack, Melee	Conditional estimate	Life percentage comparison  /  Conditional estimate  ?Melee	Listed	Listed	-	Listed	Listed	-
+Cleaving Stance	3		Conditional estimate	Wider while readied  /  Conditional estimate  ?AreaSize	-	Listed	-	-	-	-
+Close Combat I	3	Attack	Conditional estimate	Proximity damage  /  Conditional estimate  ?Hit	Listed	Listed	Listed	Listed	Listed	-
+Close Combat II	5	Attack	Conditional estimate	Proximity damage  /  Conditional estimate  ?Hit	Listed	Listed	Listed	Listed	Listed	-
+Cloud Of Vipers	3	Spell, Attack, Trigger, AoE, Sustained, Physical, Duration, Repeatable	Conditional estimate	Periodic viper bites  /  Conditional estimate  ?Slow ?Area	-	-	-	-	-	-
+Cold Attunement	1	Cold	Estimate / source	Score estimate    +Cold less Fire less Lightning	Listed	Listed	Listed	Listed	Listed	Listed
+Cold Exposure	4	Cold, Duration	Estimate / source	Score estimate    +Exposure	Listed	Listed	Listed	Listed	Listed	Listed
+Cold Inhibitor	4	Cold	Conditional estimate	Retain cold infusion for damage  /  Conditional estimate  ?Fire ?Lightning	-	-	-	-	-	Listed
+Cold Mastery	5	Cold	Estimate / source	Score estimate    +Cold	-	-	-	-	-	-
+Combo Finisher I	1	Attack, Melee, Strike, Conditional	Conditional estimate	Require combo for finisher  /  Conditional estimate  ?Melee ?Combo	Listed	Listed	-	-	Listed	-
+Combo Finisher II	3	Attack, Melee, Strike, Conditional	Conditional estimate	Require combo for finisher  /  Conditional estimate  ?Melee ?Combo	Listed	Listed	-	-	Listed	-
+Combustion	3	Fire, Duration	Conditional estimate	Ignited kills imbue attacks  /  Conditional estimate  ?Ignite ?Fire	Listed	Listed	Listed	Listed	Listed	-
+Commandment	1	Minion, Command	Estimate / source	Faster minion commands  /  Estimate / source  +Cooldown	-	-	-	-	-	-
+Commiserate	1		Conditional estimate	Conditional ailment potency  /  Conditional estimate  ?Ailment	Listed	Listed	Listed	Listed	Listed	Listed
+Compound Fracture	3	Physical	Conditional estimate	Heavy stun enables aggravation  /  Conditional estimate  ?BleedScale ?StunBuildup	Listed	Listed	Listed	Listed	Listed	Listed
+Compressed Duration I	1	Duration	Estimate / source	Score estimate    less Duration	Listed	-	Listed	Listed	-	-
+Compressed Duration II	3	Duration	Estimate / source	Score estimate    less Duration	Listed	-	Listed	Listed	-	-
+Conceal	1		Conditional estimate	Gain darkness  /  Conditional estimate  ?Darkness	-	-	-	-	-	-
+Concentrated Area	1	AoE	Estimate / source	Score estimate    +Area	Listed	Listed	Listed	Listed	Listed	Listed
+Concoct I	2		Conditional estimate	Life flask charges empower bleed  /  Conditional estimate  ?Flask ?BleedScale	Listed	Listed	Listed	Listed	Listed	Listed
+Concoct II	4		Conditional estimate	Life flask charges empower bleed  /  Conditional estimate  ?Flask ?BleedScale	Listed	Listed	Listed	Listed	Listed	Listed
+Concussive Runes	1	Attack, Trigger, Melee, Slam, AoE	Conditional estimate	Spend ward on heavy stun shockwave  /  Conditional estimate  ?StunBuildup ?Ward ?Area	Listed	Listed	Listed	Listed	Listed	-
+Concussive Spells	4	Spell, Physical	Conditional estimate	Physical spell crits daze  /  Conditional estimate  ?Crit ?Physical ?Daze	-	-	-	-	-	Listed
+Considered Casting	2	Spell	Estimate / source	Spell damage for slower casts  /  Estimate / source  +Spell ~CastSpeed	-	-	-	-	-	Listed
+Controlled Destruction	1	Spell	Estimate / source	Score estimate    +Spell blocks Crit	-	-	-	-	-	Listed
+Controlled Hazard	4	Hazard	Behaviour only	Three second hazard arming delay  /  Behaviour only	-	-	-	-	-	-
+Cool Headed	3	Buff, Persistent	Behaviour only	Shorter incoming ignites  /  Behaviour only	-	-	-	-	-	-
+Cooldown Recovery I	3		Estimate / source	Score estimate    +Cooldown	-	-	Listed	Listed	-	-
+Cooldown Recovery II	4		Estimate / source	Score estimate    +Cooldown	-	-	Listed	Listed	-	-
+Corpse Conservation	3		Estimate / source	Chance to preserve corpses  /  Estimate / source  +Corpse	-	-	-	-	-	-
+Corrosion	1	Physical, Chaos	Conditional estimate	Poison breaks armour  /  Conditional estimate  +PoisonScale ?ArmourBreak	Listed	Listed	Listed	Listed	Listed	Listed
+Corrupting Cry I	3	Warcry, Trigger, Duration	Estimate / source	Warcry applies corrupted blood  /  Estimate / source  +Physical +DoT	-	-	-	-	-	-
+Corrupting Cry II	5	Warcry, Trigger, Duration	Estimate / source	Warcry applies corrupted blood  /  Estimate / source  +Physical +DoT	-	-	-	-	-	-
+Coursing Current	1	Spell, Attack, Trigger, Projectile, Lightning, Chaining	Conditional estimate	Shock or electrocute triggers current  /  Conditional estimate  ?Shock ?Electrocute ?Lightning	Listed	Listed	Listed	Listed	Listed	Listed
+Crackling Barrier	1	Lightning, Channelling	Estimate / source	Maximum mana grants lightning thorns  /  Estimate / source  +Mana +Thorns +Lightning	Listed	Listed	-	-	-	-
+Crater	2	Attack, Trigger, Melee, AoE, Fire, Duration	Conditional estimate	Crater on landing  /  Conditional estimate  ?Area	-	-	-	-	-	-
+Crazed Minions	4	Minion, Persistent	Conditional estimate	Recently revived minions  /  Conditional estimate  ?MinionDamage	-	-	-	-	-	-
+Creeping Chill	1	Trigger, AoE, Cold, Duration	Conditional estimate	Consume power for chilled ground  /  Conditional estimate  ?Power ?Chill	-	-	-	-	-	-
+Crescendo I	1	Attack, Melee, Strike	Estimate / source	Repeat final strike  /  Estimate / source  +Melee	-	-	-	-	-	-
+Crescendo II	4	Attack, Melee, Strike	Estimate / source	Repeat finisher and speed earlier attacks  /  Estimate / source  +Melee +AttackSpeed	-	-	-	-	-	-
+Crystalline Shards	1		Estimate / source	Crystal explosions impale  /  Estimate / source  +Impale	-	-	-	-	-	-
+Culling Strike I	4	Attack	Estimate / source	Score estimate    +Cull	Listed	Listed	Listed	Listed	Listed	-
+Culling Strike II	5	Attack	Estimate / source	Score estimate    +Cull	Listed	Listed	Listed	Listed	Listed	-
+Culmination I	3	Attack, Melee, Conditional	Conditional estimate	Other attacks build combo spent on use  /  Conditional estimate  ?Combo ?Melee	Listed	Listed	-	Listed	Listed	-
+Culmination II	5	Attack, Melee, Conditional	Conditional estimate	Other attacks build combo spent on use  /  Conditional estimate  ?Combo ?Melee	Listed	Listed	-	Listed	Listed	-
+Cursed Ground	3	Curse	Estimate / source	Curse within ground zone  /  Estimate / source  +AreaSize +GroundDuration	-	-	-	-	-	-
+Danse Macabre	2		Conditional estimate	Target another skeleton if available  /  Conditional estimate  ?MinionDamage	-	-	-	-	-	-
+Daresso's Passion	1	Banner, Lineage	Estimate / source	Lower glory requirement  /  Estimate / source  +Glory	-	-	-	-	-	-
+Dark Torture	5	Attack, Melee	Conditional estimate	Spend darkness to attack from stealth  /  Conditional estimate  ?Darkness ?Stealth	Listed	Listed	-	Listed	Listed	-
+Darktongue's Reproach	1	Lineage, Spell, Trigger, AoE, Physical	Conditional estimate	Trigger Bone Spire against externally pinned foes  /  Conditional estimate  -Pin ?Physical ?Area	Listed	Listed	Listed	Listed	Listed	Listed
+Dauntless	1	Conditional	Conditional estimate	Requires standing still to ramp damage  /  Conditional estimate  ?Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Deadly Herald	3	Herald	Estimate / source	Herald damage  /  Estimate / source  +Hit	-	-	-	-	-	-
+Deadly Poison I	2	Chaos	Estimate / source	Score estimate    +Poison scaling	Listed	Listed	Listed	Listed	Listed	Listed
+Deadly Poison II	4	Chaos	Estimate / source	Score estimate    +Poison scaling	Listed	Listed	Listed	Listed	Listed	Listed
+Deadly Resolve	3	Attack, Trigger, AoE, Physical, Channelling, Staged	Conditional estimate	Stored channel stages retaliate  /  Conditional estimate  ?Melee	Listed	Listed	-	-	-	-
+Deatheater	4		Conditional estimate	Consume corpses on stealth  /  Conditional estimate  ?LifeRecovery ?ManaRecovery	-	-	-	-	-	-
+Deathmarch	2	Minion, Persistent	Conditional estimate	Heal allied minions on death  /  Conditional estimate  ?MinionLife	-	-	-	-	-	-
+Decay	3		Estimate / source	More decay at lower damage  /  Estimate / source  +Decay ~Hit	-	-	-	-	-	-
+Decaying Hex	3	Spell, Trigger, Chaos, Duration, Curse	Estimate / source	Curse triggers profane decay  /  Estimate / source  +DoT +Chaos	-	-	-	-	-	-
+Deep Cuts I	3	Physical	Estimate / source	Score estimate    +BleedScale	Listed	Listed	Listed	Listed	Listed	Listed
+Deep Cuts II	5	Physical	Estimate / source	Score estimate    +BleedScale	Listed	Listed	Listed	Listed	Listed	Listed
+Deep Freeze	1	Cold	Estimate / source	Longer freeze  /  Estimate / source  +Freeze	Listed	Listed	Listed	Listed	Listed	Listed
+Defensive Stance	2		Conditional estimate	Gain guard on entering ready stance  /  Conditional estimate  ?Guard	-	Listed	-	-	-	-
+Defy I	2	Attack	Conditional estimate	Lucky hits while surrounded  /  Conditional estimate  ?Hit	Listed	Listed	Listed	Listed	Listed	-
+Defy II	5	Attack	Conditional estimate	Lucky hits while surrounded  /  Conditional estimate  ?Hit	Listed	Listed	Listed	Listed	Listed	-
+Delayed Gratification	2		Conditional estimate	Extra use after condition  /  Conditional estimate  ?Hit	-	-	-	-	-	-
+Delayed Reaction	4	Trap, Hazard	Behaviour only	Hazard triggers at start or expiry  /  Behaviour only	-	-	-	-	-	-
+Deliberation	3		Estimate / source	More damage while moving slower  /  Estimate / source  +Hit ~MovementSpeed	Listed	-	Listed	-	-	Listed
+Derange	4	Spell	Estimate / source	Additional shield cost for non-ailment damage  /  Estimate / source  +ES +DoT	Listed	Listed	Listed	Listed	Listed	Listed
+Dialla's Desire	1	Lineage	Estimate / source	Levels and quality with lower costs  /  Estimate / source  +Level +Quality +Cost +Reservation	-	-	-	-	-	-
+Direstrike I	2	Buff, Persistent	Conditional estimate	Low life attack boost  /  Conditional estimate  ?AttackDamage	-	-	-	-	-	-
+Direstrike II	4	Buff, Persistent	Conditional estimate	Low life attack boost  /  Conditional estimate  ?AttackDamage	-	-	-	-	-	-
+Dismember I	1	Attack, Trigger, Projectile, AoE, Physical, Fragment	Behaviour only	Harvest flesh chunks on dismemberment  /  Behaviour only	Listed	Listed	Listed	Listed	Listed	-
+Dismember II	3	Attack, Trigger, Projectile, AoE, Physical, Fragment	Behaviour only	Harvest flesh chunks on dismemberment  /  Behaviour only	Listed	Listed	Listed	Listed	Listed	-
+Doedre's Undoing	1	Lineage, Spell, Trigger, AoE, Chaos, Curse	Conditional estimate	Spawn curse-seeking toads  /  Conditional estimate  ?MinionDamage ?Curse	-	-	-	-	-	-
+Dominus' Grasp	1	Lineage, Projectile, Chaining	Estimate / source	Additional chains  /  Estimate / source  +Chaining	-	-	-	Listed	Listed	Listed
+Double Barrel I	1	Ammunition, Projectile	Estimate / source	Extra bolt with slower reload  /  Estimate / source  +Ammo ~Reload	-	-	-	-	-	-
+Double Barrel II	2	Ammunition, Projectile	Estimate / source	Extra bolt with slower reload  /  Estimate / source  +Ammo ~Reload	-	-	-	-	-	-
+Double Barrel III	5	Ammunition, Projectile	Estimate / source	Extra bolt reduces reload pressure  /  Estimate / source  +Ammo ~Reload	-	-	-	-	-	-
+Drain Ailments	3	Spell	Conditional estimate	Consume ailments for debuff damage  /  Conditional estimate  ?DoT	-	-	-	-	-	-
+Dreamer's Knell	1	Lineage, Attack, Trigger, Melee, AoE, Duration	Disabled	Unused record  /  Disabled	-	-	-	-	-	-
+Durability I	2		Behaviour only	Created objects survive extra hits  /  Behaviour only	-	-	-	Listed	-	-
+Durability II	4		Behaviour only	Created objects survive extra hits  /  Behaviour only	-	-	-	Listed	-	-
+Echoing Cry	4	Warcry, AoE, Conditional	Conditional estimate	Travel to repeat expanding weaker cries  /  Conditional estimate  ?AreaSize	-	-	-	-	-	-
+Efficiency I	1		Estimate / source	Score estimate    +Cost	Listed	Listed	Listed	Listed	Listed	Listed
+Efficiency II	4		Estimate / source	Score estimate    +Cost	Listed	Listed	Listed	Listed	Listed	Listed
+Einhar's Beastrite	1	Lineage, Attack, Melee, Strike	Estimate / source	Only harms low-life foes and steals rare mods  /  Estimate / source  ~Hit	-	Listed	-	-	Listed	-
+Electrocute	2	Lightning	Estimate / source	Score estimate    +Electrocute	Listed	Listed	Listed	Listed	Listed	Listed
+Electromagnetism	3	Spell, Attack, Trigger, AoE, Sustained, Lightning, Payoff	Estimate / source	Score estimate    +LightningPayoff	Listed	Listed	Listed	Listed	Listed	Listed
+Elemental Armament I	1	Attack	Estimate / source	Score estimate    +Elemental	Listed	Listed	Listed	Listed	Listed	-
+Elemental Armament II	2	Attack	Estimate / source	Score estimate    +Elemental	Listed	Listed	Listed	Listed	Listed	-
+Elemental Army	1	Minion	Estimate / source	Minion elemental resistance  /  Estimate / source  +MinionResistance	-	-	-	-	-	-
+Elemental Confluence	5	Attack	Estimate / source	Score estimate    +Elemental	Listed	Listed	Listed	Listed	Listed	-
+Elemental Discharge	3	Spell, Trigger, AoE, Lightning, Cold, Fire, Payoff	Conditional estimate	Consume ailments for discharge  /  Conditional estimate  ?Elemental ?Area	-	-	-	-	-	Listed
+Elemental Focus	3		Estimate / source	Score estimate    +Elemental blocks Shock blocks Ignite blocks Freeze blocks Chill blocks Electrocute	Listed	Listed	Listed	Listed	Listed	Listed
+Elemental Penetration	1	Lightning, Cold, Fire	Estimate / source	Score estimate    +Elemental	Listed	Listed	Listed	Listed	Listed	Listed
+Embitter	2	Cold	Estimate / source	Redirect gained damage to cold  /  Estimate / source  +Cold	Listed	Listed	Listed	Listed	Listed	Listed
+Encroaching Ground	2	AoE	Conditional estimate	Surfaces grow over time  /  Conditional estimate  ?AreaSize	-	-	Listed	-	-	-
+Enduring Impact I	1		Conditional estimate	Heavy stun can grant endurance  /  Conditional estimate  ?StunBuildup ?Endurance	Listed	Listed	Listed	Listed	Listed	Listed
+Enduring Impact II	4		Conditional estimate	Heavy stun can grant endurance  /  Conditional estimate  ?StunBuildup ?Endurance	Listed	Listed	Listed	Listed	Listed	Listed
+Energy Capacitor	3		Estimate / source	Higher invocation capacity  /  Estimate / source  +EnergyGen	-	-	-	-	-	-
+Energy Retention	3	Trigger	Estimate / source	Chance to refund trigger energy  /  Estimate / source  +EnergyGen	-	-	-	-	-	-
+Enraged Warcry I	4	Warcry	Conditional estimate	Spend rage to bypass cooldown  /  Conditional estimate  ?Rage ~Cooldown	-	-	-	-	-	-
+Enraged Warcry II	5	Warcry	Conditional estimate	Spend rage to bypass cooldown  /  Conditional estimate  ?Rage ~Cooldown	-	-	-	-	-	-
+Eonyr's Thunder	1	Lineage, Spell, Trigger, AoE, Lightning	Estimate / source	Electrocution replaces shock and enables death burst  /  Estimate / source  -Shock +Electrocute +Lightning	Listed	Listed	Listed	Listed	Listed	Listed
+Eroding Sands	1	Physical	Estimate / source	Sand disks break armour  /  Estimate / source  +ArmourBreak	-	-	-	-	-	-
+Escalating Poison	1	Chaos	Estimate / source	Extra stack with shorter duration  /  Estimate / source  +PoisonScale +PoisonDuration	Listed	Listed	Listed	Listed	Listed	Listed
+Escalating Totems	3	Totem	Estimate / source	Longer totems ramp skill speed  /  Estimate / source  +Totem +Duration	-	-	-	-	-	-
+Esh's Prowess	1	Lineage, Lightning	Estimate / source	Lightning rolls only extremes  /  Estimate / source  +Level +Lightning	-	-	Listed	Listed	Listed	-
+Esh's Radiance	1	Lineage, Lightning, Chaos	Estimate / source	Extra chaos contributes to shock  /  Estimate / source  +Chaos +Shock	Listed	Listed	Listed	Listed	Listed	Listed
+Essence Harvest	3	Minion, Persistent	Conditional estimate	Recoup based on maximum mana  /  Conditional estimate  +Mana ?ManaRecovery	-	-	-	-	-	-
+Eternal Flame I	1	Fire	Estimate / source	Longer ignites  /  Estimate / source  +Ignite	Listed	Listed	Listed	Listed	Listed	Listed
+Eternal Flame II	3	Fire	Estimate / source	Longer ignites  /  Estimate / source  +Ignite	Listed	Listed	Listed	Listed	Listed	Listed
+Eternal Mark	3	Mark	Estimate / source	Preserve first activation  /  Estimate / source  +Mark +Duration	-	-	-	-	-	-
+Excise	1		Estimate / source	Critical chance with new cooldown  /  Estimate / source  +Crit +Cooldown	Listed	Listed	-	-	Listed	Listed
+Excision	3	Attack, Physical	Estimate / source	Remove another impale  /  Estimate / source  +Impale	Listed	Listed	Listed	Listed	Listed	-
+Execrate	1		Estimate / source	Ailment chance with new cooldown  /  Estimate / source  +Ailment +Cooldown	Listed	Listed	-	-	Listed	Listed
+Execute I	1		Conditional estimate	Target on low life  /  Conditional estimate  ?Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Execute II	4		Conditional estimate	Target on low life  /  Conditional estimate  ?Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Execute III	5		Conditional estimate	Target or user on low life  /  Conditional estimate  ?Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Expand	5	Spell, AoE	Conditional estimate	Store seals for wider cast  /  Conditional estimate  ?AreaSize	-	-	-	-	-	Listed
+Expanse	1	AoE	Estimate / source	Large area with new cooldown  /  Estimate / source  +AreaSize +Cooldown	Listed	Listed	-	-	Listed	Listed
+Exploit Weakness	2	Payoff	Conditional estimate	Damage against externally broken armour  /  Conditional estimate  -ArmourBreak ?Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Explosive Retreat	2	Attack, Trigger, Projectile, AoE, Physical, Fire, Detonator	Conditional estimate	Drop bomb on retreat  /  Conditional estimate  ?Projectile ?Area	-	-	-	-	-	-
+Exposing Cry	4	Warcry, Duration	Estimate / source	Warcry inflicts exposure  /  Estimate / source  +Exposure	-	-	-	-	-	-
+Extraction	3	Spell, Chaos	Estimate / source	Sacrifice life for extra chaos  /  Estimate / source  +Chaos +LifeRecovery	-	-	-	-	-	Listed
+Fan The Flames I	2	Spell, Attack, Trigger, AoE, Fire	Conditional estimate	Wind hits explode on ignited targets  /  Conditional estimate  ?Fire ?Area	-	-	-	-	-	-
+Fan The Flames II	4	Spell, Attack, Trigger, AoE, Fire	Conditional estimate	Wind hits explode on ignited targets  /  Conditional estimate  ?Fire ?Area	-	-	-	-	-	-
+Feeding Frenzy I	3	Minion	Estimate / source	Minions deal and take more damage  /  Estimate / source  +MinionDamage +MinionLife	-	-	-	-	-	-
+Feeding Frenzy II	4	Minion	Estimate / source	Minions deal and take more damage  /  Estimate / source  +MinionDamage +MinionLife	-	-	-	-	-	-
+Fiery Death	2	Spell, Trigger, AoE, Fire	Conditional estimate	Ignited death explosions  /  Conditional estimate  ?Ignite ?Fire	Listed	Listed	Listed	Listed	Listed	Listed
+Find Weakness	1		Conditional estimate	Critical weakness against full life  /  Conditional estimate  ?Crit	Listed	Listed	Listed	Listed	Listed	Listed
+Fire Attunement	1	Fire	Estimate / source	Score estimate    +Fire less Cold less Lightning	Listed	Listed	Listed	Listed	Listed	Listed
+Fire Exposure	4	Fire, Duration	Estimate / source	Score estimate    +Exposure	Listed	Listed	Listed	Listed	Listed	Listed
+Fire Inhibitor	4	Fire	Conditional estimate	Retain fire infusion for damage  /  Conditional estimate  ?Cold ?Lightning	-	-	-	-	-	Listed
+Fire Mastery	5	Fire	Estimate / source	Score estimate    +Fire	-	-	-	-	-	Listed
+Fire Penetration II	1	Fire	Estimate / source	Ignore fire resistance  /  Estimate / source  +Fire -FirePen	Listed	Listed	Listed	Listed	Listed	Listed
+Fist Of Kalguur	1	Attack, Trigger, Melee, Slam, AoE, Physical, Duration	Conditional estimate	Spend ward for slam and delayed rune  /  Conditional estimate  ?Ward ?Physical ?Aftershock	-	-	-	-	-	-
+Fist of War I	1	Attack, Melee, Slam	Conditional estimate	Periodic ancestral boost  /  Conditional estimate  ?Slam	-	-	-	-	-	-
+Fist of War II	3	Attack, Melee, Slam	Conditional estimate	Periodic ancestral boost  /  Conditional estimate  ?Slam	-	-	-	-	-	-
+Fist of War III	5	Attack, Melee, Slam	Conditional estimate	Infrequent stronger boost  /  Conditional estimate  ?Slam	-	-	-	-	-	-
+Fluke	3	Trigger	Conditional estimate	Random triggered damage and cost refund  /  Conditional estimate  ?Cost	-	-	-	Listed	-	-
+Focused Curse	2	Curse	Estimate / source	Faster application  /  Estimate / source  +Curse	-	-	-	-	-	-
+Font of Anger	1	Totem	Conditional estimate	Totem anger aura  /  Conditional estimate  ?Rage	-	-	-	-	-	-
+Font of Blood	2	Totem	Conditional estimate	Totem life aura  /  Conditional estimate  ?LifeRegen	-	-	-	-	-	-
+Font of Mana	2	Totem	Conditional estimate	Totem mana aura  /  Conditional estimate  ?ManaRegen	-	-	-	-	-	-
+Fork	3	Projectile	Estimate / source	Score estimate    +Fork	-	-	-	Listed	Listed	Listed
+Fortress I	1		Estimate / source	Circular wall with lower hit damage  /  Estimate / source  ~Hit	-	-	-	-	-	-
+Fortress II	3		Estimate / source	Circular wall with lower hit damage and area  /  Estimate / source  ~Hit ~AreaSize	-	-	-	-	-	-
+Freeze	2	Cold	Estimate / source	Score estimate    +Freeze	Listed	Listed	Listed	Listed	Listed	Listed
+Frenzied Riposte	2	Attack	Conditional estimate	Consume parry to gain frenzy  /  Conditional estimate  ?Frenzy	Listed	-	Listed	Listed	Listed	-
+Fresh Clip	2		Conditional estimate	Damage per bolt reloaded within eight seconds  /  Conditional estimate  ?Reload ?Ammo	-	-	-	-	-	-
+From the Icy Brink	4	Minion, Persistent	Conditional estimate	Cold boost after revival  /  Conditional estimate  ?MinionDamage	-	-	-	-	-	-
+Frost Nexus	2	AoE, Cold	Conditional estimate	Frozen foes create chilled ground  /  Conditional estimate  ?Freeze ?Chill	Listed	Listed	Listed	Listed	Listed	Listed
+Frostfire	3	Cold, Fire, Payoff	Conditional estimate	Consume freeze to empower ignite  /  Conditional estimate  ?Ignite	Listed	Listed	Listed	Listed	Listed	Listed
+Frozen Spite	2	Trigger, Projectile, AoE, Cold, Fragment	Conditional estimate	Frozen kills launch fragments  /  Conditional estimate  ?Freeze ?Cold	Listed	Listed	Listed	Listed	Listed	Listed
+Galvanising Blades I	1		Conditional estimate	Damage near buried blades  /  Conditional estimate  ?Hit	-	-	-	-	-	-
+Galvanising Blades II	3		Conditional estimate	Damage per nearby buried blade  /  Conditional estimate  ?Hit	-	-	-	-	-	-
+Gambleshot	3	Projectile	Conditional estimate	Random projectile behaviour  /  Conditional estimate  ?Fork ?Chaining ?Pierce	-	-	-	Listed	Listed	Listed
+Garukhan's Resolve	1	Lineage, Attack, Conditional	Conditional estimate	Combo gate and bifurcated capped crit  /  Conditional estimate  ?Combo ?Crit	Listed	Listed	-	-	Listed	-
+Glacier	2		Estimate / source	Increase crystal life  /  Estimate / source  +Crystal	-	-	-	-	-	-
+Glorious Carnage	1		Conditional estimate	Glory on kill  /  Conditional estimate  ?Glory	-	-	-	-	-	-
+Gorge	2		Conditional estimate	Consume corpses for flask charges  /  Conditional estimate  ?Corpse ?Flask	-	-	-	-	-	-
+Gouge	2	Attack, Trigger, Projectile, AoE, Physical, Fragment	Conditional estimate	Harvest flesh on bleeding  /  Conditional estimate  ?BleedScale	Listed	Listed	Listed	Listed	Listed	-
+Greatwolf's Bane	1	Lineage, Attack, Trigger, AoE, Physical	Conditional estimate	Endurance primes beam attacks  /  Conditional estimate  ?Endurance ?AttackDamage	-	-	-	-	-	-
+Grounding Rod	3	Attack, Trigger, AoE, Lightning	Conditional estimate	Chaining beam bursts on electrocution  /  Conditional estimate  ?Electrocute ?Chaining ?Lightning	Listed	Listed	Listed	Listed	Listed	-
+Growing Storm	4	AoE, Storm	Conditional estimate	Area grows each second  /  Conditional estimate  ?AreaSize	-	-	-	-	-	-
+Guatelitzi's Ablation	1	Lineage	Conditional estimate	Sacrifice life for charges then regenerate  /  Conditional estimate  +Life ?Duration ?Power ?LifeRegen ?ManaRegen	-	-	-	-	-	-
+Haemocrystals	2	Attack, Trigger, Projectile, AoE, Physical, Fragment	Conditional estimate	External bleeding enables fragment bursts  /  Conditional estimate  -Bleed ?Projectile ?Area	Listed	Listed	Listed	Listed	Listed	-
+Hardy Totems I	2	Totem	Estimate / source	Increase totem life  /  Estimate / source  +TotemLife	-	-	-	-	-	-
+Hardy Totems II	4	Totem	Estimate / source	Increase totem life  /  Estimate / source  +TotemLife	-	-	-	-	-	-
+Harmonic Remnants I	2	Remnant	Estimate / source	Greater pickup radius  /  Estimate / source  +Remnant	-	-	-	-	-	-
+Harmonic Remnants II	3	Remnant	Estimate / source	Greater pickup radius  /  Estimate / source  +Remnant	-	-	-	-	-	-
+Hayoxi's Fulmination	1	Lineage, Spell, Trigger, AoE, Physical, Lightning, Cold, Fire, Chaos, Curse	Estimate / source	Curse zone with cooldown  /  Estimate / source  +Cooldown +AreaSize	-	-	-	-	-	-
+Healing Runes	1	Buff, Persistent	Estimate / source	Spend ward to split healing among allies  /  Estimate / source  +Ward	-	-	-	-	-	-
+Heavy Projectiles I	1	Projectile	Estimate / source	Score estimate    +Projectile less ProjectileSpeed	-	-	-	Listed	Listed	Listed
+Heavy Projectiles II	3	Projectile	Estimate / source	Score estimate    +Projectile less ProjectileSpeed	-	-	-	Listed	Listed	Listed
+Heavy Swing	4	Attack, Melee, Physical	Estimate / source	Score estimate    +Physical less AttackSpeed	Listed	Listed	-	Listed	Listed	-
+Heft	5	Physical	Estimate / source	Higher maximum physical hit  /  Estimate / source  +Physical	Listed	Listed	Listed	Listed	Listed	Listed
+Heightened Accuracy I	1	Attack	Estimate / source	Score estimate    +Accuracy	Listed	Listed	Listed	Listed	Listed	-
+Heightened Accuracy II	3	Attack	Estimate / source	Score estimate    +Accuracy	Listed	Listed	Listed	Listed	Listed	-
+Heightened Charges	2		Conditional estimate	Chance to double consumption benefit  /  Conditional estimate  ?Charge	-	Listed	-	-	-	-
+Heightened Curse	5	Curse	Estimate / source	Greater curse effect  /  Estimate / source  +Curse	-	-	-	-	-	-
+Helbrym's Hide	1	Lineage, Shapeshift, Buff	Conditional estimate	Composure after changing shape  /  Conditional estimate  ?Shapeshift	-	-	-	-	-	-
+Her Declaration	1	Lineage, Buff, Persistent	Estimate / source	Intimidate entering targets  /  Estimate / source  +Presence	-	-	-	-	-	-
+Herbalism I	2	Buff, Persistent	Estimate / source	Life flask recovery  /  Estimate / source  +Flask +LifeRecovery	-	-	-	-	-	-
+Herbalism II	4	Buff, Persistent	Estimate / source	Life flask recovery  /  Estimate / source  +Flask +LifeRecovery	-	-	-	-	-	-
+Hex Bloom	2	AoE, Curse	Conditional estimate	Spread curse on death  /  Conditional estimate  ?Curse	-	-	-	-	-	-
+Hit and Run	4	Attack, Conditional	Conditional estimate	Move before fast attack  /  Conditional estimate  ?MovementSpeed ?AttackSpeed	Listed	Listed	-	-	Listed	-
+Holy Descent	5	AoE, Duration	Estimate / source	Consecrated ground on landing  /  Estimate / source  +Consecrated	-	-	-	-	-	-
+Hourglass	1		Estimate / source	Stronger hit with long cooldown  /  Estimate / source  +Hit +Cooldown	Listed	Listed	-	-	Listed	Listed
+Hulking Minions	4	Minion, Persistent	Estimate / source	Larger minions cost extra spirit  /  Estimate / source  +MinionLife +MinionDamage +Spirit	-	-	-	-	-	-
+Hyrri's Draw	1	Lineage, Projectile	Estimate / source	More shots with slower attacks and travel  /  Estimate / source  +ProjectileCount ~AttackSpeed ~ProjectileSpeed	-	-	-	Listed	Listed	-
+Ice Bite I	1	Warcry, Buff, Cold, Duration	Conditional estimate	Freeze grants temporary cold damage  /  Conditional estimate  ?Freeze ?Cold	Listed	Listed	Listed	Listed	Listed	Listed
+Ice Bite II	3	Warcry, Buff, Cold, Duration	Conditional estimate	Freeze grants temporary cold damage  /  Conditional estimate  ?Freeze ?Cold	Listed	Listed	Listed	Listed	Listed	Listed
+Icicle	2		Estimate / source	Reduce crystal life  /  Estimate / source  ~Crystal	-	-	-	-	-	-
+Ignite I	1	Fire	Estimate / source	Score estimate    +Ignite	Listed	Listed	Listed	Listed	Listed	Listed
+Ignite II	3	Fire	Estimate / source	Score estimate    +Ignite	Listed	Listed	Listed	Listed	Listed	Listed
+Ignite III	5	Fire	Estimate / source	Score estimate    +Ignite	Listed	Listed	Listed	Listed	Listed	Listed
+Imminent Doom	1	Spell, Trigger, AoE, Chaos	Conditional estimate	Delayed blast after curse removal  /  Conditional estimate  ?Curse ?Area	-	-	-	-	-	-
+Immolate	3	Fire, Duration, Payoff	Conditional estimate	Extra fire against externally ignited foes  /  Conditional estimate  -Ignite ?Fire	Listed	Listed	Listed	Listed	Listed	-
+Impact Shockwave	1	Attack, Melee, Strike, AoE	Conditional estimate	Heavy stun triggers aftershock  /  Conditional estimate  ?StunBuildup ?Aftershock	-	Listed	-	-	Listed	-
+Impale	4	Attack, Physical	Estimate / source	Apply but cannot extract impales  /  Estimate / source  +Impale	Listed	Listed	Listed	Listed	Listed	-
+Impaling Blade I	1	Attack, Trigger, Melee, Strike, AoE	Conditional estimate	Periodic frontal sword  /  Conditional estimate  ?Melee	-	Listed	-	-	Listed	-
+Impaling Blade II	3	Attack, Trigger, Melee, Strike, AoE	Conditional estimate	Periodic impaling sword  /  Conditional estimate  ?Melee ?Impale	-	Listed	-	-	Listed	-
+Impaling Blade III	5	Attack, Trigger, Melee, Strike, AoE	Conditional estimate	Periodic impaling sword  /  Conditional estimate  ?Melee ?Impale	-	Listed	-	-	Listed	-
+Impending Doom	1	Spell, Trigger, AoE, Chaos	Conditional estimate	Blast on cursed kill  /  Conditional estimate  ?Curse ?Area	-	-	-	-	-	-
+Incision	1	Attack, Physical	Estimate / source	Incision builds bleed chance  /  Estimate / source  +Bleed	Listed	Listed	Listed	Listed	Listed	-
+Infernal Empowerment	1	Attack, Trigger, AoE, Fire	Conditional estimate	Empowered melee kills combust  /  Conditional estimate  ?Fire	-	-	-	-	-	-
+Infernal Legion I	2	Minion, AoE, Fire	Estimate / source	Minion life fuels self and nearby burns  /  Estimate / source  +MinionLife +Ignite	-	-	-	-	-	-
+Infernal Legion II	5	Minion, AoE, Fire	Estimate / source	Minion life fuels self and nearby burns  /  Estimate / source  +MinionLife +Ignite	-	-	-	-	-	-
+Infernal Legion III	1	Minion, AoE, Fire	Estimate / source	Minion life fuels self and nearby burns  /  Estimate / source  +MinionLife +Ignite	-	-	-	-	-	-
+Inferno	4	Fire	Conditional estimate	Crit refreshes ignite  /  Conditional estimate  ?Crit ?Ignite	Listed	Listed	Listed	Listed	Listed	Listed
+Infusion Inhibitor	2		Conditional estimate	Keep infusion for damage  /  Conditional estimate  ?Hit	-	-	-	-	-	Listed
+Inner Rage	5		Conditional estimate	Darkness grants rage  /  Conditional estimate  ?Darkness ?Rage	Listed	Listed	Listed	Listed	Listed	-
+Innervate	1	Lightning, Duration	Estimate / source	Score estimate    +LightningPayoff	Listed	Listed	Listed	Listed	Listed	Listed
+Innocence's Ambition	1	Lineage, Projectile, Fire	Conditional estimate	Initial shots pierce ignited foes  /  Conditional estimate  ?Pierce	-	-	-	Listed	Listed	Listed
+Intense Agony	2	Spell, Duration	Conditional estimate	Shorter debuffs with full-life payoff  /  Conditional estimate  ~Duration ?DoT	-	-	-	-	-	-
+Ixchel's Torment	1	Lineage, Trigger	Conditional estimate	Random triggered damage area speed and refund  /  Conditional estimate  ?Cost	-	-	-	Listed	-	-
+Jagged Ground	2	Attack, Melee, Slam, AoE, Duration	Conditional estimate	Spend endurance for jagged ground  /  Conditional estimate  ?Endurance ?Jagged	-	-	-	-	-	-
+Kalisa's Crescendo	1	Lineage	Conditional estimate	Pacify late in curse  /  Conditional estimate  ?Duration	-	-	-	-	-	-
+Kaom's Madness	1	Lineage, Attack, Melee	Estimate / source	More fissures but smaller slower hits  /  Estimate / source  +Fissure ~Hit ~AttackSpeed ~AreaSize	-	-	-	-	-	-
+Khatal's Rejuvenation	1	Lineage, Remnant	Conditional estimate	Rejuvenation on pickup  /  Conditional estimate  ?Remnant	-	-	-	-	-	-
+Knockback	3		Estimate / source	Hits knock back  /  Estimate / source  +Knockback	Listed	Listed	Listed	Listed	Listed	Listed
+Kulemak's Dominion	1	Lineage	Conditional estimate	Cascade to offerings  /  Conditional estimate  ?Spell	-	-	-	-	-	-
+Kurgal's Leash	1	Lineage, Minion, Chaos	Conditional estimate	Command grants unholy might  /  Conditional estimate  ?Chaos ?MinionDamage	-	-	-	-	-	-
+Last Gasp	1	Minion, Persistent, Duration	Conditional estimate	Delayed minion death  /  Conditional estimate  ?MinionDamage	-	-	-	-	-	-
+Lasting Shock	2	Lightning	Estimate / source	Longer less frequent shocks  /  Estimate / source  +ShockDuration ~ShockChance	Listed	Listed	Listed	Listed	Listed	Listed
+Life Bounty	1		Conditional estimate	Life flask charges on kill  /  Conditional estimate  ?Flask	Listed	Listed	Listed	Listed	Listed	Listed
+Life Drain	1		Conditional estimate	Life on cull  /  Conditional estimate  ?Cull ?LifeRecovery	Listed	Listed	Listed	Listed	Listed	Listed
+Life Leech I	2	Attack, Physical	Estimate / source	Score estimate    +LifeLeech	Listed	Listed	Listed	Listed	Listed	-
+Life Leech II	3	Attack, Physical	Estimate / source	Score estimate    +LifeLeech	Listed	Listed	Listed	Listed	Listed	-
+Life Leech III	5	Attack, Physical	Estimate / source	Score estimate    +LifeLeech	Listed	Listed	Listed	Listed	Listed	-
+Lifetap	2		Estimate / source	Replace mana cost with life  /  Estimate / source  +Life +LifeRecovery -ManaCost	Listed	Listed	Listed	Listed	Listed	Listed
+Lightning Attunement	1	Lightning	Estimate / source	Score estimate    +Lightning less Fire less Cold	Listed	Listed	Listed	Listed	Listed	Listed
+Lightning Exposure	4	Lightning, Duration	Estimate / source	Score estimate    +Exposure	Listed	Listed	Listed	Listed	Listed	Listed
+Lightning Inhibitor	4	Lightning	Conditional estimate	Keep lightning infusion for damage  /  Conditional estimate  ?Fire ?Cold	-	-	-	-	-	Listed
+Lightning Mastery	5	Lightning	Estimate / source	Score estimate    +Lightning	-	-	Listed	Listed	Listed	-
+Living Lightning I	2	Spell, Attack, Trigger, Melee, Lightning, Duration, Chaining	Estimate / source	Score estimate    +LightningPayoff	Listed	Listed	Listed	Listed	Listed	Listed
+Living Lightning II	4	Spell, Attack, Trigger, Melee, Lightning, Duration, Chaining	Estimate / source	Score estimate    +LightningPayoff	Listed	Listed	Listed	Listed	Listed	Listed
+Lockdown	1		Conditional estimate	Proximity boosts pin  /  Conditional estimate  ?Pin	Listed	Listed	Listed	Listed	Listed	Listed
+Long Fuse I	4		Estimate / source	Delayed stronger detonations  /  Estimate / source  +Hit	-	-	-	-	-	-
+Long Fuse II	5		Estimate / source	Delayed stronger detonations  /  Estimate / source  +Hit	-	-	-	-	-	-
+Longshot I	2	Attack	Conditional estimate	Distance damage  /  Conditional estimate  ?Projectile	Listed	Listed	Listed	Listed	Listed	-
+Longshot II	3	Attack	Conditional estimate	Distance damage  /  Conditional estimate  ?Projectile	Listed	Listed	Listed	Listed	Listed	-
+Loyalty	2	Minion	Estimate / source	Lower companion life and transfer hits to it  /  Estimate / source  +MinionLife	-	-	-	-	-	-
+Lunar Bombardment	2	Attack, Trigger, AoE, Cold	Conditional estimate	Frenzy primes moonbeams  /  Conditional estimate  ?Frenzy ?AttackDamage	-	-	-	-	-	-
+Lundara's Gale	1	Spell, Trigger, Projectile, AoE, Physical, Duration, Wind, Storm	Conditional estimate	Repeated twisters gain from ground  /  Conditional estimate  +Duration +Spell ?Elemental	-	-	-	-	-	-
+Magnified Area I	1	AoE	Estimate / source	Score estimate    +AreaSize	Listed	Listed	Listed	Listed	Listed	Listed
+Magnified Area II	3	AoE	Estimate / source	Score estimate    +AreaSize	Listed	Listed	Listed	Listed	Listed	Listed
+Maim	2	Attack	Estimate / source	Hits maim  /  Estimate / source  +Maim	Listed	Listed	Listed	Listed	Listed	-
+Malady	1		Link dependent	Exchange base bleed and poison chance  /  Link dependent	Listed	Listed	Listed	Listed	Listed	Listed
+Malignant Growth	5	Spell, Attack, Trigger, AoE, Physical, Plant	Conditional estimate	Delayed overgrowth explosions  /  Conditional estimate  ?Area ?Plant	-	-	-	-	-	-
+Mana Bounty	1		Conditional estimate	Mana flask charges on kill  /  Conditional estimate  ?Flask	Listed	Listed	Listed	Listed	Listed	Listed
+Mana Flare	2	Spell, Attack, Trigger, AoE, Fire	Conditional estimate	Spell crit consumes mana for flare  /  Conditional estimate  ?Crit ?Mana ?Fire	Listed	Listed	Listed	Listed	Listed	Listed
+Mana Leech	2	Attack, Physical	Estimate / source	Score estimate    +ManaLeech	Listed	Listed	Listed	Listed	Listed	-
+Mark for Death I	2	Mark, Physical	Conditional estimate	Stronger break against marked foes  /  Conditional estimate  ?ArmourBreak	-	-	-	-	-	-
+Mark for Death II	4	Mark, Physical	Conditional estimate	Stronger break against marked foes  /  Conditional estimate  ?ArmourBreak	-	-	-	-	-	-
+Mark of Siphoning I	1	Mark	Conditional estimate	Marked attacks leech mana  /  Conditional estimate  ?ManaLeech	-	-	-	-	-	-
+Mark of Siphoning II	4	Mark	Conditional estimate	Marked attacks leech both resources  /  Conditional estimate  ?ManaLeech ?LifeLeech	-	-	-	-	-	-
+Master's Will	5	Minion, Command	Estimate / source	Faster commands  /  Estimate / source  +Cooldown	-	-	-	-	-	-
+Measured Ammo Conservation	5	Ammunition, Projectile	Estimate / source	Conserve bolts with slower reload  /  Estimate / source  +Ammo ~Reload	-	-	-	-	-	-
+Meat Shield I	1	Minion	Estimate / source	Minions take and deal less damage  /  Estimate / source  ~MinionDamage	-	-	-	-	-	-
+Meat Shield II	3	Minion	Estimate / source	Minions take and deal less damage  /  Estimate / source  ~MinionDamage	-	-	-	-	-	-
+Medved's Felling	1	Lineage, Attack, Melee	Conditional estimate	Rage raises speed and costs life  /  Conditional estimate  +Rage ?AttackSpeed +LifeRecovery	Listed	Listed	-	Listed	Listed	-
+Meginord's Pride	1	Lineage, Attack, Melee	Conditional estimate	Build glory on hit and sunder full breaks  /  Conditional estimate  +Glory +Hit ?ArmourBreak	Listed	Listed	-	Listed	Listed	-
+Minion Instability	2	Minion, Fire	Conditional estimate	Low life minions explode  /  Conditional estimate  ?MinionLife ?Area	-	-	-	-	-	-
+Minion Mastery	5	Minion	Estimate / source	Score estimate    +Minion	-	-	-	-	-	-
+Minion Pact I	1	Minion	Conditional estimate	Drain minion life for damage  /  Conditional estimate  ?MinionLife ?Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Minion Pact II	4	Minion	Conditional estimate	Drain minion life for damage  /  Conditional estimate  ?MinionLife ?Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Minion Splash I	2	Attack, Minion, Melee, Strike	Estimate / source	Minion strike splash  /  Estimate / source  +AreaSize	-	-	-	-	-	-
+Minion Splash II	5	Attack, Minion, Melee, Strike	Estimate / source	Wider minion strike splash  /  Estimate / source  ^AreaSize	-	-	-	-	-	-
+Mobility	3		Estimate / source	Faster movement during use  /  Estimate / source  +MovementSpeed	Listed	-	Listed	-	-	Listed
+Momentum	2		Conditional estimate	Travel during use without teleport  /  Conditional estimate  ?MovementSpeed ?Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Morgana's Tempest	1	Lineage, Storm	Estimate / source	Additional moving storms  /  Estimate / source  +Limit	-	-	-	-	-	-
+Multishot I	1	Projectile	Estimate / source	Extra shots at speed and damage cost  /  Estimate / source  +ProjectileCount ~AttackSpeed ~CastSpeed ~Hit	-	-	-	Listed	Listed	Listed
+Multishot II	2	Projectile	Estimate / source	Extra shots at speed and damage cost  /  Estimate / source  +ProjectileCount ~AttackSpeed ~CastSpeed ~Hit	-	-	-	Listed	Listed	Listed
+Multitrap	4	Trap	Estimate / source	Extra trap spends another cooldown  /  Estimate / source  +Trap +Cooldown ~Hit	-	-	-	-	-	-
+Murderous Intent	1		Estimate / source	Empowered skills cull  /  Estimate / source  +Cull	-	-	-	-	-	-
+Muster	3		Conditional estimate	Scale with undead variety  /  Conditional estimate  ?MinionDamage	-	-	-	-	-	-
+Mysticism I	2	Buff, Persistent	Conditional estimate	Spell boost at full shield  /  Conditional estimate  ?Spell ?ES	-	-	-	-	-	-
+Mysticism II	4	Buff, Persistent	Conditional estimate	Spell boost at full shield  /  Conditional estimate  ?Spell ?ES	-	-	-	-	-	-
+Mórrigan's Insight	1	Lineage, Trigger, Cold, Duration, Payoff	Conditional estimate	Consume freeze for exchange  /  Conditional estimate  ?Hit ?Freeze	Listed	Listed	Listed	Listed	Listed	Listed
+Neural Overload	3	Lightning	Conditional estimate	Mark and electrocute primed foes  /  Conditional estimate  ?Electrocute	Listed	Listed	Listed	Listed	Listed	Listed
+Ngamahu's Fire	1	Lineage, Spell, Fire	Conditional estimate	Spend endurance for ancestral boost  /  Conditional estimate  ?Endurance ?Slam	-	-	-	-	-	Listed
+Nimble Reload	4	Ammunition, Projectile	Estimate / source	Faster bolt reload  /  Estimate / source  +Reload	-	-	-	-	-	-
+Nova Projectiles	2	Projectile	Behaviour only	Fire radially  /  Behaviour only	-	-	-	Listed	Listed	Listed
+Oisín's Oath	1	Lineage	Estimate / source	Mana leech uses elemental instead of physical  /  Estimate / source  +Elemental +ManaLeech	Listed	Listed	Listed	Listed	Listed	Listed
+Olroth's Conviction	1	Lineage	Estimate / source	Empower extra uses  /  Estimate / source  +Empower	-	-	-	-	-	-
+Olroth's Hubris	1	Lineage	Estimate / source	Ward cost scales hits and physical builds freeze  /  Estimate / source  +Ward +Physical +Cold +Freeze	-	Listed	Listed	Listed	Listed	-
+Open Wound	1	Physical	Conditional estimate	Bleeding amplifies physical damage  /  Conditional estimate  ?BleedScale ?Physical	Listed	Listed	Listed	Listed	Listed	-
+Open Wound II	5	Physical	Conditional estimate	Longer bleed amplifies physical damage  /  Conditional estimate  ?BleedScale ?Physical +BleedDuration	Listed	Listed	Listed	Listed	Listed	-
+Opening Move	1		Conditional estimate	Travel hits daze full-life foes  /  Conditional estimate  ?Daze	-	-	-	-	-	-
+Overabundance I	1		Estimate / source	More instances for shorter time  /  Estimate / source  +Limit ~Duration	-	-	-	Listed	-	-
+Overabundance II	4		Estimate / source	Higher limit shorter duration  /  Estimate / source  +Limit ~Duration	-	-	-	Listed	-	-
+Overabundance III	1	Curse	Estimate / source	Double limit but self-curse  /  Estimate / source  ^Limit	-	-	-	Listed	-	-
+Overamplification	4	Lightning	Estimate / source	Stronger shocks also reflected  /  Estimate / source  +Shock	Listed	Listed	Listed	Listed	Listed	Listed
+Overchannel	2	Trigger, Channelling	Conditional estimate	Sustained channel bonus  /  Conditional estimate  ?Hit	Listed	Listed	-	-	-	-
+Overextend	1	Attack	Estimate / source	Stronger crits daze user  /  Estimate / source  +CritDamage	Listed	Listed	Listed	Listed	Listed	-
+Overpowering Fury	3	Warcry, Physical, Duration	Conditional estimate	Heavy stun grants physical boost  /  Conditional estimate  ?StunBuildup ?Physical	Listed	Listed	Listed	Listed	Listed	Listed
+Overreach	1	Attack, AoE	Conditional estimate	Larger area with nearby accuracy penalty  /  Conditional estimate  +AreaSize ?Accuracy	Listed	Listed	Listed	Listed	Listed	-
+Paquate's Pact	1	Lineage, Warcry, Trigger, Duration	Estimate / source	Life cost for corrupted blood warcry  /  Estimate / source  +Physical +DoT +LifeRecovery	-	-	-	-	-	-
+Payload	4	Grenade	Conditional estimate	Chance to repeat with longer cooldown  /  Conditional estimate  ?Grenade +Cooldown	-	-	-	-	-	-
+Perfected Endurance	4	Channelling	Conditional estimate	Perfect timing grants endurance  /  Conditional estimate  ?Endurance	-	-	-	-	-	-
+Perfection	4		Conditional estimate	Perfect timing streak lost on miss  /  Conditional estimate  ?Hit	-	-	-	-	-	-
+Perpetual Charge	1		Estimate / source	Chance to retain spent charges  /  Estimate / source  +Charge	-	Listed	-	-	-	-
+Persistent Ground I	2		Estimate / source	Score estimate    +GroundDuration	-	-	Listed	-	-	-
+Persistent Ground II	5		Estimate / source	Score estimate    +GroundDuration	-	-	Listed	-	-	-
+Persistent Ground III	1		Estimate / source	Score estimate    +GroundDuration	-	-	Listed	-	-	-
+Pervasive Profanity	5	Chaos	Conditional estimate	Consume corpse to boost chaos  /  Conditional estimate  ?Corpse ?Chaos	Listed	Listed	Listed	Listed	Listed	Listed
+Phasing	4	Projectile	Estimate / source	Faster shots miss nearby foes  /  Estimate / source  +ProjectileSpeed	-	-	-	Listed	Listed	Listed
+Physical Mastery	5	Physical	Estimate / source	Score estimate    +Physical	Listed	Listed	-	-	-	-
+Pierce I	1	Projectile	Estimate / source	Lower damage after piercing  /  Estimate / source  +Pierce ~Projectile	-	-	-	Listed	Listed	Listed
+Pierce II	3	Projectile	Estimate / source	Pierce one enemy  /  Estimate / source  +Pierce	-	-	-	Listed	Listed	Listed
+Pierce III	5	Projectile	Estimate / source	Unlimited pierce with damage decay  /  Estimate / source  ^Pierce ~Projectile	-	-	-	Listed	Listed	Listed
+Pin	1	Physical	Estimate / source	Score estimate    +Pin	Listed	Listed	Listed	Listed	Listed	Listed
+Pin II	1	Physical	Estimate / source	Score estimate    +Pin	Listed	Listed	Listed	Listed	Listed	Listed
+Pin III	1	Physical	Estimate / source	Score estimate    +Pin	Listed	Listed	Listed	Listed	Listed	Listed
+Pinned	2	Physical	Estimate / source	Extend pin  /  Estimate / source  +Pin	Listed	Listed	Listed	Listed	Listed	Listed
+Pinpoint Critical	1		Estimate / source	More frequent weaker crits  /  Estimate / source  +CritChance ~CritDamage	Listed	Listed	Listed	Listed	Listed	Listed
+Planned Fuse	5	Grenade	Estimate / source	Manual detonation for damage  /  Estimate / source  +Grenade	-	-	-	-	-	-
+Poison I	1	Chaos	Estimate / source	Score estimate    +Poison	Listed	Listed	Listed	Listed	Listed	Listed
+Poison II	1	Chaos	Estimate / source	Score estimate    +Poison	Listed	Listed	Listed	Listed	Listed	Listed
+Poison III	1	Chaos	Estimate / source	Score estimate    +Poison	Listed	Listed	Listed	Listed	Listed	Listed
+Poison Spores	3	Attack, Buff, Trigger, AoE, Physical, Chaos, Duration, Plant	Conditional estimate	Trigger poison pustule  /  Conditional estimate  ?PoisonScale ?Area	-	-	-	-	-	-
+Polar Sparks	4	Trigger, Projectile, Cold, Duration	Conditional estimate	Power primes polar sparks  /  Conditional estimate  ?Power ?Cold	-	-	-	-	-	-
+Potent Exposure	2	Spell	Estimate / source	Stronger exposure  /  Estimate / source  +Exposure	Listed	Listed	Listed	Listed	Listed	Listed
+Practical Magic	3	Spell, Duration	Conditional estimate	Heavy stun grants spell damage  /  Conditional estimate  ?StunBuildup ?Spell	Listed	Listed	Listed	Listed	Listed	Listed
+Practical Magic II	1	Spell, Duration	Conditional estimate	Heavy stun grants spell damage  /  Conditional estimate  ?StunBuildup ?Spell	Listed	Listed	Listed	Listed	Listed	Listed
+Practiced Combo	3	Attack, Melee, Strike	Estimate / source	Chance of extra combo  /  Estimate / source  +Combo	-	Listed	-	-	Listed	-
+Precision I	1	Buff, Persistent	Estimate / source	Increase accuracy  /  Estimate / source  +Accuracy	-	-	-	-	-	-
+Precision II	4	Buff, Persistent	Estimate / source	Increase accuracy  /  Estimate / source  +Accuracy	-	-	-	-	-	-
+Profanity	1	Chaos	Conditional estimate	Consume corpse to boost chaos  /  Conditional estimate  ?Corpse ?Chaos	Listed	Listed	Listed	Listed	Listed	Listed
+Projectile Acceleration	1	Projectile	Estimate / source	Score estimate    +ProjectileSpeed	-	-	-	Listed	Listed	Listed
+Prolonged Duration I	1	Duration	Estimate / source	Score estimate    +Duration	Listed	-	Listed	Listed	-	-
+Prolonged Duration II	3	Duration	Estimate / source	Score estimate    +Duration	Listed	-	Listed	Listed	-	-
+Prolonged Electrocution	3	Lightning	Conditional estimate	Longer electrocution enables jolt  /  Conditional estimate  +Electrocute ?Lightning	Listed	Listed	Listed	Listed	Listed	Listed
+Prototype Seventeen	1	Lineage	Conditional estimate	Rage grants crit then resets  /  Conditional estimate  +Rage ?CritChance	-	Listed	Listed	Listed	Listed	Listed
+Punch Through	3	Attack, Melee	Conditional estimate	Boost next projectile attack  /  Conditional estimate  ?Projectile	Listed	Listed	-	Listed	Listed	-
+Puppet Master I	2	Buff, Persistent	Conditional estimate	Revival can grant Puppet Master  /  Conditional estimate  ?MinionDamage	-	-	-	-	-	-
+Puppet Master II	4	Buff, Persistent	Conditional estimate	Revival can grant Puppet Master  /  Conditional estimate  ?MinionDamage	-	-	-	-	-	-
+Pure Brutality	5	Physical	Estimate / source	Score estimate    +Physical less Lightning less Fire less Cold less Chaos less Elemental	Listed	Listed	Listed	Listed	Listed	Listed
+Pursuit I	1	Attack, Melee	Conditional estimate	Melee payoff after projectile hit  /  Conditional estimate  ?Melee	Listed	Listed	-	Listed	Listed	-
+Pursuit II	3	Attack, Melee	Conditional estimate	Melee payoff after projectile hit  /  Conditional estimate  ?Melee	Listed	Listed	-	Listed	Listed	-
+Pursuit III	5	Attack, Melee	Conditional estimate	Projectile setup within two seconds and no projectile damage  /  Conditional estimate  ?Melee -Projectile	Listed	Listed	-	Listed	Listed	-
+Quench	1	AoE, Cold, Duration	Conditional estimate	Consume frenzy to enhance buried blades  /  Conditional estimate  ?Frenzy ?Cold ?Chill	-	-	-	-	-	-
+Quill Burst	3	Attack, Trigger, Melee, AoE, Physical	Estimate / source	Area burst from thorns  /  Estimate / source  +Thorns +Area	Listed	Listed	-	Listed	Listed	-
+Rage I	1	Attack, Melee	Estimate / source	Score estimate    +Rage	Listed	Listed	-	Listed	Listed	-
+Rage II	4	Attack, Melee	Estimate / source	Score estimate    +Rage	Listed	Listed	-	Listed	Listed	-
+Rage III	5	Attack, Melee	Estimate / source	Score estimate    +Rage	Listed	Listed	-	Listed	Listed	-
+Rageforged I	4		Conditional estimate	Spend rage for damage  /  Conditional estimate  ?Rage ?Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Rageforged II	5		Conditional estimate	Rage payoff with chance to conserve  /  Conditional estimate  ?Rage ?Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Raging Cry	2	Warcry	Conditional estimate	Warcry gains rage by power  /  Conditional estimate  ?Rage	-	-	-	-	-	-
+Rakiata's Flow	1	Lineage	Conditional estimate	Invert enemy resistances  /  Conditional estimate  ?Elemental	Listed	Listed	Listed	Listed	Listed	Listed
+Rapid Attacks I	1	Attack	Estimate / source	Score estimate    +AttackSpeed	Listed	Listed	Listed	Listed	Listed	-
+Rapid Attacks II	4	Attack	Estimate / source	Score estimate    +AttackSpeed	Listed	Listed	Listed	Listed	Listed	-
+Rapid Casting I	1	Spell	Estimate / source	Score estimate    +CastSpeed	-	-	-	-	-	Listed
+Rapid Casting II	4	Spell	Estimate / source	Score estimate    +CastSpeed	-	-	-	-	-	Listed
+Rapid Clip	4		Conditional estimate	Damage per bolt reloaded in four seconds  /  Conditional estimate  ?Reload ?Ammo	-	-	-	-	-	-
+Ratha's Assault	1	Lineage, Ammunition, Projectile	Estimate / source	Roll to reload extra bolts  /  Estimate / source  +Ammo +AttackSpeed -Reload	-	-	-	-	-	-
+Rearm I	1	Hazard	Conditional estimate	Chance to rearm  /  Conditional estimate  ?Hazard	-	-	-	-	-	-
+Rearm II	5	Hazard	Conditional estimate	Chance to rearm  /  Conditional estimate  ?Hazard	-	-	-	-	-	-
+Refraction I	2	Buff, Persistent	Estimate / source	Plating extends armour to elemental hits  /  Estimate / source  +Deflection +Armour	-	-	-	-	-	-
+Refraction II	3	Buff, Persistent	Estimate / source	Plating extends armour to elemental hits  /  Estimate / source  +Deflection +Armour	-	-	-	-	-	-
+Reinforced Totems I	1	Totem	Estimate / source	Totem elemental resistance  /  Estimate / source  +TotemResistance	-	-	-	-	-	-
+Reinforced Totems II	1	Totem	Estimate / source	Totem elemental resistance  /  Estimate / source  +TotemResistance	-	-	-	-	-	-
+Relentless Stun	5		Estimate / source	Score estimate    +StunBuildup	Listed	Listed	Listed	Listed	Listed	Listed
+Remnant Potency	3	Remnant	Estimate / source	Stronger remnants  /  Estimate / source  +Remnant	-	-	-	-	-	-
+Remnant Potency III	1	Remnant	Estimate / source	Delayed stronger remnants  /  Estimate / source  +Remnant	-	-	-	-	-	-
+Remnant Resonance	5	Remnant	Estimate / source	Delayed stronger remnants  /  Estimate / source  +Remnant	-	-	-	-	-	-
+Rending Apex	1	Attack, Melee, Strike	Conditional estimate	Final strike breaks armour  /  Conditional estimate  ?ArmourBreak	-	-	-	-	-	-
+Reprieve	3	Trigger, AoE, Duration, Nova	Estimate / source	Brief area slow  /  Estimate / source  +Slow	Listed	Listed	Listed	Listed	Listed	Listed
+Resilient Shades I	2		Estimate / source	Greater shade life  /  Estimate / source  +Shade	-	-	-	-	-	-
+Resilient Shades II	5		Estimate / source	Greater shade life and resistances  /  Estimate / source  +Shade	-	-	-	-	-	-
+Retaliate I	2	Attack, Melee	Conditional estimate	Requires incoming heavy stun buildup  /  Conditional estimate  ?Hit	Listed	Listed	-	Listed	Listed	-
+Retaliate II	4	Attack, Melee	Conditional estimate	Damage and stun during incoming buildup  /  Conditional estimate  ?Hit ?StunBuildup	Listed	Listed	-	Listed	Listed	-
+Retreat I	1	Projectile	Conditional estimate	Projectile payoff after melee  /  Conditional estimate  ?Projectile	-	-	-	Listed	Listed	Listed
+Retreat II	3	Projectile	Conditional estimate	Projectile payoff after melee  /  Conditional estimate  ?Projectile	-	-	-	Listed	Listed	Listed
+Retreat III	5	Projectile	Conditional estimate	Melee setup with no melee damage  /  Conditional estimate  ?Projectile -Melee	-	-	-	Listed	Listed	Listed
+Ricochet I	2	Projectile	Conditional estimate	Chain on terrain  /  Conditional estimate  ?Chaining	-	-	-	Listed	Listed	Listed
+Ricochet II	4	Projectile	Conditional estimate	Chain on terrain  /  Conditional estimate  ?Chaining	-	-	-	Listed	Listed	Listed
+Ricochet III	1	Projectile	Estimate / source	Terrain chains and pierce without extra shots  /  Estimate / source  +Chaining +Pierce -ProjectileCount	-	-	-	Listed	Listed	Listed
+Rigwald's Ferocity	1	Lineage, Attack	Behaviour only	Weapon-dependent speed versus damage trade  /  Behaviour only	Listed	Listed	Listed	Listed	Listed	-
+Rip	3	Attack, Melee, Physical, Duration, Remnant	Conditional estimate	Bleeding kills drop regeneration remnants  /  Conditional estimate  ?LifeRegen ?Remnant	Listed	Listed	-	Listed	Listed	-
+Rising Tempest	2		Conditional estimate	Different elemental types used within eight seconds  /  Conditional estimate  ?Elemental	Listed	Listed	Listed	Listed	Listed	Listed
+Ritualistic Curse	3	AoE, Curse	Estimate / source	Wider but slower curse  /  Estimate / source  +AreaSize	-	-	-	-	-	-
+Romira's Requital	1	Lineage, Minion	Estimate / source	Companion absorbs hits with life recoup  /  Estimate / source  +MinionLife +LifeRecovery	-	-	-	-	-	-
+Runeforged Blades	1	Attack, Trigger, Projectile, Payoff	Conditional estimate	Spend ward and full break for secondary nova  /  Conditional estimate  ?Ward ?Projectile	-	Listed	Listed	Listed	Listed	-
+Runic Extraction	1	Remnant	Conditional estimate	Kills can drop runic remnants  /  Conditional estimate  ?Ward	Listed	Listed	Listed	Listed	Listed	Listed
+Runic Infusion	1	Attack, Physical	Estimate / source	Ward cost grants physical damage  /  Estimate / source  +Ward +Physical	-	Listed	Listed	Listed	Listed	-
+Rusted Spikes	1		Conditional estimate	Aggravate bleeding  /  Conditional estimate  ?BleedScale	Listed	Listed	Listed	Listed	Listed	Listed
+Sacrificial Lamb I	1	Minion	Behaviour only	Prioritise for sacrifice  /  Behaviour only	-	-	-	-	-	-
+Sacrificial Lamb II	3	Minion	Behaviour only	Prioritise and allow detonation  /  Behaviour only	-	-	-	-	-	-
+Sacrificial Offering	3		Estimate / source	Sacrifice life for damage and buffs  /  Estimate / source  +LifeRecovery +Hit	-	-	-	-	-	-
+Salvo	3	Attack, Projectile	Conditional estimate	Build seals for extra shots  /  Conditional estimate  ?ProjectileCount	-	-	-	-	Listed	-
+Sand and Death	4	Attack, Melee, Physical	Conditional estimate	Blind kills grant Sand-Ingrained  /  Conditional estimate  ?Blind	Listed	Listed	-	Listed	Listed	-
+Sandstorm	2	Lightning	Estimate / source	Sand disks gain lightning  /  Estimate / source  +Lightning	-	-	-	-	-	-
+Scouring Flame	1	Fire	Estimate / source	Ward cost boosts ignite  /  Estimate / source  +Ward +Ignite	Listed	Listed	Listed	Listed	Listed	Listed
+Searing Flame I	2	Fire	Estimate / source	Trade hit damage for ignite  /  Estimate / source  +Ignite ~Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Searing Flame II	3	Fire	Estimate / source	Trade hit damage for ignite  /  Estimate / source  +Ignite ~Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Searing Flame III	4	Fire	Estimate / source	Trade hit damage for ignite  /  Estimate / source  +Ignite ~Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Second Wind I	2		Estimate / source	Additional cooldown uses  /  Estimate / source  +Cooldown	-	-	Listed	Listed	-	-
+Second Wind II	4		Estimate / source	Additional cooldown uses  /  Estimate / source  +Cooldown	-	-	Listed	Listed	-	-
+Second Wind III	5		Conditional estimate	Additional uses and life recovery  /  Conditional estimate  +Cooldown ?LifeRecovery	-	-	Listed	Listed	-	-
+Seismic Upheaval	5		Estimate / source	Extra fissures with slower weaker hits  /  Estimate / source  +Fissure ~Hit ~AttackSpeed	-	-	-	-	-	-
+Selfless Remnants	5	Remnant	Estimate / source	Remnants affect allies instead  /  Estimate / source  +Presence	-	-	-	-	-	-
+Seraph's Heart	1	Lineage, Buff, Persistent	Behaviour only	Chance to defend at 90% resistance without changing sheet  /  Behaviour only	-	-	-	-	-	-
+Sevira's Devotion	1	Lineage, Attack, Trigger, AoE, Physical, Duration	Conditional estimate	Blood nova on hit  /  Conditional estimate  ?Physical ?Area	Listed	Listed	Listed	Listed	Listed	-
+Sevira's Malice	1	Lineage, Payoff	Conditional estimate	Consume freeze for corrupted blood  /  Conditional estimate  ?Physical ?DoT	Listed	Listed	Listed	Listed	Listed	Listed
+Sharpened Blades	2	Attack, Melee, Physical	Conditional estimate	Dismember grants physical buff  /  Conditional estimate  ?Dismember ?Physical	Listed	Listed	-	Listed	Listed	-
+Shattering Parry	1	Physical	Estimate / source	Score estimate    +ArmourBreak	Listed	-	-	-	-	-
+Shifting Rapid Casting	5	Spell	Conditional estimate	Per distinct spell in eight seconds  /  Conditional estimate  ?CastSpeed	-	-	-	-	-	Listed
+Shock	1	Lightning	Estimate / source	Score estimate    +Shock	Listed	Listed	Listed	Listed	Listed	Listed
+Shock Conduction I	2	AoE, Lightning	Estimate / source	Score estimate    +Shock	Listed	Listed	Listed	Listed	Listed	Listed
+Shock Conduction II	1	AoE, Lightning	Estimate / source	Score estimate    +Shock	Listed	Listed	Listed	Listed	Listed	Listed
+Shock Siphon	1	Lightning	Conditional estimate	Recover shield on shocked kill  /  Conditional estimate  ?Shock ?ES	Listed	Listed	Listed	Listed	Listed	Listed
+Shocking Leap	2	AoE, Duration	Conditional estimate	First crit creates shocked ground  /  Conditional estimate  ?Crit ?Shock	-	-	-	-	-	-
+Short Fuse I	2		Behaviour only	Earlier detonation  /  Behaviour only	-	-	-	-	-	-
+Short Fuse II	4		Estimate / source	Faster detonation at damage cost  /  Estimate / source  ~Hit	-	-	-	-	-	-
+Silas' Hunger	1	Lineage, Attack, Melee, Strike	Conditional estimate	Vampiric boost inflicts corrupted blood on user  /  Conditional estimate  +LifeRecovery ?Hit	-	Listed	-	-	Listed	-
+Sin's Lament	1	Lineage, Projectile, Cold	Conditional estimate	First impact forks on externally frozen foes  /  Conditional estimate  -Freeze ?Fork	-	-	-	Listed	Listed	Listed
+Sione's Temper	1	Lineage, Spell, Projectile	Conditional estimate	Increasing chance of extra spell shots  /  Conditional estimate  ?ProjectileCount	-	-	-	-	-	Listed
+Sitting Duck	3	Physical	Conditional estimate	Pinned foes take more physical damage  /  Conditional estimate  ?Pin ?Physical	Listed	Listed	Listed	Listed	Listed	Listed
+Skitterbots	5	Trap	Behaviour only	Traps move towards enemies  /  Behaviour only	-	-	-	-	-	-
+Skittering Stone I	2	Minion, Trigger, Physical, Duration	Conditional estimate	Shattered formations summon minions  /  Conditional estimate  ?MinionDamage	-	-	-	-	-	-
+Skittering Stone II	4	Minion, Trigger, Physical, Duration	Conditional estimate	Shattered formations summon minions  /  Conditional estimate  ?MinionDamage	-	-	-	-	-	-
+Slow Potency	1	Spell	Estimate / source	Stronger slows  /  Estimate / source  +Slow	Listed	Listed	Listed	Listed	Listed	Listed
+Solerai's Spite	1	Lineage, Spell, Trigger, AoE, Fire, Duration	Estimate / source	Consume and spread external ignite  /  Estimate / source  -Ignite	-	-	-	-	-	Listed
+Soul Drain	3		Conditional estimate	Mana on cull  /  Conditional estimate  ?Cull ?ManaRecovery	Listed	Listed	Listed	Listed	Listed	Listed
+Spar	1	Attack, Melee	Conditional estimate	Proximity stun bonus  /  Conditional estimate  ?StunBuildup	Listed	Listed	-	Listed	Listed	-
+Spectral Staggershot	5	Attack, Projectile	Conditional estimate	Delayed spectral shots  /  Conditional estimate  ?Projectile	-	-	-	-	-	-
+Spectral Twinshot	5	Attack, Projectile	Conditional estimate	Stored spectral shot after pause  /  Conditional estimate  ?Projectile	-	-	-	-	-	-
+Spectral Volley	4	Attack, Projectile	Conditional estimate	Spectral volley  /  Conditional estimate  ?Projectile	-	-	-	-	-	-
+Spell Cascade	1	AoE	Conditional estimate	Side cascades on random axis  /  Conditional estimate  ?Area +Spell	-	-	-	-	-	-
+Spell Echo	2	Spell, AoE	Estimate / source	Repeat spell  /  Estimate / source  +Spell	-	-	-	-	-	-
+Splinter Totem I	3	Totem	Conditional estimate	One primary totem that splits  /  Conditional estimate  -TotemLimit ?Totem	-	-	-	-	-	-
+Splinter Totem II	5	Totem	Conditional estimate	One primary totem that splits  /  Conditional estimate  -TotemLimit ?Totem	-	-	-	-	-	-
+Splintering Ice	1	Spell, Attack, Trigger, Projectile, AoE, Cold, Fragment	Conditional estimate	Crystal life loss triggers fragments  /  Conditional estimate  ?Cold ?Crystal	-	-	-	-	-	-
+Static Shocks	3	Spell, Attack, Trigger, AoE, Sustained, Lightning, Duration, Payoff	Estimate / source	Score estimate    +LightningPayoff	Listed	Listed	Listed	Listed	Listed	Listed
+Steadfast I	1	Channelling	Conditional estimate	Stun resistance while channelled  /  Conditional estimate  ?StunThreshold	Listed	Listed	-	-	-	-
+Steadfast II	3	Channelling	Conditional estimate	Channelled stun and ailment thresholds  /  Conditional estimate  ?StunThreshold ?AilmentThreshold	Listed	Listed	-	-	-	-
+Stoicism I	3		Conditional estimate	Ramp until travel or dodge  /  Conditional estimate  ?Hit	Listed	Listed	Listed	Listed	Listed	-
+Stoicism II	5		Conditional estimate	Ramp until travel or dodge  /  Conditional estimate  ?Hit	Listed	Listed	Listed	Listed	Listed	-
+Stomping Ground	1	Attack, Trigger, AoE	Conditional estimate	Footstep shockwaves  /  Conditional estimate  ?Area	-	-	-	-	-	-
+Stormchain	1	Projectile, Lightning, Chaining	Conditional estimate	Initial chain on externally shocked foes  /  Conditional estimate  -Shock ?Chaining	-	-	-	Listed	Listed	Listed
+Stormfire	3	Lightning, Fire	Conditional estimate	Ignite damage on shocked foes adds lightning  /  Conditional estimate  ?Shock ?Lightning	Listed	Listed	Listed	Listed	Listed	Listed
+Streamlined Rounds	3	Ammunition, Projectile	Estimate / source	Faster larger magazine but weaker hits and slower reload  /  Estimate / source  +AttackSpeed +Ammo ~Hit ~Reload	-	-	-	-	-	-
+Strong Hearted	3	Buff, Persistent	Behaviour only	Shorter incoming shocks  /  Behaviour only	-	-	-	-	-	-
+Stun I	2		Estimate / source	Score estimate    +StunBuildup	Listed	Listed	Listed	Listed	Listed	Listed
+Stun II	4		Estimate / source	Score estimate    +StunBuildup	Listed	Listed	Listed	Listed	Listed	Listed
+Stunforged	1	Attack, Melee, Strike	Conditional estimate	Strike heavy stunned foes for Forged in Flame  /  Conditional estimate  ?StunBuildup	-	Listed	-	-	Listed	-
+Styrn's Ferocity	1	Lineage, Physical	Conditional estimate	Physical hits break crushed foes  /  Conditional estimate  +Physical ?ArmourBreak	Listed	-	-	-	-	-
+Styrn's Mountain	1	Lineage	Conditional estimate	Block to empower other melee attacks  /  Conditional estimate  ?Block ?Melee	Listed	-	-	-	-	-
+Subjugation	5	Buff, Persistent	Estimate / source	Lower nearby enemy elemental resistances  /  Estimate / source  +Elemental	-	-	-	-	-	-
+Supercritical	3		Estimate / source	Stronger less frequent crits  /  Estimate / source  +CritDamage ~CritChance	Listed	Listed	Listed	Listed	Listed	Listed
+Surprise Attack	2		Estimate / source	Score estimate    +Blind	Listed	Listed	Listed	Listed	Listed	Listed
+Swift Affliction I	1	Duration	Estimate / source	Score estimate    +DoT less Duration	Listed	Listed	Listed	Listed	Listed	Listed
+Swift Affliction II	3	Duration	Estimate / source	Score estimate    +DoT less Duration	Listed	Listed	Listed	Listed	Listed	Listed
+Syzygy	1	Attack, Melee, Slam, Fire	Conditional estimate	Crush ignited fully broken foes and intimidate on heavy stun  /  Conditional estimate  ?Slam ?StunBuildup	-	-	-	-	-	-
+Tacati's Ire	1	Lineage, Chaos	Conditional estimate	Rage accelerates poison  /  Conditional estimate  ?Rage ?PoisonScale	Listed	Listed	Listed	Listed	Listed	Listed
+Tangmazu's Thurible	1	Lineage, Minion, Persistent	Estimate / source	Minion inherits avoidance  /  Estimate / source  +Evasion +Deflection	-	-	-	-	-	-
+Tasalio's Rhythm	1	Lineage	Conditional estimate	Perfect timing streak narrows window  /  Conditional estimate  ?Hit	-	-	-	-	-	-
+Tawhoa's Tending	1	Lineage, Totem, Trigger, AoE, Physical	Conditional estimate	Totem death explodes  /  Conditional estimate  +TotemLife ?Physical	-	-	-	-	-	-
+Tear	3	Attack, Melee, Physical	Conditional estimate	Bleeding kills may repeat kill effects  /  Conditional estimate  ?OnKill	Listed	Listed	-	Listed	Listed	-
+Tecrod's Revenge	1	Lineage, Minion, Persistent, Duration	Conditional estimate	Last stand with speed and Soul Eater  /  Conditional estimate  ?MinionDamage	-	-	-	-	-	-
+Tectonic Ground	5	Attack, Melee, Slam, AoE, Duration	Conditional estimate	Aftershocks create jagged ground  /  Conditional estimate  +Aftershock ?Jagged	-	-	-	-	-	-
+Tectonic Slams	2	Attack, Melee, Slam	Estimate / source	Extra weaker smaller aftershocks  /  Estimate / source  +Aftershock ~AreaSize	-	-	-	-	-	-
+Thornskin I	2	Buff, Persistent	Estimate / source	Increase thorns  /  Estimate / source  +Thorns	-	-	-	-	-	-
+Thornskin II	4	Buff, Persistent	Estimate / source	Increase thorns  /  Estimate / source  +Thorns	-	-	-	-	-	-
+Thrill of the Kill I	1	Lightning, Duration	Conditional estimate	Cull shocked or electrocuted enemy  /  Conditional estimate  ?Cull ?Lightning	Listed	Listed	Listed	Listed	Listed	Listed
+Thrill of the Kill II	3	Lightning, Duration	Conditional estimate	Cull grants lightning and shock chance  /  Conditional estimate  ?Cull ?Lightning ?Shock	Listed	Listed	Listed	Listed	Listed	Listed
+Tireless	1		Conditional estimate	Chance to preserve empowerment  /  Conditional estimate  ?Empower	-	-	-	-	-	-
+Trickster's Shard	1	Lineage, Spell, Trigger, AoE, Duration	Conditional estimate	Mimic casts at threshold  /  Conditional estimate  ?Spell	-	-	-	-	-	Listed
+Tul's Avalanche	1	Lineage, Spell, AoE	Conditional estimate	Blocks store echoes  /  Conditional estimate  ?Block ?Spell	-	-	-	-	-	-
+Tul's Stillness	1	Lineage, Cold, Chaos	Estimate / source	Extra chaos contributes to freeze  /  Estimate / source  +Chaos +Freeze	Listed	Listed	Listed	Listed	Listed	Listed
+Uhtred's Augury	1	Lineage	Link dependent	Level boost with exactly two other supports  /  Link dependent	Listed	Listed	Listed	Listed	Listed	Listed
+Uhtred's Constellation	1	Lineage	Conditional estimate	Two extra uses and cooldown skill variety bonus  /  Conditional estimate  +Cooldown ?Hit	-	-	Listed	Listed	-	-
+Uhtred's Exodus	1	Lineage	Link dependent	Level boost while sole support  /  Link dependent	Listed	Listed	Listed	Listed	Listed	Listed
+Uhtred's Omen	1	Lineage	Link dependent	Level boost with one other support  /  Link dependent	Listed	Listed	Listed	Listed	Listed	Listed
+Uhtred's Rite	1	Lineage, Duration	Conditional estimate	Life flask damage window  /  Conditional estimate  ?Flask ?Hit	-	-	Listed	Listed	-	-
+Unleash	1	Spell	Conditional estimate	Store seals for spell repeats  /  Conditional estimate  ?Spell	-	-	-	-	-	Listed
+Unstable Ground	1	Attack, Melee, Slam	Conditional estimate	Enemies on jagged ground take more damage  /  Conditional estimate  ?GroundDuration ?Hit	-	-	-	-	-	-
+Upheaval	1		Estimate / source	Extra fissure with slower weaker hits  /  Estimate / source  +Fissure ~Hit ~AttackSpeed	-	-	-	-	-	-
+Upwelling I	1	Buff, Persistent	Conditional estimate	Minion bonus below full mana  /  Conditional estimate  ?MinionDamage	-	-	-	-	-	-
+Upwelling II	1	Buff, Persistent	Conditional estimate	Minion bonus below full mana  /  Conditional estimate  ?MinionDamage	-	-	-	-	-	-
+Urgent Totems I	2	Totem	Estimate / source	Faster totem placement  /  Estimate / source  +TotemPlacement	-	-	-	-	-	-
+Urgent Totems II	3	Totem	Estimate / source	Faster totem placement  /  Estimate / source  +TotemPlacement	-	-	-	-	-	-
+Urgent Totems III	1	Totem	Estimate / source	Faster placement and totem actions  /  Estimate / source  +TotemPlacement +Totem	-	-	-	-	-	-
+Uruk's Smelting	1	Lineage, Physical	Conditional estimate	Repeated full breaks amplify physical up to cap  /  Conditional estimate  +ArmourBreak ?Physical	-	-	-	-	-	-
+Uul-Netol's Embrace	1	Lineage, Physical, Chaos	Estimate / source	Chaos contributes to break  /  Estimate / source  +Chaos +ArmourBreak	Listed	Listed	Listed	Listed	Listed	Listed
+Vampirism	1	Attack, Melee, Strike	Conditional estimate	Periodic vampiric boost  /  Conditional estimate  ?Hit	-	Listed	-	-	Listed	-
+Vanguard I	1		Conditional estimate	Stun grants guard  /  Conditional estimate  ?StunBuildup ?Guard	Listed	-	-	-	-	-
+Vanguard II	3		Conditional estimate	Stun grants guard  /  Conditional estimate  ?StunBuildup ?Guard	Listed	-	-	-	-	-
+Varashta's Blessing	1	Lineage	Conditional estimate	Recent distinct commands  /  Conditional estimate  ?Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Verglas	3	Cold	Conditional estimate	Crystal destruction grants cold  /  Conditional estimate  ?Crystal ?Cold	Listed	Listed	Listed	Listed	Listed	Listed
+Vilenta's Propulsion	1	Lineage, Spell, Projectile	Estimate / source	Cast speed also scales projectile speed  /  Estimate / source  +CastSpeed	-	-	-	-	-	Listed
+Viridi's Lead	1	Lineage	Conditional estimate	User crit empowers companion crit  /  Conditional estimate  ?Crit ?MinionDamage	-	-	-	-	-	-
+Vitality I	1	Buff, Persistent	Estimate / source	Life regeneration  /  Estimate / source  +LifeRegen	-	-	-	-	-	-
+Vitality II	4	Buff, Persistent	Estimate / source	Life regeneration  /  Estimate / source  +LifeRegen	-	-	-	-	-	-
+Volatile Shades	1	Attack, Trigger, AoE, Physical	Conditional estimate	Death explosion  /  Conditional estimate  ?Shade ?Area	-	-	-	-	-	-
+Volatility	1	Physical, Chaos	Conditional estimate	Critical hits grant volatility  /  Conditional estimate  ?Crit	Listed	Listed	Listed	Listed	Listed	Listed
+Volcanic Eruption	2	Attack, Trigger, Melee, Strike, Projectile, AoE, Fire	Conditional estimate	Hit ignited target for eruption  /  Conditional estimate  ?Fire ?Area	-	Listed	-	-	Listed	-
+Volt	2	Attack, Projectile, Lightning	Conditional estimate	Move to charge extra lightning  /  Conditional estimate  ?MovementSpeed ?Lightning	-	-	-	-	Listed	-
+Vorana's Siege	1	Lineage, AoE	Conditional estimate	Larger area with isolated target damage  /  Conditional estimate  +AreaSize ?Hit	Listed	Listed	Listed	Listed	Listed	Listed
+Vruun's Aftermath	1	Lineage, Warcry	Conditional estimate	Destroy crystals for extra empowered attacks  /  Conditional estimate  ?Crystal ?Empower	-	-	-	-	-	-
+Vruun's Inevitability	1	Lineage, Attack, Melee, Conditional	Conditional estimate	Spend combo for area  /  Conditional estimate  ?Combo ?AreaSize	Listed	Listed	-	Listed	Listed	-
+Warm Blooded	3	Buff, Persistent	Behaviour only	Shorter incoming freeze  /  Behaviour only	-	-	-	-	-	-
+Wasting Hex	3	Spell, Trigger, Chaos, Duration, Curse	Estimate / source	Curse triggers damaging debuff  /  Estimate / source  +DoT	-	-	-	-	-	-
+Wildfire	2	AoE, Fire	Estimate / source	Delayed ignite spread  /  Estimate / source  +Ignite	Listed	Listed	Listed	Listed	Listed	Listed
+Wildshards I	3	Spell, Projectile	Conditional estimate	Chance for radial spell shots  /  Conditional estimate  ?ProjectileCount	-	-	-	-	-	Listed
+Wildshards II	5	Spell, Projectile	Conditional estimate	Chance for radial spell shots  /  Conditional estimate  ?ProjectileCount	-	-	-	-	-	Listed
+Wind Blades	5	Attack, Melee, Physical	Estimate / source	Physical hit damage feeds wind blades  /  Estimate / source  +Physical +Wind	Listed	Listed	-	Listed	Listed	-
+Window of Opportunity I	1	Channelling	Conditional estimate	Perfect release bonus with narrower window  /  Conditional estimate  ?Hit	-	-	-	-	-	-
+Window of Opportunity II	5	Channelling	Conditional estimate	Perfect release bonus with narrower window  /  Conditional estimate  ?Hit	-	-	-	-	-	-
+Withering Touch	1	Chaos, Duration	Conditional estimate	Hits can wither  /  Conditional estimate  +Wither ?Chaos	Listed	Listed	Listed	Listed	Listed	Listed
+Xibaqua's Rending	1	Lineage, Trigger, AoE, Fire	Conditional estimate	Fire trigger on landing  /  Conditional estimate  ?Fire ?Area	-	-	-	-	-	-
+Xoph's Pyre	1	Lineage, Fire, Chaos	Estimate / source	Extra chaos contributes to ignite  /  Estimate / source  +Chaos +Ignite	Listed	Listed	Listed	Listed	Listed	Listed
+Zarokh's Refrain	1	Lineage, Spell, AoE	Estimate / source	Three echoes and new cooldown  /  Estimate / source  ^Spell +Cooldown	-	-	-	-	-	-
+Zarokh's Revolt	1	Spell	Conditional estimate	Store seals with new cooldown  /  Conditional estimate  ?Spell +Cooldown	-	-	-	-	-	Listed
+Zenith I	1	Spell	Conditional estimate	Spell bonus above 90% mana  /  Conditional estimate  ?Spell ?ManaRegen	-	-	-	-	-	Listed
+Zenith II	3	Spell	Conditional estimate	Mana efficiency and high mana bonus  /  Conditional estimate  +Cost ?Spell ?ManaRegen	-	-	-	-	-	Listed
+Zerphi's Infamy	1	Lineage, Warcry	Estimate / source	Spend life for glory to use stronger wide attack  /  Estimate / source  +Glory +LifeRecovery +AreaSize +Hit	Listed	Listed	Listed	Listed	Listed	-

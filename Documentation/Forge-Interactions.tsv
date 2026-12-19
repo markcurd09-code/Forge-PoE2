@@ -1,0 +1,542 @@
+﻿Support	Handling	Mechanic	Rule	Possible item key (sample)	Possible passive line (sample)
+Abiding Hex	Conditional estimate	Spend power charge for longer curses	?Duration ?Power	Duration	25% reduced Curse Duration
+Abundant Remnants I	Estimate / source	Extra remnants	+Remnant	-	5% chance to create an additional Remnant
+Abundant Remnants II	Estimate / source	Extra remnants	+Remnant	-	5% chance to create an additional Remnant
+Accelerated Growth	Conditional estimate	Bloom explosion on overgrowth	?Area ?Plant	Area Damage	6% increased Area Damage
+Acrimony	Estimate / source	Non-ailment damage and reduced enemy regeneration	+DoT	#% increased damage over time	You deal no Damage over Time
+Acute Affliction	Conditional estimate	Non-ailment effects up to one second	?DoT	#% increased damage over time	You deal no Damage over Time
+Adhesive Grenades I	Behaviour only	Grenades stop on landing	!	-	-
+Adhesive Grenades II	Conditional estimate	More damage after sitting still	?Hit	Physical %	30% reduced Damage
+Admixture	Conditional estimate	Cross-ailment payoff	?BleedScale ?PoisonScale	Bleed refresh %	Unaffected by Bleeding
+Advancing Storm	Behaviour only	Storm starts at caster and moves	!	-	-
+Aftershock I	Conditional estimate	Chance of another slam impact	+Aftershock ?Slam	Jagged Ground on slam %	Your Molten Fissures Aftershock every 4 seconds
+Aftershock II	Conditional estimate	Chance of another slam impact	+Aftershock ?Slam	Jagged Ground on slam %	Your Molten Fissures Aftershock every 4 seconds
+Ahn's Citadel	Behaviour only	Creation along fissure	!	-	-
+Ailith's Chimes	Conditional estimate	Conditional power charge	?Power	gain #% of physical damage as extra chaos damage while at maximum power charges	+1 to Maximum Power Charges
+Alignment I	Conditional estimate	Match indicated bow direction	?Hit	Physical %	30% reduced Damage
+Alignment II	Conditional estimate	Match indicated bow direction	?Hit	Physical %	30% reduced Damage
+Alignment III	Conditional estimate	Match indicated bow direction	?Hit	Physical %	30% reduced Damage
+Amanamu's Tithe	Conditional estimate	Abyss modifier on cull	?Cull	-	Bow Attacks have Culling Strike
+Ambrosia I	Conditional estimate	Spend mana flask charges for lightning	?Flask ?Lightning	Flask charges/sec	5% reduced Flask Charges used
+Ambrosia II	Conditional estimate	Spend mana flask charges for lightning	?Flask ?Lightning	Flask charges/sec	5% reduced Flask Charges used
+Ammo Conservation I	Estimate / source	Chance to conserve bolt and reduce reload pressure	+Ammo ~Reload	Reload seconds	expend Ammunition if you've Reloaded Recently
+Ammo Conservation II	Estimate / source	Chance to conserve bolt and reduce reload pressure	+Ammo ~Reload	Reload seconds	expend Ammunition if you've Reloaded Recently
+Amplification	Estimate / source	Greater shock effect	+Shock	#% chance to avoid being shocked	Green: Shock
+Ancestral Advantage	Conditional estimate	Boost next strike or slam	?Melee	Melee %	Gain 1 Rage on Melee Hit
+Ancestral Call I	Conditional estimate	Periodic ancestral boost	?Melee	Melee %	Gain 1 Rage on Melee Hit
+Ancestral Call II	Conditional estimate	Periodic ancestral boost	?Melee	Melee %	Gain 1 Rage on Melee Hit
+Ancestral Crescendo	Conditional estimate	Boost final strike	?Melee	Melee %	Gain 1 Rage on Melee Hit
+Ancestral Inferno	Conditional estimate	Periodic ancestral boost	?Fire ?Spell	Fire damage %	Deal no Non-Fire Damage
+Arakaali's Lust	Conditional estimate	Scales with poison stacks	?PoisonScale ?Hit	#% chance to poison on hit	Immune to Poison
+Arbiter's Ignition	Conditional estimate	Ignite grants Archon	?Ignite ?Elemental	Faster ignite %	Red: Ignite
+Arbiter's Reach	Conditional estimate	Periodic guard for allies	?Presence	#% increased presence area of effect	25% reduced Presence Area of Effect
+Arcane Surge	Conditional estimate	Surge after spending mana	?ManaRegen ?CastSpeed	Mana regen %	8% increased Mana Regeneration Rate
+Arjun's Medal	Conditional estimate	Load ammunition on kill	?Ammo ?AmmoSustain	Reload seconds	expend Ammunition if you've Reloaded Recently
+Armour Break II	Conditional estimate	Physical break can grant endurance	+ArmourBreak +Physical ?Endurance	#% increased armour break duration	25% reduced Armour Break taken
+Armour Break III	Conditional estimate	Physical break can grant endurance	+ArmourBreak +Physical ?Endurance	#% increased armour break duration	25% reduced Armour Break taken
+Armour Explosion	Conditional estimate	Explosion on full break	?Fire ?Area +ArmourBreak	Fire damage %	Deal no Non-Fire Damage
+Armour Implosion	Conditional estimate	Implosion requires external full break	-ArmourBreak ?Area	#% increased armour break duration	25% reduced Armour Break taken
+Astral Projection	Behaviour only	Centre skill on target	!	-	-
+Atalui's Bloodletting	Estimate / source	Pay some life for extra physical	+Life +Physical	Life %	Maximum Life is 1
+Atmospheric Mana	Conditional estimate	Low mana casting window	?Mana	Mana %	+30 to maximum Mana
+Atziri's Allure	Behaviour only	Bypass curse limit and reflect curse	!	-	-
+Atziri's Call	Disabled	Unused record	x	-	-
+Atziri's Communion	Estimate / source	Reserve life instead of spirit	+Life -Spirit	Life %	Maximum Life is 1
+Atziri's Impatience	Estimate / source	Faster cooldowns drain resources	+Cooldown +Life +Mana +ES	#% increased cooldown recovery rate	5% increased Cooldown Recovery Rate
+Auto Reload	Conditional estimate	Reload on heavy stun	?StunBuildup ?Ammo	Stun buildup %	30% increased Stun Buildup
+Barbs I	Estimate / source	Add thorns to hits	+Thorns	Thorns	16% increased Thorns damage
+Barbs II	Estimate / source	Add thorns to hits	+Thorns	Thorns	16% increased Thorns damage
+Barbs III	Estimate / source	Apply thorns twice	^Thorns	Thorns	16% increased Thorns damage
+Battershout	Conditional estimate	Consume full break for explosion	?Physical ?Area	Physical %	8% increased Physical Damage
+Beguiling Shades	Conditional estimate	Sacrifice a shade to avoid detection	?Shade	-	+1 to Shade Limit
+Behead I	Behaviour only	Steal one rare modifier on kill	!	-	-
+Behead II	Behaviour only	Steal two rare modifiers on kill	!	-	-
+Bhatair's Vengeance	Conditional estimate	Freeze grants cold infusion	?Freeze ?Cold	#% increased freeze buildup	8% increased Freeze Buildup
+Bidding I	Estimate / source	Stronger and more frequent commands	+MinionDamage +Cooldown	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Bidding II	Estimate / source	Stronger and more frequent commands	+MinionDamage +Cooldown	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Biting Frost I	Conditional estimate	Consume freeze for damage	?Hit	Physical %	30% reduced Damage
+Biting Frost II	Conditional estimate	Consume freeze and leave chill	?Hit ?Chill	Physical %	30% reduced Damage
+Blazing Critical	Conditional estimate	Critical hits imbue attacks	?Crit ?Fire	Crit chance %	Never deal Critical Hits
+Blindside	Conditional estimate	Crit payoff requires external blind	-Blind ?Crit	#% chance to blind enemies on hit with attacks	Cannot be Blinded
+Blood Reave	Estimate / source	Kill externally bleeding foe for Blood-Soaked	-Bleed	Bleed refresh %	Unaffected by Bleeding
+Bloodlust	Conditional estimate	Damage against externally bleeding foes	-Bleed ?Hit	Bleed refresh %	Unaffected by Bleeding
+Bloodthirst	Conditional estimate	Rage on hit against bleeding	?BleedScale ?Rage	Bleed refresh %	Unaffected by Bleeding
+Bone Shrapnel	Conditional estimate	Pinned kill explodes for target life	-Pin ?Area ?Physical	Area Damage	15% increased Pin Buildup
+Boundless Energy I	Estimate / source	Faster meta energy	+EnergyGen	-	Meta Skills gain 8% increased Energy
+Boundless Energy II	Estimate / source	Faster meta energy	+EnergyGen	-	Meta Skills gain 8% increased Energy
+Bounty	Conditional estimate	Charges on kill	?Flask ?Charm	Flask charges/sec	5% reduced Flask Charges used
+Bounty II	Conditional estimate	Charges on kill	?Flask ?Charm	Flask charges/sec	5% reduced Flask Charges used
+Brambleslam	Conditional estimate	Trigger damaging brambles	?Area ?Maim	Area Damage	6% increased Area Damage
+Branching Fissures I	Estimate / source	Extra narrower branches	+Fissure ~AreaSize	#% increased area of effect	Fissure Skills have +1 to Limit
+Branching Fissures II	Estimate / source	Extra narrower branches	+Fissure ~AreaSize	#% increased area of effect	Fissure Skills have +1 to Limit
+Breachlord's Amalgam	Estimate / source	Return with pierce and new cooldown	+Cooldown +Projectile	#% increased cooldown recovery rate	5% increased Cooldown Recovery Rate
+Breachlord's Rift	Conditional estimate	Break and expose after control	?Freeze ?Electrocute ?ArmourBreak ?Cold ?Lightning	#% increased freeze buildup	8% increased Freeze Buildup
+Break Endurance	Conditional estimate	Full break can grant endurance	?ArmourBreak ?Endurance	#% increased armour break duration	25% reduced Armour Break taken
+Break Posture	Conditional estimate	Daze on full break	?ArmourBreak ?Daze	#% increased armour break duration	25% reduced Armour Break taken
+Breaking Pin	Conditional estimate	Hits break pinned enemies	?Pin ?ArmourBreak	#% increased armour break duration	15% increased Pin Buildup
+Brittle Armour	Conditional estimate	Physical payoff against frozen enemies	?Freeze ?Physical	#% increased freeze buildup	8% increased Freeze Buildup
+Brutus' Brain	Estimate / source	Minions neither take nor deal damage	-MinionDamage	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Burgeon I	Conditional estimate	Scale with channel time	?Hit	Physical %	30% reduced Damage
+Burgeon II	Conditional estimate	Scale with channel time	?Hit	Physical %	30% reduced Damage
+Burning Inscription	Conditional estimate	Expiry creates mana-scaled burning ground	+Mana ?Ignite ?GroundDuration	Mana %	+30 to maximum Mana
+Burst Nova	Estimate / source	Circular extra shots with cooldown and lower damage	+Cooldown ~Hit +ProjectileCount	#% increased cooldown recovery rate	5% increased Cooldown Recovery Rate
+Bursting Plague	Conditional estimate	Poison builds plague for death burst	?PoisonScale ?Area	#% chance to poison on hit	Immune to Poison
+Cadence	Conditional estimate	Speed ramps with lockout risk	?AttackSpeed	Physical DPS	5% reduced Attack Speed
+Calculated Traps	Behaviour only	Manual trap detonation	!	-	-
+Caltrops	Conditional estimate	Spear endpoints drop caltrops	?Projectile ?Slow	#% increased projectile damage	8% increased Projectile Damage
+Cannibalism I	Conditional estimate	Life on kill	?LifeRecovery	Life cost on kill	Leech Life 5% slower
+Cannibalism II	Conditional estimate	Life on kill	?LifeRecovery	Life cost on kill	Leech Life 5% slower
+Catalysing Elements	Conditional estimate	Discharge from allied ground boost	?Elemental ?Area	Elemental %	Deal no Non-Fire Damage
+Catha's Brilliance	Conditional estimate	Companion life scales nearby burns	+MinionLife ?Blind ?Ignite	Minions have 10% increased maximum Life	Minions have 6% increased maximum Life
+Chain Reaction	Conditional estimate	Sequential ambush payoff	?Trap	Trap Damage	+1 to Trap Limit
+Chaotic Freeze	Conditional estimate	Chaos hits build freeze during debuff	?Freeze +Chaos	#% increased freeze buildup	8% increased Freeze Buildup
+Charge Inhibitor	Conditional estimate	Keep charges for damage	?Charge ?Hit	#% increased area of effect while you have no frenzy charges	+1 to Maximum Power Charges
+Charge Profusion I	Estimate / source	Chance of extra charges	+Charge	#% increased area of effect while you have no frenzy charges	+1 to Maximum Power Charges
+Charge Profusion II	Estimate / source	Chance of extra charges	+Charge	#% increased area of effect while you have no frenzy charges	+1 to Maximum Power Charges
+Charged Mark	Conditional estimate	Activated mark leaves shocked ground	?Shock ?GroundDuration	#% chance to avoid being shocked	Green: Shock
+Charged Shots I	Conditional estimate	Refund mana every third shot	?ManaRecovery	Mana cost on kill	Leech Mana 8% faster
+Charged Shots II	Conditional estimate	Extra lightning every third shot	?Lightning	Lightning damage %	8% increased Lightning Damage
+Charged Sparks	Conditional estimate	Power gain primes sparks	?Power ?Lightning	gain #% of physical damage as extra chaos damage while at maximum power charges	+1 to Maximum Power Charges
+Cirel's Cultivation	Estimate / source	Single enhanced totem	+Totem -TotemLimit	#% increased damage while you have a totem	8% increased Totem Life
+Clarity I	Estimate / source	Increase mana regeneration	+ManaRegen	Mana regen %	8% increased Mana Regeneration Rate
+Clarity II	Estimate / source	Increase mana regeneration	+ManaRegen	Mana regen %	8% increased Mana Regeneration Rate
+Clash	Conditional estimate	Life percentage comparison	?Melee	Melee %	Gain 1 Rage on Melee Hit
+Cleaving Stance	Conditional estimate	Wider while readied	?AreaSize	#% increased area of effect	3% reduced Area of Effect
+Close Combat I	Conditional estimate	Proximity damage	?Hit	Physical %	30% reduced Damage
+Close Combat II	Conditional estimate	Proximity damage	?Hit	Physical %	30% reduced Damage
+Cloud Of Vipers	Conditional estimate	Periodic viper bites	?Slow ?Area	Area Damage	Debuffs you inflict have 4% increased Slow Magnitude
+Cold Inhibitor	Conditional estimate	Retain cold infusion for damage	?Fire ?Lightning	Fire damage %	Deal no Non-Fire Damage
+Combo Finisher I	Conditional estimate	Require combo for finisher	?Melee ?Combo	Melee %	Gain 1 Rage on Melee Hit
+Combo Finisher II	Conditional estimate	Require combo for finisher	?Melee ?Combo	Melee %	Gain 1 Rage on Melee Hit
+Combustion	Conditional estimate	Ignited kills imbue attacks	?Ignite ?Fire	Faster ignite %	Red: Ignite
+Commandment	Estimate / source	Faster minion commands	+Cooldown	#% increased cooldown recovery rate	5% increased Cooldown Recovery Rate
+Commiserate	Conditional estimate	Conditional ailment potency	?Ailment	Bleed refresh %	Red: Ignite
+Compound Fracture	Conditional estimate	Heavy stun enables aggravation	?BleedScale ?StunBuildup	Bleed refresh %	Unaffected by Bleeding
+Conceal	Conditional estimate	Gain darkness	?Darkness	-	+2 to Maximum Darkness
+Concoct I	Conditional estimate	Life flask charges empower bleed	?Flask ?BleedScale	Flask charges/sec	5% reduced Flask Charges used
+Concoct II	Conditional estimate	Life flask charges empower bleed	?Flask ?BleedScale	Flask charges/sec	5% reduced Flask Charges used
+Concussive Runes	Conditional estimate	Spend ward on heavy stun shockwave	?StunBuildup ?Ward ?Area	Stun buildup %	30% increased Stun Buildup
+Concussive Spells	Conditional estimate	Physical spell crits daze	?Crit ?Physical ?Daze	Crit chance %	Never deal Critical Hits
+Considered Casting	Estimate / source	Spell damage for slower casts	+Spell ~CastSpeed	Spell Damage	15% reduced Spell Damage
+Controlled Hazard	Behaviour only	Three second hazard arming delay	!	-	-
+Cool Headed	Behaviour only	Shorter incoming ignites	!	-	-
+Corpse Conservation	Estimate / source	Chance to preserve corpses	+Corpse	#% increased damage if you have consumed a corpse recently	5% chance to not destroy Corpses when Consuming them
+Corrosion	Conditional estimate	Poison breaks armour	+PoisonScale ?ArmourBreak	#% chance to poison on hit	Immune to Poison
+Corrupting Cry I	Estimate / source	Warcry applies corrupted blood	+Physical +DoT	Physical %	8% increased Physical Damage
+Corrupting Cry II	Estimate / source	Warcry applies corrupted blood	+Physical +DoT	Physical %	8% increased Physical Damage
+Coursing Current	Conditional estimate	Shock or electrocute triggers current	?Shock ?Electrocute ?Lightning	#% chance to avoid being shocked	Green: Shock
+Crackling Barrier	Estimate / source	Maximum mana grants lightning thorns	+Mana +Thorns +Lightning	Mana %	+30 to maximum Mana
+Crater	Conditional estimate	Crater on landing	?Area	Area Damage	6% increased Area Damage
+Crazed Minions	Conditional estimate	Recently revived minions	?MinionDamage	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Creeping Chill	Conditional estimate	Consume power for chilled ground	?Power ?Chill	gain #% of physical damage as extra chaos damage while at maximum power charges	+1 to Maximum Power Charges
+Crescendo I	Estimate / source	Repeat final strike	+Melee	Melee %	Gain 1 Rage on Melee Hit
+Crescendo II	Estimate / source	Repeat finisher and speed earlier attacks	+Melee +AttackSpeed	Melee %	Gain 1 Rage on Melee Hit
+Crystalline Shards	Estimate / source	Crystal explosions impale	+Impale	-	6% increased Impale Magnitude
+Culmination I	Conditional estimate	Other attacks build combo spent on use	?Combo ?Melee	Melee %	Skills lose Combo 20% slower
+Culmination II	Conditional estimate	Other attacks build combo spent on use	?Combo ?Melee	Melee %	Skills lose Combo 20% slower
+Cursed Ground	Estimate / source	Curse within ground zone	+AreaSize +GroundDuration	#% increased area of effect	3% reduced Area of Effect
+Danse Macabre	Conditional estimate	Target another skeleton if available	?MinionDamage	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Daresso's Passion	Estimate / source	Lower glory requirement	+Glory	-	8% increased Glory generation
+Dark Torture	Conditional estimate	Spend darkness to attack from stealth	?Darkness ?Stealth	-	+2 to Maximum Darkness
+Darktongue's Reproach	Conditional estimate	Trigger Bone Spire against externally pinned foes	-Pin ?Physical ?Area	Physical %	15% increased Pin Buildup
+Dauntless	Conditional estimate	Requires standing still to ramp damage	?Hit	Physical %	30% reduced Damage
+Deadly Herald	Estimate / source	Herald damage	+Hit	Physical %	30% reduced Damage
+Deadly Resolve	Conditional estimate	Stored channel stages retaliate	?Melee	Melee %	Gain 1 Rage on Melee Hit
+Deatheater	Conditional estimate	Consume corpses on stealth	?LifeRecovery ?ManaRecovery	Life cost on kill	Leech Life 5% slower
+Deathmarch	Conditional estimate	Heal allied minions on death	?MinionLife	Minions have 10% increased maximum Life	Minions have 6% increased maximum Life
+Decay	Estimate / source	More decay at lower damage	+Decay ~Hit	Physical %	41% increased Decay inflicted
+Decaying Hex	Estimate / source	Curse triggers profane decay	+DoT +Chaos	#% increased damage over time	You deal no Damage over Time
+Deep Freeze	Estimate / source	Longer freeze	+Freeze	#% increased freeze buildup	8% increased Freeze Buildup
+Defensive Stance	Conditional estimate	Gain guard on entering ready stance	?Guard	Guard gained	Life Flasks applied to you grant Guard for 4 seconds equal to 8% of the Life Recovery they apply
+Defy I	Conditional estimate	Lucky hits while surrounded	?Hit	Physical %	30% reduced Damage
+Defy II	Conditional estimate	Lucky hits while surrounded	?Hit	Physical %	30% reduced Damage
+Delayed Gratification	Conditional estimate	Extra use after condition	?Hit	Physical %	30% reduced Damage
+Delayed Reaction	Behaviour only	Hazard triggers at start or expiry	!	-	-
+Deliberation	Estimate / source	More damage while moving slower	+Hit ~MovementSpeed	Physical %	30% reduced Damage
+Derange	Estimate / source	Additional shield cost for non-ailment damage	+ES +DoT	ES on attack hit	+5 to maximum Energy Shield
+Dialla's Desire	Estimate / source	Levels and quality with lower costs	+Level +Quality +Cost +Reservation	Melee skill levels	+1 to Level of all Cold Skills
+Direstrike I	Conditional estimate	Low life attack boost	?AttackDamage	Attack damage %	8% increased Attack Damage
+Direstrike II	Conditional estimate	Low life attack boost	?AttackDamage	Attack damage %	8% increased Attack Damage
+Dismember I	Behaviour only	Harvest flesh chunks on dismemberment	!	-	-
+Dismember II	Behaviour only	Harvest flesh chunks on dismemberment	!	-	-
+Doedre's Undoing	Conditional estimate	Spawn curse-seeking toads	?MinionDamage ?Curse	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Dominus' Grasp	Estimate / source	Additional chains	+Chaining	-	60% chance for Lightning Skills to Chain an additional time
+Double Barrel I	Estimate / source	Extra bolt with slower reload	+Ammo ~Reload	Reload seconds	expend Ammunition if you've Reloaded Recently
+Double Barrel II	Estimate / source	Extra bolt with slower reload	+Ammo ~Reload	Reload seconds	expend Ammunition if you've Reloaded Recently
+Double Barrel III	Estimate / source	Extra bolt reduces reload pressure	+Ammo ~Reload	Reload seconds	expend Ammunition if you've Reloaded Recently
+Drain Ailments	Conditional estimate	Consume ailments for debuff damage	?DoT	#% increased damage over time	You deal no Damage over Time
+Dreamer's Knell	Disabled	Unused record	x	-	-
+Durability I	Behaviour only	Created objects survive extra hits	!	-	-
+Durability II	Behaviour only	Created objects survive extra hits	!	-	-
+Echoing Cry	Conditional estimate	Travel to repeat expanding weaker cries	?AreaSize	#% increased area of effect	3% reduced Area of Effect
+Einhar's Beastrite	Estimate / source	Only harms low-life foes and steals rare mods	~Hit	Physical %	30% reduced Damage
+Elemental Army	Estimate / source	Minion elemental resistance	+MinionResistance	-	Minions have +20% to Cold Resistance
+Elemental Discharge	Conditional estimate	Consume ailments for discharge	?Elemental ?Area	Elemental %	Deal no Non-Fire Damage
+Embitter	Estimate / source	Redirect gained damage to cold	+Cold	Cold damage %	8% increased Cold Damage
+Encroaching Ground	Conditional estimate	Surfaces grow over time	?AreaSize	#% increased area of effect	3% reduced Area of Effect
+Enduring Impact I	Conditional estimate	Heavy stun can grant endurance	?StunBuildup ?Endurance	Stun buildup %	30% increased Stun Buildup
+Enduring Impact II	Conditional estimate	Heavy stun can grant endurance	?StunBuildup ?Endurance	Stun buildup %	30% increased Stun Buildup
+Energy Capacitor	Estimate / source	Higher invocation capacity	+EnergyGen	-	Meta Skills gain 8% increased Energy
+Energy Retention	Estimate / source	Chance to refund trigger energy	+EnergyGen	-	Meta Skills gain 8% increased Energy
+Enraged Warcry I	Conditional estimate	Spend rage to bypass cooldown	?Rage ~Cooldown	gain # rage on melee hit	No Rage effect
+Enraged Warcry II	Conditional estimate	Spend rage to bypass cooldown	?Rage ~Cooldown	gain # rage on melee hit	No Rage effect
+Eonyr's Thunder	Estimate / source	Electrocution replaces shock and enables death burst	-Shock +Electrocute +Lightning	#% chance to avoid being shocked	Green: Shock
+Eroding Sands	Estimate / source	Sand disks break armour	+ArmourBreak	#% increased armour break duration	25% reduced Armour Break taken
+Escalating Poison	Estimate / source	Extra stack with shorter duration	+PoisonScale +PoisonDuration	#% chance to poison on hit	Immune to Poison
+Escalating Totems	Estimate / source	Longer totems ramp skill speed	+Totem +Duration	#% increased damage while you have a totem	8% increased Totem Life
+Esh's Prowess	Estimate / source	Lightning rolls only extremes	+Level +Lightning	Melee skill levels	+1 to Level of all Cold Skills
+Esh's Radiance	Estimate / source	Extra chaos contributes to shock	+Chaos +Shock	Added chaos	7% increased Chaos Damage
+Essence Harvest	Conditional estimate	Recoup based on maximum mana	+Mana ?ManaRecovery	Mana %	+30 to maximum Mana
+Eternal Flame I	Estimate / source	Longer ignites	+Ignite	Faster ignite %	Red: Ignite
+Eternal Flame II	Estimate / source	Longer ignites	+Ignite	Faster ignite %	Red: Ignite
+Eternal Mark	Estimate / source	Preserve first activation	+Mark +Duration	#% increased damage with hits against marked enemy	Culling Strike against Enemies you Mark
+Excise	Estimate / source	Critical chance with new cooldown	+Crit +Cooldown	Crit chance %	Never deal Critical Hits
+Excision	Estimate / source	Remove another impale	+Impale	-	6% increased Impale Magnitude
+Execrate	Estimate / source	Ailment chance with new cooldown	+Ailment +Cooldown	Bleed refresh %	Red: Ignite
+Execute I	Conditional estimate	Target on low life	?Hit	Physical %	30% reduced Damage
+Execute II	Conditional estimate	Target on low life	?Hit	Physical %	30% reduced Damage
+Execute III	Conditional estimate	Target or user on low life	?Hit	Physical %	30% reduced Damage
+Expand	Conditional estimate	Store seals for wider cast	?AreaSize	#% increased area of effect	3% reduced Area of Effect
+Expanse	Estimate / source	Large area with new cooldown	+AreaSize +Cooldown	#% increased area of effect	3% reduced Area of Effect
+Exploit Weakness	Conditional estimate	Damage against externally broken armour	-ArmourBreak ?Hit	#% increased armour break duration	25% reduced Armour Break taken
+Explosive Retreat	Conditional estimate	Drop bomb on retreat	?Projectile ?Area	#% increased projectile damage	8% increased Projectile Damage
+Exposing Cry	Estimate / source	Warcry inflicts exposure	+Exposure	#% increased exposure effect	Immune to Exposure
+Extraction	Estimate / source	Sacrifice life for extra chaos	+Chaos +LifeRecovery	Added chaos	7% increased Chaos Damage
+Fan The Flames I	Conditional estimate	Wind hits explode on ignited targets	?Fire ?Area	Fire damage %	Deal no Non-Fire Damage
+Fan The Flames II	Conditional estimate	Wind hits explode on ignited targets	?Fire ?Area	Fire damage %	Deal no Non-Fire Damage
+Feeding Frenzy I	Estimate / source	Minions deal and take more damage	+MinionDamage +MinionLife	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Feeding Frenzy II	Estimate / source	Minions deal and take more damage	+MinionDamage +MinionLife	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Fiery Death	Conditional estimate	Ignited death explosions	?Ignite ?Fire	Faster ignite %	Red: Ignite
+Find Weakness	Conditional estimate	Critical weakness against full life	?Crit	Crit chance %	Never deal Critical Hits
+Fire Inhibitor	Conditional estimate	Retain fire infusion for damage	?Cold ?Lightning	Cold damage %	8% increased Cold Damage
+Fire Penetration II	Estimate / source	Ignore fire resistance	+Fire -FirePen	Fire damage %	Deal no Non-Fire Damage
+Fist Of Kalguur	Conditional estimate	Spend ward for slam and delayed rune	?Ward ?Physical ?Aftershock	Runic Ward	8% increased Physical Damage
+Fist of War I	Conditional estimate	Periodic ancestral boost	?Slam	Jagged Ground on slam %	Slams have 25% chance to cause an additional Aftershock
+Fist of War II	Conditional estimate	Periodic ancestral boost	?Slam	Jagged Ground on slam %	Slams have 25% chance to cause an additional Aftershock
+Fist of War III	Conditional estimate	Infrequent stronger boost	?Slam	Jagged Ground on slam %	Slams have 25% chance to cause an additional Aftershock
+Fluke	Conditional estimate	Random triggered damage and cost refund	?Cost	Reduced cost %	5% increased Cost Efficiency
+Focused Curse	Estimate / source	Faster application	+Curse	#% reduced duration of curses on you	25% reduced Curse Duration
+Font of Anger	Conditional estimate	Totem anger aura	?Rage	gain # rage on melee hit	No Rage effect
+Font of Blood	Conditional estimate	Totem life aura	?LifeRegen	Life regen %	20% reduced Life Regeneration rate
+Font of Mana	Conditional estimate	Totem mana aura	?ManaRegen	Mana regen %	8% increased Mana Regeneration Rate
+Fortress I	Estimate / source	Circular wall with lower hit damage	~Hit	Physical %	30% reduced Damage
+Fortress II	Estimate / source	Circular wall with lower hit damage and area	~Hit ~AreaSize	Physical %	30% reduced Damage
+Frenzied Riposte	Conditional estimate	Consume parry to gain frenzy	?Frenzy	#% increased area of effect while you have no frenzy charges	+1 to Maximum Frenzy Charges
+Fresh Clip	Conditional estimate	Damage per bolt reloaded within eight seconds	?Reload ?Ammo	Reload seconds	15% increased Crossbow Reload speed
+From the Icy Brink	Conditional estimate	Cold boost after revival	?MinionDamage	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Frost Nexus	Conditional estimate	Frozen foes create chilled ground	?Freeze ?Chill	#% increased freeze buildup	8% increased Freeze Buildup
+Frostfire	Conditional estimate	Consume freeze to empower ignite	?Ignite	Faster ignite %	Red: Ignite
+Frozen Spite	Conditional estimate	Frozen kills launch fragments	?Freeze ?Cold	#% increased freeze buildup	8% increased Freeze Buildup
+Galvanising Blades I	Conditional estimate	Damage near buried blades	?Hit	Physical %	30% reduced Damage
+Galvanising Blades II	Conditional estimate	Damage per nearby buried blade	?Hit	Physical %	30% reduced Damage
+Gambleshot	Conditional estimate	Random projectile behaviour	?Fork ?Chaining ?Pierce	#% surpassing chance to pierce a target	Projectiles have 25% chance for an additional Projectile when Forking
+Garukhan's Resolve	Conditional estimate	Combo gate and bifurcated capped crit	?Combo ?Crit	Crit chance %	Skills lose Combo 20% slower
+Glacier	Estimate / source	Increase crystal life	+Crystal	-	60% reduced Ice Crystal Life
+Glorious Carnage	Conditional estimate	Glory on kill	?Glory	-	8% increased Glory generation
+Gorge	Conditional estimate	Consume corpses for flask charges	?Corpse ?Flask	#% increased damage if you have consumed a corpse recently	5% chance to not destroy Corpses when Consuming them
+Gouge	Conditional estimate	Harvest flesh on bleeding	?BleedScale	Bleed refresh %	Unaffected by Bleeding
+Greatwolf's Bane	Conditional estimate	Endurance primes beam attacks	?Endurance ?AttackDamage	Attack damage %	+1 to Maximum Endurance Charges
+Grounding Rod	Conditional estimate	Chaining beam bursts on electrocution	?Electrocute ?Chaining ?Lightning	Lightning damage %	You cannot be Electrocuted
+Growing Storm	Conditional estimate	Area grows each second	?AreaSize	#% increased area of effect	3% reduced Area of Effect
+Guatelitzi's Ablation	Conditional estimate	Sacrifice life for charges then regenerate	+Life ?Duration ?Power ?LifeRegen ?ManaRegen	Life %	Maximum Life is 1
+Haemocrystals	Conditional estimate	External bleeding enables fragment bursts	-Bleed ?Projectile ?Area	Bleed refresh %	Unaffected by Bleeding
+Hardy Totems I	Estimate / source	Increase totem life	+TotemLife	-	8% increased Totem Life
+Hardy Totems II	Estimate / source	Increase totem life	+TotemLife	-	8% increased Totem Life
+Harmonic Remnants I	Estimate / source	Greater pickup radius	+Remnant	-	5% chance to create an additional Remnant
+Harmonic Remnants II	Estimate / source	Greater pickup radius	+Remnant	-	5% chance to create an additional Remnant
+Hayoxi's Fulmination	Estimate / source	Curse zone with cooldown	+Cooldown +AreaSize	#% increased cooldown recovery rate	5% increased Cooldown Recovery Rate
+Healing Runes	Estimate / source	Spend ward to split healing among allies	+Ward	Runic Ward	-
+Heft	Estimate / source	Higher maximum physical hit	+Physical	Physical %	8% increased Physical Damage
+Heightened Charges	Conditional estimate	Chance to double consumption benefit	?Charge	#% increased area of effect while you have no frenzy charges	+1 to Maximum Power Charges
+Heightened Curse	Estimate / source	Greater curse effect	+Curse	#% reduced duration of curses on you	25% reduced Curse Duration
+Helbrym's Hide	Conditional estimate	Composure after changing shape	?Shapeshift	#% increased attack damage while shapeshifted	Immune to Maim while Shapeshifted
+Her Declaration	Estimate / source	Intimidate entering targets	+Presence	#% increased presence area of effect	25% reduced Presence Area of Effect
+Herbalism I	Estimate / source	Life flask recovery	+Flask +LifeRecovery	Flask charges/sec	5% reduced Flask Charges used
+Herbalism II	Estimate / source	Life flask recovery	+Flask +LifeRecovery	Flask charges/sec	5% reduced Flask Charges used
+Hex Bloom	Conditional estimate	Spread curse on death	?Curse	#% reduced duration of curses on you	25% reduced Curse Duration
+Hit and Run	Conditional estimate	Move before fast attack	?MovementSpeed ?AttackSpeed	Movement Speed %	3% reduced Movement Speed
+Holy Descent	Estimate / source	Consecrated ground on landing	+Consecrated	Effect of Consecrated Ground you create	-
+Hourglass	Estimate / source	Stronger hit with long cooldown	+Hit +Cooldown	Physical %	30% reduced Damage
+Hulking Minions	Estimate / source	Larger minions cost extra spirit	+MinionLife +MinionDamage +Spirit	Minions have 10% increased maximum Life	Minions have 6% increased maximum Life
+Hyrri's Draw	Estimate / source	More shots with slower attacks and travel	+ProjectileCount ~AttackSpeed ~ProjectileSpeed	#% surpassing chance to fire an additional projectile	Grenade Skills Fire an additional Projectile
+Ice Bite I	Conditional estimate	Freeze grants temporary cold damage	?Freeze ?Cold	#% increased freeze buildup	8% increased Freeze Buildup
+Ice Bite II	Conditional estimate	Freeze grants temporary cold damage	?Freeze ?Cold	#% increased freeze buildup	8% increased Freeze Buildup
+Icicle	Estimate / source	Reduce crystal life	~Crystal	-	60% reduced Ice Crystal Life
+Imminent Doom	Conditional estimate	Delayed blast after curse removal	?Curse ?Area	#% reduced duration of curses on you	25% reduced Curse Duration
+Immolate	Conditional estimate	Extra fire against externally ignited foes	-Ignite ?Fire	Faster ignite %	Red: Ignite
+Impact Shockwave	Conditional estimate	Heavy stun triggers aftershock	?StunBuildup ?Aftershock	Stun buildup %	30% increased Stun Buildup
+Impale	Estimate / source	Apply but cannot extract impales	+Impale	-	6% increased Impale Magnitude
+Impaling Blade I	Conditional estimate	Periodic frontal sword	?Melee	Melee %	Gain 1 Rage on Melee Hit
+Impaling Blade II	Conditional estimate	Periodic impaling sword	?Melee ?Impale	Melee %	Gain 1 Rage on Melee Hit
+Impaling Blade III	Conditional estimate	Periodic impaling sword	?Melee ?Impale	Melee %	Gain 1 Rage on Melee Hit
+Impending Doom	Conditional estimate	Blast on cursed kill	?Curse ?Area	#% reduced duration of curses on you	25% reduced Curse Duration
+Incision	Estimate / source	Incision builds bleed chance	+Bleed	Bleed refresh %	Unaffected by Bleeding
+Infernal Empowerment	Conditional estimate	Empowered melee kills combust	?Fire	Fire damage %	Deal no Non-Fire Damage
+Infernal Legion I	Estimate / source	Minion life fuels self and nearby burns	+MinionLife +Ignite	Minions have 10% increased maximum Life	Minions have 6% increased maximum Life
+Infernal Legion II	Estimate / source	Minion life fuels self and nearby burns	+MinionLife +Ignite	Minions have 10% increased maximum Life	Minions have 6% increased maximum Life
+Infernal Legion III	Estimate / source	Minion life fuels self and nearby burns	+MinionLife +Ignite	Minions have 10% increased maximum Life	Minions have 6% increased maximum Life
+Inferno	Conditional estimate	Crit refreshes ignite	?Crit ?Ignite	Crit chance %	Never deal Critical Hits
+Infusion Inhibitor	Conditional estimate	Keep infusion for damage	?Hit	Physical %	30% reduced Damage
+Inner Rage	Conditional estimate	Darkness grants rage	?Darkness ?Rage	gain # rage on melee hit	+2 to Maximum Darkness
+Innocence's Ambition	Conditional estimate	Initial shots pierce ignited foes	?Pierce	#% surpassing chance to pierce a target	Arrows Pierce an additional Target
+Intense Agony	Conditional estimate	Shorter debuffs with full-life payoff	~Duration ?DoT	Duration	25% reduced Curse Duration
+Ixchel's Torment	Conditional estimate	Random triggered damage area speed and refund	?Cost	Reduced cost %	5% increased Cost Efficiency
+Jagged Ground	Conditional estimate	Spend endurance for jagged ground	?Endurance ?Jagged	Jagged Ground on slam %	+1 to Maximum Endurance Charges
+Kalisa's Crescendo	Conditional estimate	Pacify late in curse	?Duration	Duration	25% reduced Curse Duration
+Kaom's Madness	Estimate / source	More fissures but smaller slower hits	+Fissure ~Hit ~AttackSpeed ~AreaSize	Physical %	Fissure Skills have +1 to Limit
+Khatal's Rejuvenation	Conditional estimate	Rejuvenation on pickup	?Remnant	-	5% chance to create an additional Remnant
+Knockback	Estimate / source	Hits knock back	+Knockback	-	20% increased Knockback Distance
+Kulemak's Dominion	Conditional estimate	Cascade to offerings	?Spell	Spell Damage	15% reduced Spell Damage
+Kurgal's Leash	Conditional estimate	Command grants unholy might	?Chaos ?MinionDamage	Added chaos	7% increased Chaos Damage
+Last Gasp	Conditional estimate	Delayed minion death	?MinionDamage	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Lasting Shock	Estimate / source	Longer less frequent shocks	+ShockDuration ~ShockChance	#% increased shock duration	20% increased Shock Duration
+Life Bounty	Conditional estimate	Life flask charges on kill	?Flask	Flask charges/sec	5% reduced Flask Charges used
+Life Drain	Conditional estimate	Life on cull	?Cull ?LifeRecovery	Life cost on kill	Bow Attacks have Culling Strike
+Lifetap	Estimate / source	Replace mana cost with life	+Life +LifeRecovery -ManaCost	Life %	Maximum Life is 1
+Lightning Inhibitor	Conditional estimate	Keep lightning infusion for damage	?Fire ?Cold	Fire damage %	Deal no Non-Fire Damage
+Lockdown	Conditional estimate	Proximity boosts pin	?Pin	-	15% increased Pin Buildup
+Long Fuse I	Estimate / source	Delayed stronger detonations	+Hit	Physical %	30% reduced Damage
+Long Fuse II	Estimate / source	Delayed stronger detonations	+Hit	Physical %	30% reduced Damage
+Longshot I	Conditional estimate	Distance damage	?Projectile	#% increased projectile damage	8% increased Projectile Damage
+Longshot II	Conditional estimate	Distance damage	?Projectile	#% increased projectile damage	8% increased Projectile Damage
+Loyalty	Estimate / source	Lower companion life and transfer hits to it	+MinionLife	Minions have 10% increased maximum Life	Minions have 6% increased maximum Life
+Lunar Bombardment	Conditional estimate	Frenzy primes moonbeams	?Frenzy ?AttackDamage	#% increased area of effect while you have no frenzy charges	+1 to Maximum Frenzy Charges
+Lundara's Gale	Conditional estimate	Repeated twisters gain from ground	+Duration +Spell ?Elemental	Duration	25% reduced Curse Duration
+Maim	Estimate / source	Hits maim	+Maim	#% chance to maim on hit	Immune to Maim
+Malady	Link dependent	Exchange base bleed and poison chance	swap	Bleed refresh %	Unaffected by Bleeding
+Malignant Growth	Conditional estimate	Delayed overgrowth explosions	?Area ?Plant	Area Damage	6% increased Area Damage
+Mana Bounty	Conditional estimate	Mana flask charges on kill	?Flask	Flask charges/sec	5% reduced Flask Charges used
+Mana Flare	Conditional estimate	Spell crit consumes mana for flare	?Crit ?Mana ?Fire	Crit chance %	Never deal Critical Hits
+Mark for Death I	Conditional estimate	Stronger break against marked foes	?ArmourBreak	#% increased armour break duration	25% reduced Armour Break taken
+Mark for Death II	Conditional estimate	Stronger break against marked foes	?ArmourBreak	#% increased armour break duration	25% reduced Armour Break taken
+Mark of Siphoning I	Conditional estimate	Marked attacks leech mana	?ManaLeech	Mana leech %	10% increased amount of Mana Leeched
+Mark of Siphoning II	Conditional estimate	Marked attacks leech both resources	?ManaLeech ?LifeLeech	Mana leech %	10% increased amount of Mana Leeched
+Master's Will	Estimate / source	Faster commands	+Cooldown	#% increased cooldown recovery rate	5% increased Cooldown Recovery Rate
+Measured Ammo Conservation	Estimate / source	Conserve bolts with slower reload	+Ammo ~Reload	Reload seconds	expend Ammunition if you've Reloaded Recently
+Meat Shield I	Estimate / source	Minions take and deal less damage	~MinionDamage	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Meat Shield II	Estimate / source	Minions take and deal less damage	~MinionDamage	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Medved's Felling	Conditional estimate	Rage raises speed and costs life	+Rage ?AttackSpeed +LifeRecovery	gain # rage on melee hit	No Rage effect
+Meginord's Pride	Conditional estimate	Build glory on hit and sunder full breaks	+Glory +Hit ?ArmourBreak	Physical %	8% increased Glory generation
+Minion Instability	Conditional estimate	Low life minions explode	?MinionLife ?Area	Minions have 10% increased maximum Life	Minions have 6% increased maximum Life
+Minion Pact I	Conditional estimate	Drain minion life for damage	?MinionLife ?Hit	Minions have 10% increased maximum Life	Minions have 6% increased maximum Life
+Minion Pact II	Conditional estimate	Drain minion life for damage	?MinionLife ?Hit	Minions have 10% increased maximum Life	Minions have 6% increased maximum Life
+Minion Splash I	Estimate / source	Minion strike splash	+AreaSize	#% increased area of effect	3% reduced Area of Effect
+Minion Splash II	Estimate / source	Wider minion strike splash	^AreaSize	#% increased area of effect	3% reduced Area of Effect
+Mobility	Estimate / source	Faster movement during use	+MovementSpeed	Movement Speed %	3% reduced Movement Speed
+Momentum	Conditional estimate	Travel during use without teleport	?MovementSpeed ?Hit	Movement Speed %	3% reduced Movement Speed
+Morgana's Tempest	Estimate / source	Additional moving storms	+Limit	-	+1 to Trap Limit
+Multishot I	Estimate / source	Extra shots at speed and damage cost	+ProjectileCount ~AttackSpeed ~CastSpeed ~Hit	#% surpassing chance to fire an additional projectile	Grenade Skills Fire an additional Projectile
+Multishot II	Estimate / source	Extra shots at speed and damage cost	+ProjectileCount ~AttackSpeed ~CastSpeed ~Hit	#% surpassing chance to fire an additional projectile	Grenade Skills Fire an additional Projectile
+Multitrap	Estimate / source	Extra trap spends another cooldown	+Trap +Cooldown ~Hit	Trap Damage	+1 to Trap Limit
+Murderous Intent	Estimate / source	Empowered skills cull	+Cull	-	Bow Attacks have Culling Strike
+Muster	Conditional estimate	Scale with undead variety	?MinionDamage	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Mysticism I	Conditional estimate	Spell boost at full shield	?Spell ?ES	Spell Damage	15% reduced Spell Damage
+Mysticism II	Conditional estimate	Spell boost at full shield	?Spell ?ES	Spell Damage	15% reduced Spell Damage
+Mórrigan's Insight	Conditional estimate	Consume freeze for exchange	?Hit ?Freeze	Physical %	30% reduced Damage
+Neural Overload	Conditional estimate	Mark and electrocute primed foes	?Electrocute	-	You cannot be Electrocuted
+Ngamahu's Fire	Conditional estimate	Spend endurance for ancestral boost	?Endurance ?Slam	Jagged Ground on slam %	+1 to Maximum Endurance Charges
+Nimble Reload	Estimate / source	Faster bolt reload	+Reload	Reload seconds	15% increased Crossbow Reload speed
+Nova Projectiles	Behaviour only	Fire radially	!	-	-
+Oisín's Oath	Estimate / source	Mana leech uses elemental instead of physical	+Elemental +ManaLeech	Elemental %	Deal no Non-Fire Damage
+Olroth's Conviction	Estimate / source	Empower extra uses	+Empower	-	Warcries Empower an additional Attack
+Olroth's Hubris	Estimate / source	Ward cost scales hits and physical builds freeze	+Ward +Physical +Cold +Freeze	Runic Ward	8% increased Physical Damage
+Open Wound	Conditional estimate	Bleeding amplifies physical damage	?BleedScale ?Physical	Bleed refresh %	Unaffected by Bleeding
+Open Wound II	Conditional estimate	Longer bleed amplifies physical damage	?BleedScale ?Physical +BleedDuration	Bleed refresh %	Unaffected by Bleeding
+Opening Move	Conditional estimate	Travel hits daze full-life foes	?Daze	-	20% increased Daze Duration
+Overabundance I	Estimate / source	More instances for shorter time	+Limit ~Duration	Duration	+1 to Trap Limit
+Overabundance II	Estimate / source	Higher limit shorter duration	+Limit ~Duration	Duration	+1 to Trap Limit
+Overabundance III	Estimate / source	Double limit but self-curse	^Limit	-	+1 to Trap Limit
+Overamplification	Estimate / source	Stronger shocks also reflected	+Shock	#% chance to avoid being shocked	Green: Shock
+Overchannel	Conditional estimate	Sustained channel bonus	?Hit	Physical %	30% reduced Damage
+Overextend	Estimate / source	Stronger crits daze user	+CritDamage	Crit bonus %	15% increased Critical Damage Bonus
+Overpowering Fury	Conditional estimate	Heavy stun grants physical boost	?StunBuildup ?Physical	Stun buildup %	30% increased Stun Buildup
+Overreach	Conditional estimate	Larger area with nearby accuracy penalty	+AreaSize ?Accuracy	#% increased area of effect	3% reduced Area of Effect
+Paquate's Pact	Estimate / source	Life cost for corrupted blood warcry	+Physical +DoT +LifeRecovery	Physical %	8% increased Physical Damage
+Payload	Conditional estimate	Chance to repeat with longer cooldown	?Grenade +Cooldown	#% increased cooldown recovery rate	80% reduced Grenade Damage
+Perfected Endurance	Conditional estimate	Perfect timing grants endurance	?Endurance	-	+1 to Maximum Endurance Charges
+Perfection	Conditional estimate	Perfect timing streak lost on miss	?Hit	Physical %	30% reduced Damage
+Perpetual Charge	Estimate / source	Chance to retain spent charges	+Charge	#% increased area of effect while you have no frenzy charges	+1 to Maximum Power Charges
+Pervasive Profanity	Conditional estimate	Consume corpse to boost chaos	?Corpse ?Chaos	#% increased damage if you have consumed a corpse recently	5% chance to not destroy Corpses when Consuming them
+Phasing	Estimate / source	Faster shots miss nearby foes	+ProjectileSpeed	-	6% reduced Projectile Speed
+Pierce I	Estimate / source	Lower damage after piercing	+Pierce ~Projectile	#% surpassing chance to pierce a target	Arrows Pierce an additional Target
+Pierce II	Estimate / source	Pierce one enemy	+Pierce	#% surpassing chance to pierce a target	Arrows Pierce an additional Target
+Pierce III	Estimate / source	Unlimited pierce with damage decay	^Pierce ~Projectile	#% surpassing chance to pierce a target	Arrows Pierce an additional Target
+Pinned	Estimate / source	Extend pin	+Pin	-	15% increased Pin Buildup
+Pinpoint Critical	Estimate / source	More frequent weaker crits	+CritChance ~CritDamage	Crit chance %	10% reduced Critical Hit Chance
+Planned Fuse	Estimate / source	Manual detonation for damage	+Grenade	-	80% reduced Grenade Damage
+Poison Spores	Conditional estimate	Trigger poison pustule	?PoisonScale ?Area	#% chance to poison on hit	Immune to Poison
+Polar Sparks	Conditional estimate	Power primes polar sparks	?Power ?Cold	gain #% of physical damage as extra chaos damage while at maximum power charges	+1 to Maximum Power Charges
+Potent Exposure	Estimate / source	Stronger exposure	+Exposure	#% increased exposure effect	Immune to Exposure
+Practical Magic	Conditional estimate	Heavy stun grants spell damage	?StunBuildup ?Spell	Stun buildup %	30% increased Stun Buildup
+Practical Magic II	Conditional estimate	Heavy stun grants spell damage	?StunBuildup ?Spell	Stun buildup %	30% increased Stun Buildup
+Practiced Combo	Estimate / source	Chance of extra combo	+Combo	-	Skills lose Combo 20% slower
+Precision I	Estimate / source	Increase accuracy	+Accuracy	Accuracy %	+30 to Accuracy Rating
+Precision II	Estimate / source	Increase accuracy	+Accuracy	Accuracy %	+30 to Accuracy Rating
+Profanity	Conditional estimate	Consume corpse to boost chaos	?Corpse ?Chaos	#% increased damage if you have consumed a corpse recently	5% chance to not destroy Corpses when Consuming them
+Prolonged Electrocution	Conditional estimate	Longer electrocution enables jolt	+Electrocute ?Lightning	Lightning damage %	You cannot be Electrocuted
+Prototype Seventeen	Conditional estimate	Rage grants crit then resets	+Rage ?CritChance	gain # rage on melee hit	No Rage effect
+Punch Through	Conditional estimate	Boost next projectile attack	?Projectile	#% increased projectile damage	8% increased Projectile Damage
+Puppet Master I	Conditional estimate	Revival can grant Puppet Master	?MinionDamage	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Puppet Master II	Conditional estimate	Revival can grant Puppet Master	?MinionDamage	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Pursuit I	Conditional estimate	Melee payoff after projectile hit	?Melee	Melee %	Gain 1 Rage on Melee Hit
+Pursuit II	Conditional estimate	Melee payoff after projectile hit	?Melee	Melee %	Gain 1 Rage on Melee Hit
+Pursuit III	Conditional estimate	Projectile setup within two seconds and no projectile damage	?Melee -Projectile	Melee %	Gain 1 Rage on Melee Hit
+Quench	Conditional estimate	Consume frenzy to enhance buried blades	?Frenzy ?Cold ?Chill	#% increased area of effect while you have no frenzy charges	+1 to Maximum Frenzy Charges
+Quill Burst	Estimate / source	Area burst from thorns	+Thorns +Area	Thorns	16% increased Thorns damage
+Rageforged I	Conditional estimate	Spend rage for damage	?Rage ?Hit	gain # rage on melee hit	No Rage effect
+Rageforged II	Conditional estimate	Rage payoff with chance to conserve	?Rage ?Hit	gain # rage on melee hit	No Rage effect
+Raging Cry	Conditional estimate	Warcry gains rage by power	?Rage	gain # rage on melee hit	No Rage effect
+Rakiata's Flow	Conditional estimate	Invert enemy resistances	?Elemental	Elemental %	Deal no Non-Fire Damage
+Rapid Clip	Conditional estimate	Damage per bolt reloaded in four seconds	?Reload ?Ammo	Reload seconds	15% increased Crossbow Reload speed
+Ratha's Assault	Estimate / source	Roll to reload extra bolts	+Ammo +AttackSpeed -Reload	Physical DPS	expend Ammunition if you've Reloaded Recently
+Rearm I	Conditional estimate	Chance to rearm	?Hazard	-	12% increased Hazard Damage
+Rearm II	Conditional estimate	Chance to rearm	?Hazard	-	12% increased Hazard Damage
+Refraction I	Estimate / source	Plating extends armour to elemental hits	+Deflection +Armour	#% increased deflection rating	6% increased Deflection Rating
+Refraction II	Estimate / source	Plating extends armour to elemental hits	+Deflection +Armour	#% increased deflection rating	6% increased Deflection Rating
+Reinforced Totems I	Estimate / source	Totem elemental resistance	+TotemResistance	-	Totems gain +10% to all Elemental Resistances
+Reinforced Totems II	Estimate / source	Totem elemental resistance	+TotemResistance	-	Totems gain +10% to all Elemental Resistances
+Remnant Potency	Estimate / source	Stronger remnants	+Remnant	-	5% chance to create an additional Remnant
+Remnant Potency III	Estimate / source	Delayed stronger remnants	+Remnant	-	5% chance to create an additional Remnant
+Remnant Resonance	Estimate / source	Delayed stronger remnants	+Remnant	-	5% chance to create an additional Remnant
+Rending Apex	Conditional estimate	Final strike breaks armour	?ArmourBreak	#% increased armour break duration	25% reduced Armour Break taken
+Reprieve	Estimate / source	Brief area slow	+Slow	-	Debuffs you inflict have 4% increased Slow Magnitude
+Resilient Shades I	Estimate / source	Greater shade life	+Shade	-	+1 to Shade Limit
+Resilient Shades II	Estimate / source	Greater shade life and resistances	+Shade	-	+1 to Shade Limit
+Retaliate I	Conditional estimate	Requires incoming heavy stun buildup	?Hit	Physical %	30% reduced Damage
+Retaliate II	Conditional estimate	Damage and stun during incoming buildup	?Hit ?StunBuildup	Physical %	30% reduced Damage
+Retreat I	Conditional estimate	Projectile payoff after melee	?Projectile	#% increased projectile damage	8% increased Projectile Damage
+Retreat II	Conditional estimate	Projectile payoff after melee	?Projectile	#% increased projectile damage	8% increased Projectile Damage
+Retreat III	Conditional estimate	Melee setup with no melee damage	?Projectile -Melee	#% increased projectile damage	8% increased Projectile Damage
+Ricochet I	Conditional estimate	Chain on terrain	?Chaining	-	60% chance for Lightning Skills to Chain an additional time
+Ricochet II	Conditional estimate	Chain on terrain	?Chaining	-	60% chance for Lightning Skills to Chain an additional time
+Ricochet III	Estimate / source	Terrain chains and pierce without extra shots	+Chaining +Pierce -ProjectileCount	#% surpassing chance to pierce a target	60% chance for Lightning Skills to Chain an additional time
+Rigwald's Ferocity	Behaviour only	Weapon-dependent speed versus damage trade	!	-	-
+Rip	Conditional estimate	Bleeding kills drop regeneration remnants	?LifeRegen ?Remnant	Life regen %	20% reduced Life Regeneration rate
+Rising Tempest	Conditional estimate	Different elemental types used within eight seconds	?Elemental	Elemental %	Deal no Non-Fire Damage
+Ritualistic Curse	Estimate / source	Wider but slower curse	+AreaSize	#% increased area of effect	3% reduced Area of Effect
+Romira's Requital	Estimate / source	Companion absorbs hits with life recoup	+MinionLife +LifeRecovery	Minions have 10% increased maximum Life	Minions have 6% increased maximum Life
+Runeforged Blades	Conditional estimate	Spend ward and full break for secondary nova	?Ward ?Projectile	Runic Ward	8% increased Projectile Damage
+Runic Extraction	Conditional estimate	Kills can drop runic remnants	?Ward	Runic Ward	-
+Runic Infusion	Estimate / source	Ward cost grants physical damage	+Ward +Physical	Runic Ward	8% increased Physical Damage
+Rusted Spikes	Conditional estimate	Aggravate bleeding	?BleedScale	Bleed refresh %	Unaffected by Bleeding
+Sacrificial Lamb I	Behaviour only	Prioritise for sacrifice	!	-	-
+Sacrificial Lamb II	Behaviour only	Prioritise and allow detonation	!	-	-
+Sacrificial Offering	Estimate / source	Sacrifice life for damage and buffs	+LifeRecovery +Hit	Life cost on kill	Leech Life 5% slower
+Salvo	Conditional estimate	Build seals for extra shots	?ProjectileCount	#% surpassing chance to fire an additional projectile	Grenade Skills Fire an additional Projectile
+Sand and Death	Conditional estimate	Blind kills grant Sand-Ingrained	?Blind	#% chance to blind enemies on hit with attacks	Cannot be Blinded
+Sandstorm	Estimate / source	Sand disks gain lightning	+Lightning	Lightning damage %	8% increased Lightning Damage
+Scouring Flame	Estimate / source	Ward cost boosts ignite	+Ward +Ignite	Runic Ward	Red: Ignite
+Searing Flame I	Estimate / source	Trade hit damage for ignite	+Ignite ~Hit	Faster ignite %	Red: Ignite
+Searing Flame II	Estimate / source	Trade hit damage for ignite	+Ignite ~Hit	Faster ignite %	Red: Ignite
+Searing Flame III	Estimate / source	Trade hit damage for ignite	+Ignite ~Hit	Faster ignite %	Red: Ignite
+Second Wind I	Estimate / source	Additional cooldown uses	+Cooldown	#% increased cooldown recovery rate	5% increased Cooldown Recovery Rate
+Second Wind II	Estimate / source	Additional cooldown uses	+Cooldown	#% increased cooldown recovery rate	5% increased Cooldown Recovery Rate
+Second Wind III	Conditional estimate	Additional uses and life recovery	+Cooldown ?LifeRecovery	#% increased cooldown recovery rate	5% increased Cooldown Recovery Rate
+Seismic Upheaval	Estimate / source	Extra fissures with slower weaker hits	+Fissure ~Hit ~AttackSpeed	Physical %	Fissure Skills have +1 to Limit
+Selfless Remnants	Estimate / source	Remnants affect allies instead	+Presence	#% increased presence area of effect	25% reduced Presence Area of Effect
+Seraph's Heart	Behaviour only	Chance to defend at 90% resistance without changing sheet	!	-	-
+Sevira's Devotion	Conditional estimate	Blood nova on hit	?Physical ?Area	Physical %	8% increased Physical Damage
+Sevira's Malice	Conditional estimate	Consume freeze for corrupted blood	?Physical ?DoT	Physical %	8% increased Physical Damage
+Sharpened Blades	Conditional estimate	Dismember grants physical buff	?Dismember ?Physical	Physical %	8% increased Physical Damage
+Shifting Rapid Casting	Conditional estimate	Per distinct spell in eight seconds	?CastSpeed	#% increased attack and cast speed	5% reduced Cast Speed
+Shock Siphon	Conditional estimate	Recover shield on shocked kill	?Shock ?ES	#% chance to avoid being shocked	Green: Shock
+Shocking Leap	Conditional estimate	First crit creates shocked ground	?Crit ?Shock	Crit chance %	Never deal Critical Hits
+Short Fuse I	Behaviour only	Earlier detonation	!	-	-
+Short Fuse II	Estimate / source	Faster detonation at damage cost	~Hit	Physical %	30% reduced Damage
+Silas' Hunger	Conditional estimate	Vampiric boost inflicts corrupted blood on user	+LifeRecovery ?Hit	Life cost on kill	Leech Life 5% slower
+Sin's Lament	Conditional estimate	First impact forks on externally frozen foes	-Freeze ?Fork	#% increased freeze buildup	8% increased Freeze Buildup
+Sione's Temper	Conditional estimate	Increasing chance of extra spell shots	?ProjectileCount	#% surpassing chance to fire an additional projectile	Grenade Skills Fire an additional Projectile
+Sitting Duck	Conditional estimate	Pinned foes take more physical damage	?Pin ?Physical	Physical %	15% increased Pin Buildup
+Skitterbots	Behaviour only	Traps move towards enemies	!	-	-
+Skittering Stone I	Conditional estimate	Shattered formations summon minions	?MinionDamage	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Skittering Stone II	Conditional estimate	Shattered formations summon minions	?MinionDamage	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Slow Potency	Estimate / source	Stronger slows	+Slow	-	Debuffs you inflict have 4% increased Slow Magnitude
+Solerai's Spite	Estimate / source	Consume and spread external ignite	-Ignite	Faster ignite %	Red: Ignite
+Soul Drain	Conditional estimate	Mana on cull	?Cull ?ManaRecovery	Mana cost on kill	Bow Attacks have Culling Strike
+Spar	Conditional estimate	Proximity stun bonus	?StunBuildup	Stun buildup %	30% increased Stun Buildup
+Spectral Staggershot	Conditional estimate	Delayed spectral shots	?Projectile	#% increased projectile damage	8% increased Projectile Damage
+Spectral Twinshot	Conditional estimate	Stored spectral shot after pause	?Projectile	#% increased projectile damage	8% increased Projectile Damage
+Spectral Volley	Conditional estimate	Spectral volley	?Projectile	#% increased projectile damage	8% increased Projectile Damage
+Spell Cascade	Conditional estimate	Side cascades on random axis	?Area +Spell	Area Damage	6% increased Area Damage
+Spell Echo	Estimate / source	Repeat spell	+Spell	Spell Damage	15% reduced Spell Damage
+Splinter Totem I	Conditional estimate	One primary totem that splits	-TotemLimit ?Totem	#% increased damage while you have a totem	+1 to Ballista Totem Limit
+Splinter Totem II	Conditional estimate	One primary totem that splits	-TotemLimit ?Totem	#% increased damage while you have a totem	+1 to Ballista Totem Limit
+Splintering Ice	Conditional estimate	Crystal life loss triggers fragments	?Cold ?Crystal	Cold damage %	8% increased Cold Damage
+Steadfast I	Conditional estimate	Stun resistance while channelled	?StunThreshold	Stun threshold %	8% increased Stun Threshold
+Steadfast II	Conditional estimate	Channelled stun and ailment thresholds	?StunThreshold ?AilmentThreshold	Stun threshold %	8% increased Stun Threshold
+Stoicism I	Conditional estimate	Ramp until travel or dodge	?Hit	Physical %	30% reduced Damage
+Stoicism II	Conditional estimate	Ramp until travel or dodge	?Hit	Physical %	30% reduced Damage
+Stomping Ground	Conditional estimate	Footstep shockwaves	?Area	Area Damage	6% increased Area Damage
+Stormchain	Conditional estimate	Initial chain on externally shocked foes	-Shock ?Chaining	#% chance to avoid being shocked	Green: Shock
+Stormfire	Conditional estimate	Ignite damage on shocked foes adds lightning	?Shock ?Lightning	#% chance to avoid being shocked	Green: Shock
+Streamlined Rounds	Estimate / source	Faster larger magazine but weaker hits and slower reload	+AttackSpeed +Ammo ~Hit ~Reload	Physical DPS	5% reduced Attack Speed
+Strong Hearted	Behaviour only	Shorter incoming shocks	!	-	-
+Stunforged	Conditional estimate	Strike heavy stunned foes for Forged in Flame	?StunBuildup	Stun buildup %	30% increased Stun Buildup
+Styrn's Ferocity	Conditional estimate	Physical hits break crushed foes	+Physical ?ArmourBreak	Physical %	8% increased Physical Damage
+Styrn's Mountain	Conditional estimate	Block to empower other melee attacks	?Block ?Melee	Maximum block cap %	5% increased Block chance
+Subjugation	Estimate / source	Lower nearby enemy elemental resistances	+Elemental	Elemental %	Deal no Non-Fire Damage
+Supercritical	Estimate / source	Stronger less frequent crits	+CritDamage ~CritChance	Crit bonus %	15% increased Critical Damage Bonus
+Syzygy	Conditional estimate	Crush ignited fully broken foes and intimidate on heavy stun	?Slam ?StunBuildup	Jagged Ground on slam %	Slams have 25% chance to cause an additional Aftershock
+Tacati's Ire	Conditional estimate	Rage accelerates poison	?Rage ?PoisonScale	gain # rage on melee hit	No Rage effect
+Tangmazu's Thurible	Estimate / source	Minion inherits avoidance	+Evasion +Deflection	Evasion %	+8 to Evasion Rating
+Tasalio's Rhythm	Conditional estimate	Perfect timing streak narrows window	?Hit	Physical %	30% reduced Damage
+Tawhoa's Tending	Conditional estimate	Totem death explodes	+TotemLife ?Physical	Physical %	8% increased Totem Life
+Tear	Conditional estimate	Bleeding kills may repeat kill effects	?OnKill	Life cost on kill	Recover 2% of maximum Mana on Kill
+Tecrod's Revenge	Conditional estimate	Last stand with speed and Soul Eater	?MinionDamage	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Tectonic Ground	Conditional estimate	Aftershocks create jagged ground	+Aftershock ?Jagged	Jagged Ground on slam %	Your Molten Fissures Aftershock every 4 seconds
+Tectonic Slams	Estimate / source	Extra weaker smaller aftershocks	+Aftershock ~AreaSize	#% increased area of effect	Your Molten Fissures Aftershock every 4 seconds
+Thornskin I	Estimate / source	Increase thorns	+Thorns	Thorns	16% increased Thorns damage
+Thornskin II	Estimate / source	Increase thorns	+Thorns	Thorns	16% increased Thorns damage
+Thrill of the Kill I	Conditional estimate	Cull shocked or electrocuted enemy	?Cull ?Lightning	Lightning damage %	Bow Attacks have Culling Strike
+Thrill of the Kill II	Conditional estimate	Cull grants lightning and shock chance	?Cull ?Lightning ?Shock	Lightning damage %	Bow Attacks have Culling Strike
+Tireless	Conditional estimate	Chance to preserve empowerment	?Empower	-	Warcries Empower an additional Attack
+Trickster's Shard	Conditional estimate	Mimic casts at threshold	?Spell	Spell Damage	15% reduced Spell Damage
+Tul's Avalanche	Conditional estimate	Blocks store echoes	?Block ?Spell	Maximum block cap %	5% increased Block chance
+Tul's Stillness	Estimate / source	Extra chaos contributes to freeze	+Chaos +Freeze	Added chaos	7% increased Chaos Damage
+Uhtred's Augury	Link dependent	Level boost with exactly two other supports	n2	Melee skill levels	+1 to Level of all Cold Skills
+Uhtred's Constellation	Conditional estimate	Two extra uses and cooldown skill variety bonus	+Cooldown ?Hit	#% increased cooldown recovery rate	5% increased Cooldown Recovery Rate
+Uhtred's Exodus	Link dependent	Level boost while sole support	n0	Melee skill levels	+1 to Level of all Cold Skills
+Uhtred's Omen	Link dependent	Level boost with one other support	n1	Melee skill levels	+1 to Level of all Cold Skills
+Uhtred's Rite	Conditional estimate	Life flask damage window	?Flask ?Hit	Flask charges/sec	5% reduced Flask Charges used
+Unleash	Conditional estimate	Store seals for spell repeats	?Spell	Spell Damage	15% reduced Spell Damage
+Unstable Ground	Conditional estimate	Enemies on jagged ground take more damage	?GroundDuration ?Hit	Physical %	40% increased Jagged Ground Duration
+Upheaval	Estimate / source	Extra fissure with slower weaker hits	+Fissure ~Hit ~AttackSpeed	Physical %	Fissure Skills have +1 to Limit
+Upwelling I	Conditional estimate	Minion bonus below full mana	?MinionDamage	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Upwelling II	Conditional estimate	Minion bonus below full mana	?MinionDamage	Minions deal 10% increased Damage	Minions deal 6% increased Damage
+Urgent Totems I	Estimate / source	Faster totem placement	+TotemPlacement	-	30% increased Totem Placement speed
+Urgent Totems II	Estimate / source	Faster totem placement	+TotemPlacement	-	30% increased Totem Placement speed
+Urgent Totems III	Estimate / source	Faster placement and totem actions	+TotemPlacement +Totem	#% increased damage while you have a totem	30% increased Totem Placement speed
+Uruk's Smelting	Conditional estimate	Repeated full breaks amplify physical up to cap	+ArmourBreak ?Physical	#% increased armour break duration	25% reduced Armour Break taken
+Uul-Netol's Embrace	Estimate / source	Chaos contributes to break	+Chaos +ArmourBreak	Added chaos	7% increased Chaos Damage
+Vampirism	Conditional estimate	Periodic vampiric boost	?Hit	Physical %	30% reduced Damage
+Vanguard I	Conditional estimate	Stun grants guard	?StunBuildup ?Guard	Stun buildup %	30% increased Stun Buildup
+Vanguard II	Conditional estimate	Stun grants guard	?StunBuildup ?Guard	Stun buildup %	30% increased Stun Buildup
+Varashta's Blessing	Conditional estimate	Recent distinct commands	?Hit	Physical %	30% reduced Damage
+Verglas	Conditional estimate	Crystal destruction grants cold	?Crystal ?Cold	Cold damage %	60% reduced Ice Crystal Life
+Vilenta's Propulsion	Estimate / source	Cast speed also scales projectile speed	+CastSpeed	#% increased attack and cast speed	5% reduced Cast Speed
+Viridi's Lead	Conditional estimate	User crit empowers companion crit	?Crit ?MinionDamage	Crit chance %	Never deal Critical Hits
+Vitality I	Estimate / source	Life regeneration	+LifeRegen	Life regen %	20% reduced Life Regeneration rate
+Vitality II	Estimate / source	Life regeneration	+LifeRegen	Life regen %	20% reduced Life Regeneration rate
+Volatile Shades	Conditional estimate	Death explosion	?Shade ?Area	Area Damage	+1 to Shade Limit
+Volatility	Conditional estimate	Critical hits grant volatility	?Crit	Crit chance %	Never deal Critical Hits
+Volcanic Eruption	Conditional estimate	Hit ignited target for eruption	?Fire ?Area	Fire damage %	Deal no Non-Fire Damage
+Volt	Conditional estimate	Move to charge extra lightning	?MovementSpeed ?Lightning	Movement Speed %	3% reduced Movement Speed
+Vorana's Siege	Conditional estimate	Larger area with isolated target damage	+AreaSize ?Hit	#% increased area of effect	3% reduced Area of Effect
+Vruun's Aftermath	Conditional estimate	Destroy crystals for extra empowered attacks	?Crystal ?Empower	-	60% reduced Ice Crystal Life
+Vruun's Inevitability	Conditional estimate	Spend combo for area	?Combo ?AreaSize	#% increased area of effect	Skills lose Combo 20% slower
+Warm Blooded	Behaviour only	Shorter incoming freeze	!	-	-
+Wasting Hex	Estimate / source	Curse triggers damaging debuff	+DoT	#% increased damage over time	You deal no Damage over Time
+Wildfire	Estimate / source	Delayed ignite spread	+Ignite	Faster ignite %	Red: Ignite
+Wildshards I	Conditional estimate	Chance for radial spell shots	?ProjectileCount	#% surpassing chance to fire an additional projectile	Grenade Skills Fire an additional Projectile
+Wildshards II	Conditional estimate	Chance for radial spell shots	?ProjectileCount	#% surpassing chance to fire an additional projectile	Grenade Skills Fire an additional Projectile
+Wind Blades	Estimate / source	Physical hit damage feeds wind blades	+Physical +Wind	Physical %	8% increased Physical Damage
+Window of Opportunity I	Conditional estimate	Perfect release bonus with narrower window	?Hit	Physical %	30% reduced Damage
+Window of Opportunity II	Conditional estimate	Perfect release bonus with narrower window	?Hit	Physical %	30% reduced Damage
+Withering Touch	Conditional estimate	Hits can wither	+Wither ?Chaos	Added chaos	10% increased Withered Magnitude
+Xibaqua's Rending	Conditional estimate	Fire trigger on landing	?Fire ?Area	Fire damage %	Deal no Non-Fire Damage
+Xoph's Pyre	Estimate / source	Extra chaos contributes to ignite	+Chaos +Ignite	Added chaos	7% increased Chaos Damage
+Zarokh's Refrain	Estimate / source	Three echoes and new cooldown	^Spell +Cooldown	Spell Damage	15% reduced Spell Damage
+Zarokh's Revolt	Conditional estimate	Store seals with new cooldown	?Spell +Cooldown	Spell Damage	15% reduced Spell Damage
+Zenith I	Conditional estimate	Spell bonus above 90% mana	?Spell ?ManaRegen	Spell Damage	15% reduced Spell Damage
+Zenith II	Conditional estimate	Mana efficiency and high mana bonus	+Cost ?Spell ?ManaRegen	Reduced cost %	5% increased Cost Efficiency
+Zerphi's Infamy	Estimate / source	Spend life for glory to use stronger wide attack	+Glory +LifeRecovery +AreaSize +Hit	Life cost on kill	8% increased Glory generation

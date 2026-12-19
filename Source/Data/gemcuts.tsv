@@ -1,0 +1,327 @@
+Unearth	Skill	1	Occult
+Contagion	Skill	1	Occult
+Skeletal Sniper	Skill	1	Occult
+Enfeeble	Skill	3	Occult
+Essence Drain	Skill	3	Occult
+Bone Cage	Skill	3	Occult
+Skeletal Arsonist	Skill	3	Occult
+Raise Zombie	Skill	5	Occult
+Bonestorm	Skill	5	Occult
+Skeletal Frost Mage	Skill	5	Occult
+Pain Offering	Skill	5	Occult
+Detonate Dead	Skill	7	Occult
+Profane Ritual	Skill	7	Occult
+Bind Spectre	Skill	7	Occult
+Vulnerability	Skill	7	Occult
+Dark Effigy	Skill	9	Occult
+Skeletal Reaver	Skill	9	Occult
+Despair	Skill	9	Occult
+Hexblast	Skill	11	Occult
+Skeletal Storm Mage	Skill	11	Occult
+Bone Offering	Skill	11	Occult
+Soul Extraction	Skill	11	Occult
+Skeletal Cleric	Skill	13	Occult
+Skeletal Brute	Skill	13	Occult
+Soul Offering	Skill	13	Occult
+Lightning Arrow	Skill	1	Bow
+Escape Shot	Skill	1	Bow
+Poisonburst Arrow	Skill	1	Bow
+Lightning Rod	Skill	1	Bow
+Vine Arrow	Skill	3	Bow
+Freezing Salvo	Skill	3	Bow
+Snipe	Skill	3	Bow
+Stormcaller Arrow	Skill	3	Bow
+Toxic Growth	Skill	5	Bow
+Ice Shot	Skill	5	Bow
+Electrocuting Arrow	Skill	5	Bow
+Barrage	Skill	5	Bow
+Gas Arrow	Skill	7	Bow
+Voltaic Mark	Skill	7	Bow
+Freezing Mark	Skill	7	Bow
+Sniper's Mark	Skill	7	Bow
+Ice-Tipped Arrows	Skill	9	Bow
+Detonating Arrow	Skill	9	Bow
+Rain of Arrows	Skill	9	Bow
+Shockchain Arrow	Skill	11	Bow
+Tornado Shot	Skill	11	Bow
+Magnetic Salvo	Skill	13	Bow
+Spiral Volley	Skill	13	Bow
+Toxic Domain	Skill	13	Bow
+Bloodied Blade	Skill	1	Sword
+Sand Scour	Skill	1	Sword
+Engage	Skill	1	Sword
+Charged Slash	Skill	1	Sword
+Haemorrhage	Skill	3	Sword
+Earthrend	Skill	3	Sword
+Intimidate	Skill	3	Sword
+Blade Plunge	Skill	5	Sword
+Rending Dash	Skill	5	Sword
+Perforate	Skill	5	Sword
+Skewer	Skill	7	Sword
+Cyclone	Skill	7	Sword
+Slicing Winds	Skill	7	Sword
+Echoing Strikes	Skill	9	Sword
+Gladiator's Prowess	Skill	9	Sword
+Blade Conduit	Skill	9	Sword
+Bloodhound's Mark	Skill	9	Sword
+Eviscerate	Skill	11	Sword
+Worldcutter	Skill	11	Sword
+Rain of Steel	Skill	13	Sword
+Shock and Awe	Skill	13	Sword
+Sandblast	Skill	13	Sword
+Shroud	Skill	1	Dagger & Trap
+Freezing Trap	Skill	1	Dagger & Trap
+Ethereal Knives	Skill	1	Dagger & Trap
+Viper Strike	Skill	1	Dagger & Trap
+Concussive Trap	Skill	3	Dagger & Trap
+Pestilent Volley	Skill	3	Dagger & Trap
+Blade of Night	Skill	3	Dagger & Trap
+Cobra Lash	Skill	5	Dagger & Trap
+Fire Trap	Skill	5	Dagger & Trap
+Whispers of the Damned	Skill	5	Dagger & Trap
+Shadow Assault	Skill	5	Dagger & Trap
+Shadow Extraction	Skill	7	Dagger & Trap
+Whirling Blades	Skill	7	Dagger & Trap
+Poison Trap	Skill	7	Dagger & Trap
+Detonate	Skill	9	Dagger & Trap
+Electrocution Trap	Skill	9	Dagger & Trap
+Viper's Bite	Skill	9	Dagger & Trap
+Duplicity	Skill	9	Dagger & Trap
+Null Trap	Skill	11	Dagger & Trap
+Contingency Plan	Skill	11	Dagger & Trap
+Blade Vortex	Skill	11	Dagger & Trap
+Cluster Trap	Skill	13	Dagger & Trap
+Eclipse	Skill	13	Dagger & Trap
+Nightmare	Skill	13	Dagger & Trap
+Weaver's Trap	Skill	13	Dagger & Trap
+Molten Forge	Skill	1	Mace
+Rolling Slam	Skill	1	Mace
+Boneshatter	Skill	1	Mace
+Earthquake	Skill	1	Mace
+Shield Charge	Skill	3	Mace
+Infernal Cry	Skill	3	Mace
+Shockwave Totem	Skill	3	Mace
+Armour Breaker	Skill	3	Mace
+Perfect Strike	Skill	5	Mace
+Resonating Shield	Skill	5	Mace
+Molten Blast	Skill	5	Mace
+Earthshatter	Skill	7	Mace
+Volcanic Fissure	Skill	7	Mace
+Leap Slam	Skill	7	Mace
+Shield Wall	Skill	7	Mace
+Sunder	Skill	9	Mace
+Forge Hammer	Skill	9	Mace
+Fortifying Cry	Skill	9	Mace
+Supercharged Slam	Skill	11	Mace
+Stampede	Skill	11	Mace
+Seismic Cry	Skill	11	Mace
+Hammer of the Gods	Skill	13	Mace
+Ancestral Warrior Totem	Skill	13	Mace
+Ancestral Cry	Skill	13	Mace
+Spark	Skill	1	Elemental
+Ice Nova	Skill	1	Elemental
+Flame Wall	Skill	1	Elemental
+Frost Bomb	Skill	1	Elemental
+Frost Darts	Skill	3	Elemental
+Living Bomb	Skill	3	Elemental
+Snap	Skill	3	Elemental
+Fireball	Skill	3	Elemental
+Orb of Storms	Skill	5	Elemental
+Frostbolt	Skill	5	Elemental
+Arc	Skill	5	Elemental
+Ember Fusillade	Skill	5	Elemental
+Elemental Weakness	Skill	7	Elemental
+Mana Tempest	Skill	7	Elemental
+Temporal Chains	Skill	7	Elemental
+Incinerate	Skill	9	Elemental
+Lightning Warp	Skill	9	Elemental
+Frost Wall	Skill	9	Elemental
+Ball Lightning	Skill	11	Elemental
+Comet	Skill	11	Elemental
+Firestorm	Skill	11	Elemental
+Flameblast	Skill	13	Elemental
+Eye of Winter	Skill	13	Elemental
+Lightning Conduit	Skill	13	Elemental
+Disengage	Skill	1	Spear
+Whirling Slash	Skill	1	Spear
+Twister	Skill	1	Spear
+Explosive Spear	Skill	1	Spear
+Lightning Spear	Skill	3	Spear
+Rake	Skill	3	Spear
+Fangs of Frost	Skill	3	Spear
+Cull The Weak	Skill	3	Spear
+Rapid Assault	Skill	5	Spear
+Barrage	Skill	5	Spear
+Spearfield	Skill	5	Spear
+Storm Lance	Skill	5	Spear
+Blood Rage	Skill	7	Spear
+Tame Beast	Skill	7	Spear
+Glacial Lance	Skill	7	Spear
+Blood Hunt	Skill	7	Spear
+Primal Strikes	Skill	9	Spear
+Bloodhound's Mark	Skill	9	Spear
+Thunderous Leap	Skill	9	Spear
+Whirlwind Lance	Skill	11	Spear
+Elemental Sundering	Skill	11	Spear
+Wind Serpent's Fury	Skill	13	Spear
+Spear of Solaris	Skill	13	Spear
+Explosive Grenade	Skill	1	Crossbow
+Permafrost Bolts	Skill	1	Crossbow
+Fragmentation Rounds	Skill	1	Crossbow
+Armour Piercing Rounds	Skill	1	Crossbow
+Flash Grenade	Skill	3	Crossbow
+High Velocity Rounds	Skill	3	Crossbow
+Incendiary Shot	Skill	3	Crossbow
+Galvanic Rounds	Skill	5	Crossbow
+Ice Shards	Skill	5	Crossbow
+Gas Grenade	Skill	5	Crossbow
+Rapid Shot	Skill	5	Crossbow
+Artillery Ballista	Skill	7	Crossbow
+Glacial Bolt	Skill	7	Crossbow
+Explosive Shot	Skill	7	Crossbow
+Voltaic Grenade	Skill	7	Crossbow
+Oil Grenade	Skill	9	Crossbow
+Shockburst Shards	Skill	9	Crossbow
+Siege Ballista	Skill	9	Crossbow
+Hailstorm Rounds	Skill	11	Crossbow
+Stormblast Bolts	Skill	11	Crossbow
+Emergency Reload	Skill	11	Crossbow
+Mortar Cannon	Skill	11	Crossbow
+Siege Cascade	Skill	13	Crossbow
+Plasma Blast	Skill	13	Crossbow
+Cluster Grenade	Skill	13	Crossbow
+Falling Thunder	Skill	1	Quarterstaff
+Frozen Locus	Skill	1	Quarterstaff
+Killing Palm	Skill	1	Quarterstaff
+Glacial Cascade	Skill	1	Quarterstaff
+Staggering Palm	Skill	3	Quarterstaff
+Tempest Bell	Skill	3	Quarterstaff
+Wind Blast	Skill	3	Quarterstaff
+Ice Strike	Skill	5	Quarterstaff
+Tempest Flurry	Skill	5	Quarterstaff
+Vaulting Impact	Skill	5	Quarterstaff
+Wave of Frost	Skill	7	Quarterstaff
+Siphoning Strike	Skill	7	Quarterstaff
+Storm Wave	Skill	7	Quarterstaff
+Freezing Mark	Skill	7	Quarterstaff
+Charged Staff	Skill	9	Quarterstaff
+Mantra of Destruction	Skill	9	Quarterstaff
+Hand of Chayula	Skill	9	Quarterstaff
+Shattering Palm	Skill	11	Quarterstaff
+Whirling Assault	Skill	11	Quarterstaff
+Flicker Strike	Skill	13	Quarterstaff
+Gathering Storm	Skill	13	Quarterstaff
+Lunar Assault	Skill	1	Primal
+Entangle	Skill	1	Primal
+Volcano	Skill	1	Primal
+Furious Slam	Skill	1	Primal
+Rolling Magma	Skill	3	Primal
+Shockwave Totem	Skill	3	Primal
+Wing Blast	Skill	3	Primal
+Pounce	Skill	3	Primal
+Thunderstorm	Skill	5	Primal
+Devour	Skill	5	Primal
+Arctic Howl	Skill	5	Primal
+Fury of the Mountain	Skill	5	Primal
+Ferocious Roar	Skill	7	Primal
+Spell Totem	Skill	7	Primal
+Cross Slash	Skill	7	Primal
+Thrashing Vines	Skill	9	Primal
+Oil Barrage	Skill	9	Primal
+Rampage	Skill	11	Primal
+Tornado	Skill	11	Primal
+Flame Breath	Skill	13	Primal
+Lunar Blessing	Skill	13	Primal
+Walking Calamity	Skill	13	Primal
+Raging Spirits	Spirit	4	Occult
+Grim Feast	Spirit	4	Occult
+Withering Presence	Spirit	4	Occult
+Ravenous Swarm	Spirit	4	Occult
+Blasphemy	Spirit	8	Occult
+Barrier Invocation	Spirit	8	Occult
+Cast on Minion Death	Spirit	8	Occult
+Cast on Critical	Spirit	14	Occult
+Sacrifice	Spirit	14	Occult
+Herald of Ice	Spirit	4	Bow
+Herald of Thunder	Spirit	4	Bow
+Plague Bearer	Spirit	4	Bow
+Wind Dancer	Spirit	4	Bow
+Alchemist's Boon	Spirit	4	Bow
+Herald of Plague	Spirit	8	Bow
+Projected Mirage	Spirit	8	Bow
+Combat Frenzy	Spirit	8	Bow
+Rhoa Mount	Spirit	14	Bow
+Trinity	Spirit	14	Bow
+Arcane Parry	Spirit	4	Sword
+War Banner	Spirit	4	Sword
+Herald of Blood	Spirit	4	Sword
+Seething Metal	Spirit	4	Sword
+Defiance Banner	Spirit	8	Sword
+Overwhelming Presence	Spirit	8	Sword
+Combat Frenzy	Spirit	8	Sword
+Dread Banner	Spirit	14	Sword
+Berserk	Spirit	14	Sword
+Plague Bearer	Spirit	4	Dagger & Trap
+Ghost Dance	Spirit	4	Dagger & Trap
+Scrap Collector	Spirit	4	Dagger & Trap
+Jagged Edge	Spirit	4	Dagger & Trap
+Herald of Plague	Spirit	8	Dagger & Trap
+Trail of Caltrops	Spirit	8	Dagger & Trap
+Grim Bargain	Spirit	8	Dagger & Trap
+Cloak of Darkness	Spirit	14	Dagger & Trap
+Herald of Ash	Spirit	4	Mace
+Magma Barrier	Spirit	4	Mace
+Scavenged Plating	Spirit	4	Mace
+Iron Ward	Spirit	4	Mace
+Time of Need	Spirit	8	Mace
+Overwhelming Presence	Spirit	8	Mace
+Dread Banner	Spirit	14	Mace
+Berserk	Spirit	14	Mace
+Arctic Armour	Spirit	4	Elemental
+Mana Remnants	Spirit	4	Elemental
+Convalescence	Spirit	4	Elemental
+Spirits of Solerai	Spirit	4	Elemental
+Barrier Invocation	Spirit	8	Elemental
+Blink	Spirit	8	Elemental
+Elemental Invocation	Spirit	8	Elemental
+Siphon Elements	Spirit	8	Elemental
+Cast on Elemental Ailment	Spirit	14	Elemental
+Elemental Conflux	Spirit	14	Elemental
+Archmage	Spirit	14	Elemental
+Herald of Thunder	Spirit	4	Spear
+Wind Dancer	Spirit	4	Spear
+Alchemist's Boon	Spirit	4	Spear
+Herald of Blood	Spirit	4	Spear
+Projected Mirage	Spirit	8	Spear
+Combat Frenzy	Spirit	8	Spear
+Trail of Caltrops	Spirit	8	Spear
+Rhoa Mount	Spirit	14	Spear
+Trinity	Spirit	14	Spear
+Herald of Thunder	Spirit	4	Crossbow
+War Banner	Spirit	4	Crossbow
+Attrition	Spirit	4	Crossbow
+Defiance Banner	Spirit	8	Crossbow
+Shard Scavenger	Spirit	8	Crossbow
+Overwhelming Presence	Spirit	8	Crossbow
+Dread Banner	Spirit	14	Crossbow
+Charge Regulation	Spirit	14	Crossbow
+Herald of Ice	Spirit	4	Quarterstaff
+Herald of Thunder	Spirit	4	Quarterstaff
+Ghost Dance	Spirit	4	Quarterstaff
+Barrier Invocation	Spirit	8	Quarterstaff
+Lingering Illusion	Spirit	8	Quarterstaff
+Elemental Invocation	Spirit	8	Quarterstaff
+Cast on Dodge	Spirit	14	Quarterstaff
+Charge Regulation	Spirit	14	Quarterstaff
+Reaper's Invocation	Spirit	14	Quarterstaff
+Herald of Ash	Spirit	4	Primal
+Herald of Ice	Spirit	4	Primal
+Briarpatch	Spirit	4	Primal
+Savage Fury	Spirit	4	Primal
+Wolf Pack	Spirit	8	Primal
+Time of Need	Spirit	8	Primal
+Overwhelming Presence	Spirit	8	Primal
+Barkskin	Spirit	8	Primal
+Trinity	Spirit	14	Primal
+Eternal Rage	Spirit	14	Primal
+Feral Invocation	Spirit	14	Primal

@@ -1,0 +1,641 @@
+Abiding Hex	2	Curse	Curse	000000
+Abundant Remnants I	2	Remnant		000000
+Abundant Remnants II	4	Remnant		000000
+Accelerated Growth	2	Spell, Attack, Trigger, AoE, Physical, Plant		000000
+Acrimony	2			000000
+Acute Affliction	5	Duration		111111
+Adhesive Grenades I	2	Grenade		000000
+Adhesive Grenades II	3	Grenade		000000
+Admixture	1	Physical, Chaos		111111
+Advancing Storm	4	Storm		000000
+Aftershock I	2	Attack, Melee, Slam		000000
+Aftershock II	4	Attack, Melee, Slam		000000
+Ahn's Citadel	1	Lineage		000000
+Ailith's Chimes	1	Lineage		000000
+Alignment I	3	Attack, Projectile	Bow	000000
+Alignment II	4	Attack, Projectile	Bow	000000
+Alignment III	1	Attack, Projectile	Bow	000000
+Amanamu's Tithe	1	Lineage		111111
+Ambrosia I	2			111111
+Ambrosia II	3			111111
+Ammo Conservation I	2	Ammunition, Projectile		000000
+Ammo Conservation II	4	Ammunition, Projectile		000000
+Amplification	2	Lightning		111111
+Ancestral Advantage	3	Attack, Melee		010000
+Ancestral Call I	4	Attack, Melee, Strike		010010
+Ancestral Call II	5	Attack, Melee, Strike		010010
+Ancestral Crescendo	5	Attack, Melee, Strike		000000
+Ancestral Inferno	4	Spell, Fire		000001
+Arakaali's Lust	1	Lineage		111111
+Arbiter's Ignition	1	Lineage, Spell, Fire		000001
+Arbiter's Reach	1	Lineage, Buff, Persistent, Duration		000000
+Arcane Surge	1	Spell, Duration	Spell	000001
+Arjun's Medal	1	Lineage, Ammunition, Projectile		000000
+Armour Break II	1	Physical		111111
+Armour Break III	1	Physical		111111
+Armour Demolisher I	1			111111
+Armour Demolisher II	3			111111
+Armour Explosion	1	Attack, Warcry, Trigger, AoE, Fire, Payoff	Attack	111110
+Armour Implosion	3	Attack, Warcry, Trigger, AoE, Payoff	Attack	111110
+Astral Projection	3			001000
+Atalui's Bloodletting	1	Lineage, Physical		111111
+Atmospheric Mana	5	Buff, Persistent		000000
+Atziri's Allure	1	Lineage, Curse	Curse	000000
+Atziri's Call	1	Lineage, Spell, Trigger, AoE		000001
+Atziri's Communion	1	Lineage, Persistent		000000
+Atziri's Impatience	1	Lineage		001100
+Auto Reload	1	Ammunition, Projectile		000000
+Barbs I	3	Attack, Melee, Strike		010010
+Barbs II	5	Attack, Melee, Strike		010010
+Barbs III	1	Attack, Melee, Strike		010010
+Battershout	1	Warcry, Trigger, AoE, Physical, Payoff		000000
+Beguiling Shades	3			000000
+Behead I	2	Attack, Melee, Strike		010010
+Behead II	3	Attack, Melee, Strike		010010
+Bhatair's Vengeance	1	Attack, Warcry, Cold, Duration	Attack	111110
+Bidding I	2	Minion, Command	Minion	000000
+Bidding II	4	Minion, Command	Minion	000000
+Biting Frost I	3	Cold, Payoff		111111
+Biting Frost II	5	Cold, Payoff		111111
+Blade Eruption	1	Attack, Trigger, Melee, Sustained, Duration	Melee	110110
+Blazing Critical	4	Attack, Fire, Duration		111111
+Bleed I	1	Physical		111111
+Bleed II	1	Physical		111111
+Bleed III	1	Physical		111111
+Bleed IV	1	Physical		111111
+Blinding Potency	5			111111
+Blindside	1			111111
+Blood Reave	4	Attack, Melee, Physical	Melee	110110
+Bloodlust	1	Attack, Melee, Physical	Melee	110110
+Bloodthirst	2	Attack, Melee	Melee	110110
+Bone Shrapnel	2	Spell, Trigger, AoE, Physical		111111
+Boundless Energy I	2			000000
+Boundless Energy II	4			000000
+Bounty	2			111111
+Bounty II	1			111111
+Brambleslam	5	Attack, Trigger, Melee, Slam, AoE, Physical, Duration, Hazard, Plant		000000
+Branching Fissures I	1			000000
+Branching Fissures II	1			000000
+Breachlord's Amalgam	1	Lineage, Projectile, Lightning, Cold		000010
+Breachlord's Rift	1	Lineage, Lightning, Cold		000000
+Break Endurance	2			111111
+Break Posture	3	Attack	Attack	111110
+Breaking Pin	1	Physical		111111
+Brink I	1	Attack, Melee	Melee	110110
+Brink II	3	Attack, Melee	Melee	110110
+Brittle Armour	3	Physical, Cold		111111
+Brutality I	1	Physical		111111
+Brutality II	2	Physical		111111
+Brutus' Brain	1	Lineage, Minion		000000
+Burgeon I	1	Channelling		110000
+Burgeon II	4	Channelling		110000
+Burning Inscription	4	Trigger, AoE, Fire, Duration		000000
+Burst Nova	4	Projectile	Projectile	000011
+Bursting Plague	2	Trigger, AoE, Physical, Chaos, Payoff		111111
+Cadence	2	Attack	Attack	111110
+Calculated Traps	4	Trap		000000
+Caltrops	3	Attack, Trigger, Projectile, AoE, Duration, Hazard		000000
+Cannibalism I	3	Buff, Persistent		000000
+Cannibalism II	4	Buff, Persistent		000000
+Catalysing Elements	5	Spell, Attack, Trigger, AoE, Lightning, Cold, Fire		000000
+Catha's Brilliance	1	Lineage, Minion, AoE, Fire		000000
+Catharsis	1	Conditional	Disabled	111111
+Chain I	1	Projectile, Chaining	Projectile	000111
+Chain II	2	Projectile, Chaining	Projectile	000111
+Chain III	5	Projectile, Chaining	Projectile	000111
+Chain Reaction	3	Trap		000000
+Chaos Attunement	3	Chaos		111111
+Chaos Mastery	5	Chaos		000000
+Chaotic Freeze	3	Spell, Chaos	Spell	000000
+Charge Inhibitor	2	Spell		111111
+Charge Profusion I	1			000000
+Charge Profusion II	5			000000
+Charged Mark	5	Spell, Trigger, AoE, Mark, Duration	Mark	000000
+Charged Shots I	3	Attack, Projectile	Bow	000000
+Charged Shots II	5	Attack, Projectile	Bow	000000
+Charged Sparks	2	Trigger, Projectile, Lightning, Duration		000000
+Cirel's Cultivation	1	Lineage, Totem		000000
+Clarity I	1	Buff, Persistent		000000
+Clarity II	4	Buff, Persistent		000000
+Clash	3	Attack, Melee	Melee	110110
+Cleaving Stance	3			010000
+Close Combat I	3	Attack	Attack	111110
+Close Combat II	5	Attack	Attack	111110
+Cloud Of Vipers	3	Spell, Attack, Trigger, AoE, Sustained, Physical, Duration, Repeatable		000000
+Cold Attunement	1	Cold		111111
+Cold Exposure	4	Cold, Duration		111111
+Cold Inhibitor	4	Cold		000001
+Cold Mastery	5	Cold		000000
+Combo Finisher I	1	Attack, Melee, Strike, Conditional	Melee	110010
+Combo Finisher II	3	Attack, Melee, Strike, Conditional	Melee	110010
+Combustion	3	Fire, Duration	Attack	111110
+Commandment	1	Minion, Command		000000
+Commiserate	1			111111
+Compound Fracture	3	Physical		111111
+Compressed Duration I	1	Duration		101100
+Compressed Duration II	3	Duration		101100
+Conceal	1			000000
+Concentrated Area	1	AoE		111111
+Concoct I	2			111111
+Concoct II	4			111111
+Concussive Runes	1	Attack, Trigger, Melee, Slam, AoE	Attack	111110
+Concussive Spells	4	Spell, Physical	Spell	000001
+Considered Casting	2	Spell	Spell	000001
+Controlled Destruction	1	Spell	Spell	000001
+Controlled Hazard	4	Hazard		000000
+Cool Headed	3	Buff, Persistent		000000
+Cooldown Recovery I	3			001100
+Cooldown Recovery II	4			001100
+Corpse Conservation	3			000000
+Corrosion	1	Physical, Chaos		111111
+Corrupting Cry I	3	Warcry, Trigger, Duration		000000
+Corrupting Cry II	5	Warcry, Trigger, Duration		000000
+Coursing Current	1	Spell, Attack, Trigger, Projectile, Lightning, Chaining		111111
+Crackling Barrier	1	Lightning, Channelling		110000
+Crater	2	Attack, Trigger, Melee, AoE, Fire, Duration	Melee	000000
+Crazed Minions	4	Minion, Persistent	Minion	000000
+Creeping Chill	1	Trigger, AoE, Cold, Duration		000000
+Crescendo I	1	Attack, Melee, Strike		000000
+Crescendo II	4	Attack, Melee, Strike		000000
+Crystalline Shards	1			000000
+Culling Strike I	4	Attack	Attack	111110
+Culling Strike II	5	Attack	Attack	111110
+Culmination I	3	Attack, Melee, Conditional	Melee	110110
+Culmination II	5	Attack, Melee, Conditional	Melee	110110
+Cursed Ground	3	Curse	Curse	000000
+Danse Macabre	2			000000
+Daresso's Passion	1	Banner, Lineage		000000
+Dark Torture	5	Attack, Melee	Melee	110110
+Darktongue's Reproach	1	Lineage, Spell, Trigger, AoE, Physical		111111
+Dauntless	1	Conditional		111111
+Deadly Herald	3	Herald		000000
+Deadly Poison I	2	Chaos		111111
+Deadly Poison II	4	Chaos		111111
+Deadly Resolve	3	Attack, Trigger, AoE, Physical, Channelling, Staged		110000
+Deatheater	4			000000
+Deathmarch	2	Minion, Persistent		000000
+Decay	3			000000
+Decaying Hex	3	Spell, Trigger, Chaos, Duration, Curse	Curse	000000
+Deep Cuts I	3	Physical		111111
+Deep Cuts II	5	Physical		111111
+Deep Freeze	1	Cold		111111
+Defensive Stance	2			010000
+Defy I	2	Attack	Attack	111110
+Defy II	5	Attack	Attack	111110
+Delayed Gratification	2			000000
+Delayed Reaction	4	Trap, Hazard		000000
+Deliberation	3			101001
+Derange	4	Spell		111111
+Dialla's Desire	1	Lineage		000000
+Direstrike I	2	Buff, Persistent		000000
+Direstrike II	4	Buff, Persistent		000000
+Dismember I	1	Attack, Trigger, Projectile, AoE, Physical, Fragment	Attack	111110
+Dismember II	3	Attack, Trigger, Projectile, AoE, Physical, Fragment	Attack	111110
+Doedre's Undoing	1	Lineage, Spell, Trigger, AoE, Chaos, Curse	Curse	000000
+Dominus' Grasp	1	Lineage, Projectile, Chaining	Projectile	000111
+Double Barrel I	1	Ammunition, Projectile		000000
+Double Barrel II	2	Ammunition, Projectile		000000
+Double Barrel III	5	Ammunition, Projectile		000000
+Drain Ailments	3	Spell	Spell	000000
+Dreamer's Knell	1	Lineage, Attack, Trigger, Melee, AoE, Duration		000000
+Durability I	2			000100
+Durability II	4			000100
+Echoing Cry	4	Warcry, AoE, Conditional		000000
+Efficiency I	1			111111
+Efficiency II	4			111111
+Einhar's Beastrite	1	Lineage, Attack, Melee, Strike		010010
+Electrocute	2	Lightning		111111
+Electromagnetism	3	Spell, Attack, Trigger, AoE, Sustained, Lightning, Payoff		111111
+Elemental Armament I	1	Attack	Attack	111110
+Elemental Armament II	2	Attack	Attack	111110
+Elemental Army	1	Minion		000000
+Elemental Confluence	5	Attack	Attack	111110
+Elemental Discharge	3	Spell, Trigger, AoE, Lightning, Cold, Fire, Payoff	Spell	000001
+Elemental Focus	3			111111
+Elemental Penetration	1	Lightning, Cold, Fire		111111
+Embitter	2	Cold		111111
+Encroaching Ground	2	AoE		001000
+Enduring Impact I	1			111111
+Enduring Impact II	4			111111
+Energy Capacitor	3			000000
+Energy Retention	3	Trigger		000000
+Enraged Warcry I	4	Warcry		000000
+Enraged Warcry II	5	Warcry		000000
+Eonyr's Thunder	1	Lineage, Spell, Trigger, AoE, Lightning		111111
+Eroding Sands	1	Physical		000000
+Escalating Poison	1	Chaos		111111
+Escalating Totems	3	Totem		000000
+Esh's Prowess	1	Lineage, Lightning		001110
+Esh's Radiance	1	Lineage, Lightning, Chaos		111111
+Essence Harvest	3	Minion, Persistent		000000
+Eternal Flame I	1	Fire		111111
+Eternal Flame II	3	Fire		111111
+Eternal Mark	3	Mark	Mark	000000
+Excise	1			110011
+Excision	3	Attack, Physical	Attack	111110
+Execrate	1			110011
+Execute I	1			111111
+Execute II	4			111111
+Execute III	5			111111
+Expand	5	Spell, AoE	Spell	000001
+Expanse	1	AoE		110011
+Exploit Weakness	2	Payoff		111111
+Explosive Retreat	2	Attack, Trigger, Projectile, AoE, Physical, Fire, Detonator		000000
+Exposing Cry	4	Warcry, Duration		000000
+Extraction	3	Spell, Chaos	Spell	000001
+Fan The Flames I	2	Spell, Attack, Trigger, AoE, Fire		000000
+Fan The Flames II	4	Spell, Attack, Trigger, AoE, Fire		000000
+Feeding Frenzy I	3	Minion		000000
+Feeding Frenzy II	4	Minion		000000
+Fiery Death	2	Spell, Trigger, AoE, Fire		111111
+Find Weakness	1			111111
+Fire Attunement	1	Fire		111111
+Fire Exposure	4	Fire, Duration		111111
+Fire Inhibitor	4	Fire		000001
+Fire Mastery	5	Fire		000001
+Fire Penetration II	1	Fire		111111
+Fist Of Kalguur	1	Attack, Trigger, Melee, Slam, AoE, Physical, Duration		000000
+Fist of War I	1	Attack, Melee, Slam		000000
+Fist of War II	3	Attack, Melee, Slam		000000
+Fist of War III	5	Attack, Melee, Slam		000000
+Fluke	3	Trigger		000100
+Focused Curse	2	Curse	Curse	000000
+Font of Anger	1	Totem		000000
+Font of Blood	2	Totem		000000
+Font of Mana	2	Totem		000000
+Fork	3	Projectile	Projectile	000111
+Fortress I	1			000000
+Fortress II	3			000000
+Freeze	2	Cold		111111
+Frenzied Riposte	2	Attack	Attack	101110
+Fresh Clip	2			000000
+From the Icy Brink	4	Minion, Persistent	Minion	000000
+Frost Nexus	2	AoE, Cold		111111
+Frostfire	3	Cold, Fire, Payoff		111111
+Frozen Spite	2	Trigger, Projectile, AoE, Cold, Fragment		111111
+Galvanising Blades I	1			000000
+Galvanising Blades II	3			000000
+Gambleshot	3	Projectile		000111
+Garukhan's Resolve	1	Lineage, Attack, Conditional	Attack	110010
+Glacier	2			000000
+Glorious Carnage	1			000000
+Gorge	2			000000
+Gouge	2	Attack, Trigger, Projectile, AoE, Physical, Fragment	Attack	111110
+Greatwolf's Bane	1	Lineage, Attack, Trigger, AoE, Physical		000000
+Grounding Rod	3	Attack, Trigger, AoE, Lightning	Attack	111110
+Growing Storm	4	AoE, Storm		000000
+Guatelitzi's Ablation	1	Lineage		000000
+Haemocrystals	2	Attack, Trigger, Projectile, AoE, Physical, Fragment	Attack	111110
+Hardy Totems I	2	Totem		000000
+Hardy Totems II	4	Totem		000000
+Harmonic Remnants I	2	Remnant		000000
+Harmonic Remnants II	3	Remnant		000000
+Hayoxi's Fulmination	1	Lineage, Spell, Trigger, AoE, Physical, Lightning, Cold, Fire, Chaos, Curse	Curse	000000
+Healing Runes	1	Buff, Persistent		000000
+Heavy Projectiles I	1	Projectile	Projectile	000111
+Heavy Projectiles II	3	Projectile	Projectile	000111
+Heavy Swing	4	Attack, Melee, Physical	Melee	110110
+Heft	5	Physical		111111
+Heightened Accuracy I	1	Attack	Attack	111110
+Heightened Accuracy II	3	Attack	Attack	111110
+Heightened Charges	2			010000
+Heightened Curse	5	Curse	Curse	000000
+Helbrym's Hide	1	Lineage, Shapeshift, Buff		000000
+Her Declaration	1	Lineage, Buff, Persistent		000000
+Herbalism I	2	Buff, Persistent		000000
+Herbalism II	4	Buff, Persistent		000000
+Hex Bloom	2	AoE, Curse		000000
+Hit and Run	4	Attack, Conditional	Attack	110010
+Holy Descent	5	AoE, Duration		000000
+Hourglass	1			110011
+Hulking Minions	4	Minion, Persistent		000000
+Hyrri's Draw	1	Lineage, Projectile	Bow	000110
+Ice Bite I	1	Warcry, Buff, Cold, Duration		111111
+Ice Bite II	3	Warcry, Buff, Cold, Duration		111111
+Icicle	2			000000
+Ignite I	1	Fire		111111
+Ignite II	3	Fire		111111
+Ignite III	5	Fire		111111
+Imminent Doom	1	Spell, Trigger, AoE, Chaos	Curse	000000
+Immolate	3	Fire, Duration, Payoff	Attack	111110
+Impact Shockwave	1	Attack, Melee, Strike, AoE		010010
+Impale	4	Attack, Physical	Attack	111110
+Impaling Blade I	1	Attack, Trigger, Melee, Strike, AoE		010010
+Impaling Blade II	3	Attack, Trigger, Melee, Strike, AoE		010010
+Impaling Blade III	5	Attack, Trigger, Melee, Strike, AoE		010010
+Impending Doom	1	Spell, Trigger, AoE, Chaos	Curse	000000
+Incision	1	Attack, Physical	Attack	111110
+Infernal Empowerment	1	Attack, Trigger, AoE, Fire		000000
+Infernal Legion I	2	Minion, AoE, Fire		000000
+Infernal Legion II	5	Minion, AoE, Fire		000000
+Infernal Legion III	1	Minion, AoE, Fire		000000
+Inferno	4	Fire		111111
+Infusion Inhibitor	2			000001
+Inner Rage	5		Attack	111110
+Innervate	1	Lightning, Duration		111111
+Innocence's Ambition	1	Lineage, Projectile, Fire	Projectile	000111
+Intense Agony	2	Spell, Duration	Spell	000000
+Ixchel's Torment	1	Lineage, Trigger		000100
+Jagged Ground	2	Attack, Melee, Slam, AoE, Duration		000000
+Kalisa's Crescendo	1	Lineage	Curse	000000
+Kaom's Madness	1	Lineage, Attack, Melee		000000
+Khatal's Rejuvenation	1	Lineage, Remnant		000000
+Knockback	3			111111
+Kulemak's Dominion	1	Lineage		000000
+Kurgal's Leash	1	Lineage, Minion, Chaos		000000
+Last Gasp	1	Minion, Persistent, Duration		000000
+Lasting Shock	2	Lightning		111111
+Life Bounty	1			111111
+Life Drain	1			111111
+Life Leech I	2	Attack, Physical	Attack	111110
+Life Leech II	3	Attack, Physical	Attack	111110
+Life Leech III	5	Attack, Physical	Attack	111110
+Lifetap	2			111111
+Lightning Attunement	1	Lightning		111111
+Lightning Exposure	4	Lightning, Duration		111111
+Lightning Inhibitor	4	Lightning		000001
+Lightning Mastery	5	Lightning		001110
+Living Lightning I	2	Spell, Attack, Trigger, Melee, Lightning, Duration, Chaining		111111
+Living Lightning II	4	Spell, Attack, Trigger, Melee, Lightning, Duration, Chaining		111111
+Lockdown	1			111111
+Long Fuse I	4			000000
+Long Fuse II	5			000000
+Longshot I	2	Attack	Attack	111110
+Longshot II	3	Attack	Attack	111110
+Loyalty	2	Minion		000000
+Lunar Bombardment	2	Attack, Trigger, AoE, Cold		000000
+Lundara's Gale	1	Spell, Trigger, Projectile, AoE, Physical, Duration, Wind, Storm		000000
+Magnified Area I	1	AoE		111111
+Magnified Area II	3	AoE		111111
+Maim	2	Attack	Attack	111110
+Malady	1			111111
+Malignant Growth	5	Spell, Attack, Trigger, AoE, Physical, Plant		000000
+Mana Bounty	1			111111
+Mana Flare	2	Spell, Attack, Trigger, AoE, Fire		111111
+Mana Leech	2	Attack, Physical	Attack	111110
+Mark for Death I	2	Mark, Physical	Mark	000000
+Mark for Death II	4	Mark, Physical	Mark	000000
+Mark of Siphoning I	1	Mark	Mark	000000
+Mark of Siphoning II	4	Mark	Mark	000000
+Master's Will	5	Minion, Command	Minion	000000
+Measured Ammo Conservation	5	Ammunition, Projectile		000000
+Meat Shield I	1	Minion		000000
+Meat Shield II	3	Minion		000000
+Medved's Felling	1	Lineage, Attack, Melee	Melee	110110
+Meginord's Pride	1	Lineage, Attack, Melee	Melee	110110
+Minion Instability	2	Minion, Fire		000000
+Minion Mastery	5	Minion	Minion	000000
+Minion Pact I	1	Minion		111111
+Minion Pact II	4	Minion		111111
+Minion Splash I	2	Attack, Minion, Melee, Strike		000000
+Minion Splash II	5	Attack, Minion, Melee, Strike		000000
+Mobility	3			101001
+Momentum	2			111111
+Morgana's Tempest	1	Lineage, Storm		000000
+Multishot I	1	Projectile	Projectile	000111
+Multishot II	2	Projectile	Projectile	000111
+Multitrap	4	Trap		000000
+Murderous Intent	1			000000
+Muster	3			000000
+Mysticism I	2	Buff, Persistent		000000
+Mysticism II	4	Buff, Persistent		000000
+Mórrigan's Insight	1	Lineage, Trigger, Cold, Duration, Payoff		111111
+Neural Overload	3	Lightning		111111
+Ngamahu's Fire	1	Lineage, Spell, Fire		000001
+Nimble Reload	4	Ammunition, Projectile		000000
+Nova Projectiles	2	Projectile	Projectile	000111
+Oisín's Oath	1	Lineage		111111
+Olroth's Conviction	1	Lineage		000000
+Olroth's Hubris	1	Lineage	Attack	011110
+Open Wound	1	Physical	Attack	111110
+Open Wound II	5	Physical	Attack	111110
+Opening Move	1			000000
+Overabundance I	1			000100
+Overabundance II	4			000100
+Overabundance III	1	Curse		000100
+Overamplification	4	Lightning		111111
+Overchannel	2	Trigger, Channelling		110000
+Overextend	1	Attack	Attack	111110
+Overpowering Fury	3	Warcry, Physical, Duration		111111
+Overreach	1	Attack, AoE	Attack	111110
+Paquate's Pact	1	Lineage, Warcry, Trigger, Duration		000000
+Payload	4	Grenade		000000
+Perfected Endurance	4	Channelling		000000
+Perfection	4			000000
+Perpetual Charge	1			010000
+Persistent Ground I	2			001000
+Persistent Ground II	5			001000
+Persistent Ground III	1			001000
+Pervasive Profanity	5	Chaos		111111
+Phasing	4	Projectile	Projectile	000111
+Physical Mastery	5	Physical		110000
+Pierce I	1	Projectile	Projectile	000111
+Pierce II	3	Projectile	Projectile	000111
+Pierce III	5	Projectile	Projectile	000111
+Pin	1	Physical		111111
+Pin II	1	Physical		111111
+Pin III	1	Physical		111111
+Pinned	2	Physical		111111
+Pinpoint Critical	1			111111
+Planned Fuse	5	Grenade		000000
+Poison I	1	Chaos		111111
+Poison II	1	Chaos		111111
+Poison III	1	Chaos		111111
+Poison Spores	3	Attack, Buff, Trigger, AoE, Physical, Chaos, Duration, Plant		000000
+Polar Sparks	4	Trigger, Projectile, Cold, Duration		000000
+Potent Exposure	2	Spell		111111
+Practical Magic	3	Spell, Duration		111111
+Practical Magic II	1	Spell, Duration		111111
+Practiced Combo	3	Attack, Melee, Strike		010010
+Precision I	1	Buff, Persistent		000000
+Precision II	4	Buff, Persistent		000000
+Profanity	1	Chaos		111111
+Projectile Acceleration	1	Projectile	Projectile	000111
+Prolonged Duration I	1	Duration		101100
+Prolonged Duration II	3	Duration		101100
+Prolonged Electrocution	3	Lightning		111111
+Prototype Seventeen	1	Lineage		011111
+Punch Through	3	Attack, Melee	Melee	110110
+Puppet Master I	2	Buff, Persistent		000000
+Puppet Master II	4	Buff, Persistent		000000
+Pure Brutality	5	Physical		111111
+Pursuit I	1	Attack, Melee	Melee	110110
+Pursuit II	3	Attack, Melee	Melee	110110
+Pursuit III	5	Attack, Melee	Melee	110110
+Quench	1	AoE, Cold, Duration		000000
+Quill Burst	3	Attack, Trigger, Melee, AoE, Physical	Melee	110110
+Rage I	1	Attack, Melee	Melee	110110
+Rage II	4	Attack, Melee	Melee	110110
+Rage III	5	Attack, Melee	Melee	110110
+Rageforged I	4			111111
+Rageforged II	5			111111
+Raging Cry	2	Warcry		000000
+Rakiata's Flow	1	Lineage		111111
+Rapid Attacks I	1	Attack	Attack	111110
+Rapid Attacks II	4	Attack	Attack	111110
+Rapid Casting I	1	Spell	Spell	000001
+Rapid Casting II	4	Spell	Spell	000001
+Rapid Clip	4			000000
+Ratha's Assault	1	Lineage, Ammunition, Projectile		000000
+Rearm I	1	Hazard		000000
+Rearm II	5	Hazard		000000
+Refraction I	2	Buff, Persistent		000000
+Refraction II	3	Buff, Persistent		000000
+Reinforced Totems I	1	Totem		000000
+Reinforced Totems II	1	Totem		000000
+Relentless Stun	5			111111
+Remnant Potency	3	Remnant		000000
+Remnant Potency III	1	Remnant		000000
+Remnant Resonance	5	Remnant		000000
+Rending Apex	1	Attack, Melee, Strike		000000
+Reprieve	3	Trigger, AoE, Duration, Nova		111111
+Resilient Shades I	2			000000
+Resilient Shades II	5			000000
+Retaliate I	2	Attack, Melee	Melee	110110
+Retaliate II	4	Attack, Melee	Melee	110110
+Retreat I	1	Projectile		000111
+Retreat II	3	Projectile		000111
+Retreat III	5	Projectile		000111
+Ricochet I	2	Projectile		000111
+Ricochet II	4	Projectile		000111
+Ricochet III	1	Projectile		000111
+Rigwald's Ferocity	1	Lineage, Attack	Attack	111110
+Rip	3	Attack, Melee, Physical, Duration, Remnant	Melee	110110
+Rising Tempest	2			111111
+Ritualistic Curse	3	AoE, Curse	Curse	000000
+Romira's Requital	1	Lineage, Minion		000000
+Runeforged Blades	1	Attack, Trigger, Projectile, Payoff	Attack	011110
+Runic Extraction	1	Remnant		111111
+Runic Infusion	1	Attack, Physical	Attack	011110
+Rusted Spikes	1			111111
+Sacrificial Lamb I	1	Minion		000000
+Sacrificial Lamb II	3	Minion		000000
+Sacrificial Offering	3			000000
+Salvo	3	Attack, Projectile	Attack	000010
+Sand and Death	4	Attack, Melee, Physical	Melee	110110
+Sandstorm	2	Lightning		000000
+Scouring Flame	1	Fire		111111
+Searing Flame I	2	Fire		111111
+Searing Flame II	3	Fire		111111
+Searing Flame III	4	Fire		111111
+Second Wind I	2			001100
+Second Wind II	4			001100
+Second Wind III	5			001100
+Seismic Upheaval	5			000000
+Selfless Remnants	5	Remnant		000000
+Seraph's Heart	1	Lineage, Buff, Persistent		000000
+Sevira's Devotion	1	Lineage, Attack, Trigger, AoE, Physical, Duration	Attack	111110
+Sevira's Malice	1	Lineage, Payoff		111111
+Sharpened Blades	2	Attack, Melee, Physical	Melee	110110
+Shattering Parry	1	Physical		100000
+Shifting Rapid Casting	5	Spell	Spell	000001
+Shock	1	Lightning		111111
+Shock Conduction I	2	AoE, Lightning		111111
+Shock Conduction II	1	AoE, Lightning		111111
+Shock Siphon	1	Lightning		111111
+Shocking Leap	2	AoE, Duration		000000
+Short Fuse I	2			000000
+Short Fuse II	4			000000
+Silas' Hunger	1	Lineage, Attack, Melee, Strike		010010
+Sin's Lament	1	Lineage, Projectile, Cold		000111
+Sione's Temper	1	Lineage, Spell, Projectile	Projectile	000001
+Sitting Duck	3	Physical		111111
+Skitterbots	5	Trap		000000
+Skittering Stone I	2	Minion, Trigger, Physical, Duration		000000
+Skittering Stone II	4	Minion, Trigger, Physical, Duration		000000
+Slow Potency	1	Spell		111111
+Solerai's Spite	1	Lineage, Spell, Trigger, AoE, Fire, Duration	Spell	000001
+Soul Drain	3			111111
+Spar	1	Attack, Melee	Melee	110110
+Spectral Staggershot	5	Attack, Projectile	Bow	000000
+Spectral Twinshot	5	Attack, Projectile	Bow	000000
+Spectral Volley	4	Attack, Projectile	Bow	000000
+Spell Cascade	1	AoE		000000
+Spell Echo	2	Spell, AoE		000000
+Splinter Totem I	3	Totem		000000
+Splinter Totem II	5	Totem		000000
+Splintering Ice	1	Spell, Attack, Trigger, Projectile, AoE, Cold, Fragment		000000
+Static Shocks	3	Spell, Attack, Trigger, AoE, Sustained, Lightning, Duration, Payoff		111111
+Steadfast I	1	Channelling		110000
+Steadfast II	3	Channelling		110000
+Stoicism I	3		Attack	111110
+Stoicism II	5		Attack	111110
+Stomping Ground	1	Attack, Trigger, AoE		000000
+Stormchain	1	Projectile, Lightning, Chaining	Projectile	000111
+Stormfire	3	Lightning, Fire		111111
+Streamlined Rounds	3	Ammunition, Projectile		000000
+Strong Hearted	3	Buff, Persistent		000000
+Stun I	2			111111
+Stun II	4			111111
+Stunforged	1	Attack, Melee, Strike		010010
+Styrn's Ferocity	1	Lineage, Physical		100000
+Styrn's Mountain	1	Lineage		100000
+Subjugation	5	Buff, Persistent		000000
+Supercritical	3			111111
+Surprise Attack	2			111111
+Swift Affliction I	1	Duration		111111
+Swift Affliction II	3	Duration		111111
+Syzygy	1	Attack, Melee, Slam, Fire		000000
+Tacati's Ire	1	Lineage, Chaos		111111
+Tangmazu's Thurible	1	Lineage, Minion, Persistent		000000
+Tasalio's Rhythm	1	Lineage		000000
+Tawhoa's Tending	1	Lineage, Totem, Trigger, AoE, Physical		000000
+Tear	3	Attack, Melee, Physical	Melee	110110
+Tecrod's Revenge	1	Lineage, Minion, Persistent, Duration		000000
+Tectonic Ground	5	Attack, Melee, Slam, AoE, Duration		000000
+Tectonic Slams	2	Attack, Melee, Slam		000000
+Thornskin I	2	Buff, Persistent		000000
+Thornskin II	4	Buff, Persistent		000000
+Thrill of the Kill I	1	Lightning, Duration		111111
+Thrill of the Kill II	3	Lightning, Duration		111111
+Tireless	1			000000
+Trickster's Shard	1	Lineage, Spell, Trigger, AoE, Duration		000001
+Tul's Avalanche	1	Lineage, Spell, AoE		000000
+Tul's Stillness	1	Lineage, Cold, Chaos		111111
+Uhtred's Augury	1	Lineage		111111
+Uhtred's Constellation	1	Lineage		001100
+Uhtred's Exodus	1	Lineage		111111
+Uhtred's Omen	1	Lineage		111111
+Uhtred's Rite	1	Lineage, Duration		001100
+Unleash	1	Spell		000001
+Unstable Ground	1	Attack, Melee, Slam		000000
+Upheaval	1			000000
+Upwelling I	1	Buff, Persistent		000000
+Upwelling II	1	Buff, Persistent		000000
+Urgent Totems I	2	Totem		000000
+Urgent Totems II	3	Totem		000000
+Urgent Totems III	1	Totem		000000
+Uruk's Smelting	1	Lineage, Physical		000000
+Uul-Netol's Embrace	1	Lineage, Physical, Chaos		111111
+Vampirism	1	Attack, Melee, Strike		010010
+Vanguard I	1			100000
+Vanguard II	3			100000
+Varashta's Blessing	1	Lineage		111111
+Verglas	3	Cold		111111
+Vilenta's Propulsion	1	Lineage, Spell, Projectile	Spell	000001
+Viridi's Lead	1	Lineage		000000
+Vitality I	1	Buff, Persistent		000000
+Vitality II	4	Buff, Persistent		000000
+Volatile Shades	1	Attack, Trigger, AoE, Physical		000000
+Volatility	1	Physical, Chaos		111111
+Volcanic Eruption	2	Attack, Trigger, Melee, Strike, Projectile, AoE, Fire		010010
+Volt	2	Attack, Projectile, Lightning	Projectile	000010
+Vorana's Siege	1	Lineage, AoE		111111
+Vruun's Aftermath	1	Lineage, Warcry		000000
+Vruun's Inevitability	1	Lineage, Attack, Melee, Conditional	Melee	110110
+Warm Blooded	3	Buff, Persistent		000000
+Wasting Hex	3	Spell, Trigger, Chaos, Duration, Curse	Curse	000000
+Wildfire	2	AoE, Fire		111111
+Wildshards I	3	Spell, Projectile	Projectile	000001
+Wildshards II	5	Spell, Projectile	Projectile	000001
+Wind Blades	5	Attack, Melee, Physical	Melee	110110
+Window of Opportunity I	1	Channelling		000000
+Window of Opportunity II	5	Channelling		000000
+Withering Touch	1	Chaos, Duration		111111
+Xibaqua's Rending	1	Lineage, Trigger, AoE, Fire		000000
+Xoph's Pyre	1	Lineage, Fire, Chaos		111111
+Zarokh's Refrain	1	Lineage, Spell, AoE		000000
+Zarokh's Revolt	1	Spell		000001
+Zenith I	1	Spell	Spell	000001
+Zenith II	3	Spell	Spell	000001
+Zerphi's Infamy	1	Lineage, Warcry	Attack	111110

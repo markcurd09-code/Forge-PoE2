@@ -1,0 +1,564 @@
+﻿Contagion	Occult	Spell,AoE,Chaos,Duration,Repeatable	Poison interaction,DoT	-
+Skeletal Sniper	Occult/Other skills	Minion,Persistent,Physical,Fire,Chaos,Undead		-
+Unearth	Occult	Spell,Minion,AoE,Physical,Duration,Repeatable,Undead,Bone		-
+Bone Cage	Occult	Spell,AoE,Physical,Duration,Nova,Repeatable,Bone		-
+Enfeeble	Occult	Spell,AoE,Duration,Curse,Repeatable		-
+Essence Drain	Occult	Spell,Projectile,Chaos,Duration,Repeatable	DoT	-
+Skeletal Arsonist	Occult	Minion,Persistent,Fire,Detonator,Undead		-
+Grim Feast	Occult	Buff,Spell,Minion,Persistent,Remnant		-
+Raging Spirits	Occult	Buff,Minion,Persistent,Fire,Duration,Undead		-
+Ravenous Swarm	Occult	Buff,Minion,Persistent,Physical,Chaos,Duration	Poison,ArmourBreak	-
+Withering Presence	Occult/Unique items	Buff,Persistent,Aura,Chaos,Duration		-
+Bonestorm	Occult	Spell,Projectile,AoE,Physical,Channelling,Bone	Impale	-
+Pain Offering	Occult	Minion,Buff,AoE,Duration		-
+Raise Zombie	Occult	Minion,Physical,Duration,Undead		-
+Skeletal Frost Mage	Occult	Minion,Persistent,Cold,Undead		-
+Bind Spectre	Occult	Minion,Persistent		-
+Detonate Dead	Occult	Spell,AoE,Physical,Fire,Detonator,Repeatable		-
+Profane Ritual	Occult	Spell,AoE,Chaos,Duration,Repeatable	DoT	-
+Vulnerability	Occult	Spell,AoE,Physical,Duration,Curse,Repeatable		-
+Blasphemy	Occult	Buff,Persistent,AoE,Aura,Meta		-
+Cast on Minion Death	Occult	Buff,Minion,Persistent,Trigger,Meta		-
+Barrier Invocation	Occult/Elemental/Quarterstaff	Buff,Persistent,Trigger,Invocation,Meta		-
+Dark Effigy	Occult	Totem,Spell,Projectile,AoE,Chaos,Duration	DoT	-
+Despair	Occult	Spell,AoE,Chaos,Duration,Curse,Repeatable		-
+Skeletal Reaver	Occult	Minion,Persistent,Physical,Undead		-
+Bone Offering	Occult	Minion,Buff,AoE,Physical,Duration,Bone	Impale	-
+Hexblast	Occult	Spell,AoE,Chaos,Payoff,Repeatable		-
+Skeletal Storm Mage	Occult	Minion,Persistent,Lightning,Undead		-
+Soul Extraction	Occult	Spell,AoE,Sustained,Chaos,Duration,Channelling		-
+Skeletal Brute	Occult	Minion,Warcry,Persistent,Physical,Payoff,Undead	Freeze,Stun	-
+Skeletal Cleric	Occult	Minion,Persistent,Undead		-
+Soul Offering	Occult	Minion,Buff,Duration		-
+Cast on Critical	Occult	Buff,Persistent,Trigger,Meta		-
+Sacrifice	Occult	Buff,Minion,Persistent		-
+Escape Shot	Bow	Attack,Trigger,Projectile,AoE,Cold,Fragment	Freeze	80 Cold/100 Cold
+Lightning Arrow	Bow	Attack,Projectile,AoE,Lightning,Chaining,Repeatable		80 Lightning/100 Lightning
+Lightning Rod	Bow	Attack,Projectile,AoE,Sustained,Lightning,Duration,Repeatable		100 Lightning
+Poisonburst Arrow	Bow	Attack,Projectile,AoE,Chaos,Duration,Repeatable	Poison	-
+Freezing Salvo	Bow	Attack,Projectile,AoE,Cold,Repeatable		80 Cold
+Snipe	Bow	Attack,Projectile,AoE,Cold,Channelling,Payoff,Repeatable	Freeze	100 Cold
+Stormcaller Arrow	Bow	Attack,Projectile,AoE,Lightning,Duration,Repeatable	Shock	80 Lightning/100 Lightning
+Vine Arrow	Bow	Attack,Projectile,AoE,Chaos,Duration,Repeatable,Plant	Poison interaction,DoT	-
+Plague Bearer	Bow/Dagger & Trap	Buff,Persistent,AoE,Physical,Chaos,Nova	Poison	-
+Alchemist's Boon	Bow/Spear	Buff,Persistent,Aura		-
+Wind Dancer	Bow/Spear	Buff,Attack,Persistent,Trigger,AoE,Staged		-
+Herald of Ice	Bow/Quarterstaff/Primal/Unique items	Buff,Attack,Persistent,AoE,Cold,Herald,Payoff		-
+Herald of Thunder	Bow/Spear/Crossbow/Quarterstaff/Unique items	Buff,Attack,Persistent,AoE,Lightning,Herald,Payoff	Shock	-
+Electrocuting Arrow	Bow	Attack,Projectile,AoE,Lightning,Duration,Repeatable		80 Lightning
+Ice Shot	Bow	Attack,Projectile,Cold,Repeatable		80 Cold/100 Cold
+Toxic Growth	Bow	Attack,Projectile,AoE,Chaos,Repeatable,Plant	Poison interaction	-
+Barrage	Bow/Spear	Spell,Buff		-
+Gas Arrow	Bow	Attack,Projectile,AoE,Fire,Chaos,Duration,Repeatable	Poison	100 Fire
+Sniper's Mark	Bow	Mark,Duration		-
+Voltaic Mark	Bow	Mark,Buff,Lightning,Duration		-
+Freezing Mark	Bow/Quarterstaff	Mark,Buff,Cold,Duration	Freeze	-
+Herald of Plague	Bow/Dagger & Trap	Buff,Persistent,Chaos,Herald	Poison	-
+Projected Mirage	Bow/Spear	Buff,Persistent,Trigger,Duration,Meta		-
+Combat Frenzy	Bow/Sword/Spear	Buff,Persistent	Freeze	-
+Detonating Arrow	Bow	Attack,Projectile,AoE,Fire,Channelling,Detonator,Staged,Repeatable		-
+Ice-Tipped Arrows	Bow	Spell,Attack,Buff,Trigger,Projectile,AoE,Cold,Duration,Fragment		-
+Rain of Arrows	Bow	Attack,Projectile,AoE,Sustained		-
+Shockchain Arrow	Bow	Attack,Projectile,AoE,Lightning,Duration,Chaining,Payoff,Repeatable	Shock	80 Lightning/100 Lightning
+Tornado Shot	Bow	Attack,Projectile,AoE,Physical,Duration,Repeatable,Wind	DoT	-
+Magnetic Salvo	Bow	Attack,Projectile,AoE,Lightning		80 Lightning/100 Lightning
+Spiral Volley	Bow	Attack,Projectile,Sustained		-
+Toxic Domain	Bow	Buff,Attack,AoE,Physical,Chaos,Duration,Plant		-
+Rhoa Mount	Bow/Spear	Minion,Buff,Companion,Persistent	Stun	-
+Trinity	Bow/Spear/Primal	Buff,Persistent,Lightning,Cold,Fire		-
+Bloodied Blade	Sword	Attack,Sword,Melee,Strike,AoE,Physical,Channelling	Bleed,Parry	-
+Charged Slash	Sword	Attack,Sword,Melee,Strike,Projectile,AoE,Lightning	Shock	75 Lightning/100 Lightning
+Engage	Sword	Attack,Sword,Melee,Strike,AoE,Payoff	Stun,Parry	-
+Sand Scour	Sword	Attack,Sword,Melee,Strike,AoE,Sustained,Duration,Channelling	Stun	-
+Earthrend	Sword	Attack,Sword,Trigger,Melee,AoE,Sustained,Duration		-
+Haemorrhage	Sword	Attack,Sword,Melee,Strike,AoE,Physical,Payoff	Bleed	-
+Intimidate	Sword	Warcry,Attack,Trigger,Melee,AoE,Nova		-
+Arcane Parry	Sword	Buff,Attack,Persistent,Trigger,Melee,AoE,Physical,Duration	Parry	-
+Seething Metal	Sword	Attack,Buff,Sword,Persistent,Trigger,Projectile,AoE,Duration		-
+Herald of Blood	Sword/Spear	Buff,Attack,Persistent,AoE,Physical,Herald,Payoff	Bleed	-
+War Banner	Sword/Crossbow	Banner,Buff,Persistent,AoE,Aura,Duration,Conditional		-
+Blade Plunge	Sword	Attack,Sword,Trigger,Melee,AoE,Sustained,Physical,Duration,Channelling		-
+Perforate	Sword	Attack,Sword,Melee,Strike,AoE,Sustained,Physical,Duration	Bleed	-
+Rending Dash	Sword/Other skills	Attack,Sword,Melee,AoE,Physical,Travel,Payoff		-
+Cyclone	Sword	Attack,Sword,Melee,Strike,AoE,Sustained,Duration,Channelling,Wind		-
+Skewer	Sword	Attack,Sword,Melee,Strike,Physical,Travel	Stun	-
+Slicing Winds	Sword	Spell,Attack,Buff,Sword,AoE,Physical,Duration,Conditional		-
+Defiance Banner	Sword/Crossbow	Banner,Buff,Persistent,AoE,Aura,Duration,Conditional		-
+Overwhelming Presence	Sword/Mace/Crossbow/Primal	Buff,Persistent,Aura	Stun	-
+Blade Conduit	Sword	Attack,Sword,AoE,Lightning,Duration,Nova	Shock	100 Lightning
+Echoing Strikes	Sword	Spell,Buff,Sword,Conditional		-
+Gladiator's Prowess	Sword	Attack,Sword,Melee,Strike,AoE,Sustained,Physical,Duration,Channelling	Bleed,Stun,Parry	-
+Bloodhound's Mark	Sword/Spear	Mark,Attack,Trigger,AoE,Physical,Duration,Payoff	Stun	-
+Eviscerate	Sword	Attack,Sword,Melee,Strike,AoE,Physical,Conditional		-
+Worldcutter	Sword	Attack,Sword,Melee,Strike,AoE,Duration,Channelling,Staged		-
+Rain of Steel	Sword	Attack,Sword,Trigger,Melee,Projectile,AoE,Sustained,Duration,Conditional	Stun	-
+Sandblast	Sword	Attack,Sword,Melee,Strike,AoE,Sustained,Physical,Duration,Conditional		-
+Shock and Awe	Sword	Spell,Attack,Buff,Sword,Projectile,Lightning,Duration,Conditional	Shock	-
+Berserk	Sword/Mace	Buff,Persistent		-
+Dread Banner	Sword/Mace/Crossbow	Banner,Buff,Persistent,AoE,Aura,Duration,Conditional		-
+Ethereal Knives	Dagger & Trap	Attack,Projectile,Physical,Chaos	Impale	-
+Freezing Trap	Dagger & Trap	Attack,Trigger,Trap,Projectile,AoE,Cold,Hazard,Fragment	Freeze,Impale	100 Cold
+Shroud	Dagger & Trap	Attack,Melee,AoE,Duration,Travel		-
+Viper Strike	Dagger & Trap	Attack,Trigger,Melee,Strike,AoE,Chaos	Poison	-
+Blade of Night	Dagger & Trap	Attack,Trigger,Melee,Strike,AoE,Duration,Remnant		-
+Concussive Trap	Dagger & Trap	Attack,Trigger,Trap,AoE,Duration,Payoff,Hazard,Wind	Ignite,Freeze,Stun	-
+Pestilent Volley	Dagger & Trap	Attack,Projectile,AoE,Chaos,Duration,Payoff	Poison	100 Fire
+Jagged Edge	Dagger & Trap	Buff,Persistent,Duration	Impale	-
+Scrap Collector	Dagger & Trap	Buff,Persistent,Remnant		-
+Ghost Dance	Dagger & Trap/Quarterstaff	Buff,Persistent		-
+Cobra Lash	Dagger & Trap	Attack,Projectile,Chaos	Poison	-
+Fire Trap	Dagger & Trap	Attack,Trigger,Trap,AoE,Fire,Detonator,Hazard	Ignite	100 Fire
+Shadow Assault	Dagger & Trap	Attack,Melee,Strike,AoE,Duration		-
+Whispers of the Damned	Dagger & Trap	Warcry,AoE,Chaos,Duration,Nova		-
+Poison Trap	Dagger & Trap	Attack,Trigger,Trap,AoE,Fire,Chaos,Duration,Hazard	Poison	100 Fire
+Shadow Extraction	Dagger & Trap	Attack,Melee,Strike,AoE,Duration		-
+Whirling Blades	Dagger & Trap	Attack,Projectile,Physical	Impale	-
+Grim Bargain	Dagger & Trap	Buff,Persistent		-
+Trail of Caltrops	Dagger & Trap/Spear	Attack,Buff,Persistent,Trigger,Projectile,AoE,Physical,Duration,Hazard		-
+Detonate	Dagger & Trap	Trap,Detonator		-
+Duplicity	Dagger & Trap	Attack,Trigger,Melee,AoE,Duration,Channelling,Remnant	Stun	-
+Electrocution Trap	Dagger & Trap	Attack,Trigger,Trap,AoE,Lightning,Hazard	Impale	100 Lightning
+Viper's Bite	Dagger & Trap	Attack,Melee,Strike,AoE,Chaos	Poison	-
+Blade Vortex	Dagger & Trap	Attack,AoE,Sustained,Physical,Duration,Channelling	Impale	-
+Contingency Plan	Dagger & Trap	Buff,Trap,Duration		-
+Null Trap	Dagger & Trap	Attack,Trigger,Trap,AoE,Chaos,Duration,Remnant,Hazard		100 Chaos
+Cluster Trap	Dagger & Trap	Attack,Trigger,Trap,Projectile,AoE,Physical,Hazard	Impale	-
+Eclipse	Dagger & Trap	Spell,Buff,Conditional		-
+Nightmare	Dagger & Trap	Attack,Melee,Strike,AoE,Duration,Conditional		-
+Weaver's Trap	Dagger & Trap	Attack,Trap,Hazard,Meta		-
+Cloak of Darkness	Dagger & Trap	Buff,Persistent		-
+Boneshatter	Mace	Attack,Melee,Strike,AoE	Stun	-
+Earthquake	Mace	Attack,Melee,Slam,AoE		-
+Molten Forge	Mace	Attack,Trigger,Melee,Slam,AoE,Sustained,Fire,Duration	Ignite	30 Fire
+Rolling Slam	Mace	Attack,Melee,Slam,AoE	Stun	-
+Armour Breaker	Mace	Attack,Melee,Strike,AoE,Physical		-
+Infernal Cry	Mace	Attack,Warcry,Trigger,AoE,Fire,Duration,Nova		100 Fire
+Shield Charge	Mace	Blocking,Attack,Melee,AoE,Physical,Channelling,Travel		-
+Shockwave Totem	Mace/Primal	Attack,Totem,Melee,Slam,AoE,Duration,Nova		-
+Iron Ward	Mace	Buff,Persistent,AoE,Physical,Nova		-
+Magma Barrier	Mace	Buff,Attack,Persistent,Trigger,Melee,AoE,Fire		-
+Scavenged Plating	Mace	Buff,Persistent,Physical,Duration		-
+Herald of Ash	Mace/Primal/Unique items	Attack,Buff,Persistent,AoE,Fire,Herald	Ignite	-
+Molten Blast	Mace	Attack,Projectile,AoE,Fire		60 Fire/100 Fire
+Perfect Strike	Mace	Attack,Melee,Strike,AoE,Fire,Channelling		40 Fire/80 Fire
+Resonating Shield	Mace	Blocking,Attack,Melee,AoE,Sustained,Physical,Channelling		-
+Earthshatter	Mace	Attack,Melee,Slam,AoE,Duration		-
+Leap Slam	Mace	Attack,Melee,Slam,AoE,Travel,Payoff		-
+Shield Wall	Mace	Attack,Melee,AoE,Physical,Duration		-
+Volcanic Fissure	Mace	Attack,Melee,Slam,AoE,Sustained,Fire,Duration		80 Fire
+Time of Need	Mace/Primal	Buff,Persistent		-
+Forge Hammer	Mace	Attack,Melee,Slam,AoE,Fire,Duration		30 Fire/100 Fire
+Fortifying Cry	Mace	Warcry,Attack,Trigger,Melee,AoE,Physical,Duration,Nova		-
+Sunder	Mace	Attack,Melee,Slam,AoE,Duration,Payoff		-
+Seismic Cry	Mace	Warcry,AoE,Physical,Nova	Stun	-
+Stampede	Mace	Attack,Melee,Slam,AoE,Duration,Travel		-
+Supercharged Slam	Mace	Attack,Melee,Slam,AoE,Channelling,Staged		-
+Ancestral Cry	Mace	Warcry,Attack,Buff,Trigger,Melee,Slam,Projectile,AoE,Fire,Duration,Nova,Conditional	Ignite	-
+Ancestral Warrior Totem	Mace	Totem,Attack,Melee,AoE,Duration,Conditional,Meta		-
+Hammer of the Gods	Mace	Attack,Melee,Slam,AoE,Duration,Conditional	Stun	-
+Flame Wall	Elemental	Spell,AoE,Fire,Duration,Repeatable	Ignite	-
+Frost Bomb	Elemental	Spell,AoE,Cold,Duration,Orb,Remnant		-
+Ice Nova	Elemental	Spell,AoE,Cold,Duration,Nova,Repeatable		-
+Spark	Elemental	Spell,Projectile,Lightning,Duration,Repeatable		-
+Fireball	Elemental	Spell,Projectile,AoE,Fire,Repeatable		-
+Frost Darts	Elemental	Spell,Projectile,AoE,Cold,Payoff,Repeatable	Freeze	-
+Living Bomb	Elemental	Spell,AoE,Fire,Duration,Remnant		-
+Snap	Elemental	Spell,AoE,Lightning,Cold,Fire,Payoff,Remnant,Repeatable	Shock,Ignite,Freeze	-
+Arctic Armour	Elemental	Buff,Spell,Persistent,Sustained,Cold,Staged		-
+Convalescence	Elemental	Spell,Buff,Persistent,Duration		-
+Mana Remnants	Elemental	Buff,Persistent,Remnant		-
+Spirits of Solerai	Elemental	Spell,Buff,Persistent,AoE,Fire,Duration		-
+Arc	Elemental	Spell,Projectile,Lightning,Chaining,Repeatable		-
+Ember Fusillade	Elemental	Spell,Projectile,AoE,Fire,Duration,Repeatable		-
+Frostbolt	Elemental	Spell,Projectile,AoE,Cold,Repeatable		-
+Orb of Storms	Elemental	Spell,AoE,Sustained,Lightning,Duration,Chaining,Orb,Remnant,Repeatable		-
+Elemental Weakness	Elemental	Spell,AoE,Lightning,Cold,Fire,Duration,Curse,Repeatable		-
+Mana Tempest	Elemental	Spell,Buff,Lightning,Storm		-
+Temporal Chains	Elemental	Spell,AoE,Duration,Curse,Repeatable		-
+Blink	Elemental	Buff,Spell,Persistent,Travel		-
+Siphon Elements	Elemental	Buff,Persistent,Lightning,Cold,Fire,Remnant	Shock,Ignite,Freeze	-
+Elemental Invocation	Elemental/Quarterstaff	Buff,Persistent,Trigger,Lightning,Cold,Fire,Invocation,Meta	Shock,Ignite,Freeze	-
+Frost Wall	Elemental	Spell,AoE,Cold,Duration		-
+Incinerate	Elemental	Spell,AoE,Sustained,Fire,Duration,Channelling	Ignite	-
+Lightning Warp	Elemental	Spell,AoE,Lightning,Duration,Remnant,Repeatable	Shock	-
+Ball Lightning	Elemental	Spell,Projectile,AoE,Sustained,Lightning,Duration,Chaining,Repeatable	Ignite	-
+Comet	Elemental	Spell,AoE,Cold,Repeatable		-
+Firestorm	Elemental	Spell,AoE,Sustained,Fire,Duration,Repeatable,Storm		-
+Eye of Winter	Elemental	Spell,Projectile,Cold		-
+Flameblast	Elemental	Spell,AoE,Fire,Channelling,Nova,Staged		-
+Lightning Conduit	Elemental	Spell,AoE,Lightning,Payoff	Shock	-
+Archmage	Elemental	Buff,Persistent,Lightning		-
+Cast on Elemental Ailment	Elemental	Buff,Persistent,Trigger,Lightning,Cold,Fire,Meta	Shock,Ignite,Freeze	-
+Elemental Conflux	Elemental	Buff,Persistent,Lightning,Cold,Fire,Duration		-
+Disengage	Spear	Attack,Melee,Strike,AoE,Travel	Parry	-
+Explosive Spear	Spear	Attack,Projectile,AoE,Fire,Duration,Detonator,Repeatable	Ignite	60 Fire/100 Fire
+Twister	Spear	Attack,Projectile,AoE,Duration,Repeatable,Wind		-
+Whirling Slash	Spear	Attack,Melee,Strike,AoE,Staged,Wind		-
+Cull The Weak	Spear	Attack,Melee,Strike,AoE		-
+Fangs of Frost	Spear	Attack,Melee,Strike,AoE,Cold,Duration	Parry	80 Cold/100 Cold
+Lightning Spear	Spear	Attack,Projectile,AoE,Lightning,Repeatable		80 Lightning/100 Lightning
+Rake	Spear	Attack,Melee,Strike,AoE,Physical	Bleed	-
+Rapid Assault	Spear	Attack,Melee,Strike,AoE,Physical,Duration	Bleed	-
+Spearfield	Spear	Attack,Melee,AoE,Sustained,Duration,Hazard		-
+Storm Lance	Spear	Attack,Projectile,AoE,Sustained,Lightning,Duration,Repeatable	Shock	30 Lightning/100 Lightning
+Blood Hunt	Spear	Attack,Melee,Strike,AoE,Physical,Payoff	Bleed	-
+Blood Rage	Spear	Buff,Conditional		-
+Glacial Lance	Spear	Attack,Projectile,AoE,Cold,Duration,Repeatable		80 Cold/100 Cold
+Tame Beast	Spear	Minion,Companion,Persistent,Duration		-
+Primal Strikes	Spear	Attack,Melee,Strike,AoE,Lightning,Payoff	Shock	40 Lightning/60 Lightning/100 Lightning
+Thunderous Leap	Spear	Attack,Melee,Slam,AoE,Lightning,Detonator,Travel		70 Lightning
+Elemental Sundering	Spear	Attack,Melee,AoE,Lightning,Cold,Fire,Nova,Payoff	Shock,Ignite,Freeze	100 Cold/100 Fire/100 Lightning
+Whirlwind Lance	Spear	Attack,Projectile,AoE,Duration,Repeatable,Wind		-
+Spear of Solaris	Spear	Attack,Projectile,AoE,Sustained,Fire,Conditional	Shock,Ignite,Freeze	75 Fire/100 Fire
+Wind Serpent's Fury	Spear	Attack,Melee,AoE,Sustained,Conditional,Wind		-
+Armour Piercing Rounds	Crossbow	Attack,Ammunition,Projectile,Physical	ArmourBreak	-
+Explosive Grenade	Crossbow	Attack,Projectile,AoE,Grenade,Fire,Detonator		80 Fire
+Fragmentation Rounds	Crossbow	Attack,Ammunition,Projectile,AoE,Payoff,Merging	Freeze	-
+Permafrost Bolts	Crossbow	Attack,Ammunition,Projectile,AoE,Cold,Merging	Freeze	80 Cold
+Flash Grenade	Crossbow	Attack,Projectile,AoE,Grenade	Stun	-
+High Velocity Rounds	Crossbow	Attack,Ammunition,Projectile,Physical,Duration,Payoff		-
+Incendiary Shot	Crossbow	Attack,Ammunition,Projectile,AoE,Fire,Merging	Ignite	80 Fire
+Attrition	Crossbow	Buff,Persistent		-
+Galvanic Rounds	Crossbow	Attack,Ammunition,Projectile,AoE,Lightning		70 Lightning/100 Lightning
+Ice Shards	Crossbow	Attack,Ammunition,Projectile,AoE,Sustained,Cold,Duration,Hazard		60 Cold/100 Cold
+Rapid Shot	Crossbow	Attack,Ammunition,Projectile,Fire		60 Fire
+Gas Grenade	Crossbow	Attack,Projectile,AoE,Grenade,Fire,Chaos,Duration	Poison	100 Fire
+Artillery Ballista	Crossbow	Attack,Totem,Projectile,AoE,Sustained,Duration		-
+Explosive Shot	Crossbow	Attack,Ammunition,Projectile,AoE,Fire,Detonator		30 Fire/80 Fire
+Glacial Bolt	Crossbow	Attack,Ammunition,Projectile,AoE,Cold,Duration		60 Cold/100 Cold
+Voltaic Grenade	Crossbow	Attack,Projectile,AoE,Grenade,Lightning,Duration		80 Lightning
+Shard Scavenger	Crossbow	Buff,Persistent,Physical,Lightning,Cold,Fire,Duration	Shock,Ignite,Freeze	-
+Oil Grenade	Crossbow	Attack,Projectile,AoE,Grenade,Fire,Duration	Ignite	100 Fire
+Shockburst Shards	Crossbow	Attack,Ammunition,Projectile,Lightning,Chaining,Payoff,Merging		60 Lightning/100 Lightning
+Siege Ballista	Crossbow	Attack,Totem,Projectile,AoE,Sustained,Fire,Duration,Repeatable		60 Fire/100 Fire
+Emergency Reload	Crossbow	Buff		-
+Hailstorm Rounds	Crossbow	Attack,Ammunition,Projectile,AoE,Sustained,Cold		80 Cold
+Mortar Cannon	Crossbow	Totem,Grenade,Duration,Meta		-
+Stormblast Bolts	Crossbow	Attack,Ammunition,Projectile,AoE,Lightning,Duration		60 Lightning/100 Lightning
+Cluster Grenade	Crossbow	Attack,Projectile,AoE,Grenade,Fire		20 Fire/40 Fire
+Plasma Blast	Crossbow	Attack,Ammunition,Projectile,AoE,Lightning,Channelling		80 Lightning/100 Lightning
+Siege Cascade	Crossbow	Attack,Ammunition,Projectile,AoE,Sustained		-
+Charge Regulation	Crossbow/Quarterstaff	Buff,Persistent		-
+Falling Thunder	Quarterstaff	Attack,Melee,Slam,Projectile,AoE,Lightning		60 Lightning/100 Lightning
+Frozen Locus	Quarterstaff	Attack,Melee,AoE,Cold,Duration		100 Cold
+Glacial Cascade	Quarterstaff	Attack,Melee,AoE,Cold,Payoff	Freeze	80 Cold/100 Cold
+Killing Palm	Quarterstaff	Attack,Melee,Strike,AoE,Physical		-
+Staggering Palm	Quarterstaff	Attack,Buff,Melee,Strike,Projectile,AoE,Physical,Duration,Wind	Stun	-
+Tempest Bell	Quarterstaff	Attack,Melee,AoE,Sustained,Duration,Conditional		-
+Wind Blast	Quarterstaff	Attack,Melee,AoE,Wind		-
+Ice Strike	Quarterstaff	Attack,Melee,Strike,AoE,Cold		80 Cold
+Tempest Flurry	Quarterstaff	Attack,Melee,Strike,AoE,Lightning	Shock	60 Lightning/100 Lightning
+Vaulting Impact	Quarterstaff	Attack,Melee,Slam,AoE,Physical,Duration,Travel,Payoff		-
+Siphoning Strike	Quarterstaff	Attack,Melee,Strike,AoE,Lightning,Payoff	Shock	100 Lightning
+Storm Wave	Quarterstaff	Attack,Melee,AoE,Lightning		80 Lightning
+Wave of Frost	Quarterstaff	Attack,Melee,AoE,Cold	Freeze	80 Cold
+Lingering Illusion	Quarterstaff	Buff,Persistent,Duration,Remnant		-
+Charged Staff	Quarterstaff	Spell,Attack,Buff,AoE,Lightning,Duration,Conditional		-
+Hand of Chayula	Quarterstaff	Attack,Melee,Strike,AoE,Chaos,Meta		73 Chaos
+Mantra of Destruction	Quarterstaff	Spell,Buff,Chaos,Conditional		-
+Shattering Palm	Quarterstaff	Attack,Trigger,Melee,Strike,AoE,Cold		60 Cold/100 Cold
+Whirling Assault	Quarterstaff	Attack,Melee,Strike,AoE		-
+Flicker Strike	Quarterstaff	Attack,Melee,Strike,AoE		-
+Gathering Storm	Quarterstaff	Attack,Melee,AoE,Lightning,Duration,Channelling,Travel	Shock	20 Lightning/70 Lightning/100 Lightning
+Cast on Dodge	Quarterstaff	Buff,Persistent,Trigger,Meta		-
+Reaper's Invocation	Quarterstaff	Buff,Persistent,Trigger,Invocation,Meta		-
+Entangle	Primal	Spell,AoE,Sustained,Physical,Duration,Repeatable,Plant		-
+Furious Slam	Primal	Attack,Shapeshift,Bear,Melee,Slam,AoE,Duration		-
+Lunar Assault	Primal	Attack,Shapeshift,Werewolf,Melee,Strike,AoE,Cold		80 Cold
+Volcano	Primal	Spell,Projectile,AoE,Sustained,Fire,Duration,Channelling		-
+Rolling Magma	Primal	Attack,Shapeshift,Wyvern,Projectile,AoE,Fire,Detonator		100 Fire
+Wing Blast	Primal	Attack,Shapeshift,Wyvern,Melee,AoE,Wind	Stun	-
+Pounce	Primal	Attack,Minion,Shapeshift,Werewolf,Trigger,Melee,Slam,AoE,Mark,Duration,Travel,Meta		-
+Briarpatch	Primal	Buff,Spell,Persistent,AoE,Sustained,Physical,Duration,Plant		-
+Savage Fury	Primal	Buff,Persistent,Duration		-
+Fury of the Mountain	Primal	Attack,Shapeshift,Bear,Melee,Slam,AoE,Sustained,Fire,Duration,Channelling		80 Fire
+Thunderstorm	Primal	Spell,AoE,Sustained,Lightning,Duration,Storm	Shock,Freeze	-
+Arctic Howl	Primal	Warcry,Shapeshift,Buff,Werewolf,AoE,Cold,Duration,Nova	Freeze	-
+Devour	Primal	Attack,Shapeshift,Wyvern,Melee,Slam,AoE		-
+Ferocious Roar	Primal	Warcry,Shapeshift,Bear,AoE,Nova,Meta	ArmourBreak	-
+Spell Totem	Primal	Totem,Spell,Duration,Conditional,Meta		-
+Cross Slash	Primal	Attack,Shapeshift,Werewolf,Melee,AoE		-
+Barkskin	Primal	Buff,Persistent,Duration		-
+Wolf Pack	Primal	Minion,Companion,Persistent,Physical,Pack		-
+Oil Barrage	Primal	Attack,Shapeshift,Wyvern,Projectile,AoE,Sustained,Duration,Channelling		-
+Thrashing Vines	Primal	Spell,AoE,Sustained,Physical,Duration,Plant		-
+Rampage	Primal	Attack,Shapeshift,Bear,Melee,Slam,AoE,Sustained,Channelling,Travel		-
+Tornado	Primal	Spell,AoE,Physical,Lightning,Cold,Fire,Duration,Wind,Storm	DoT	-
+Walking Calamity	Primal	Attack,Shapeshift,Buff,Bear,Trigger,AoE,Fire,Duration,Conditional		-
+Lunar Blessing	Primal	Warcry,Attack,Shapeshift,Buff,Werewolf,Trigger,AoE,Cold,Duration		-
+Flame Breath	Primal	Attack,Shapeshift,Wyvern,AoE,Sustained,Fire,Duration,Channelling,Detonator		100 Fire
+Eternal Rage	Primal	Buff,Persistent		-
+Feral Invocation	Primal	Buff,Persistent,Invocation,Meta		-
+Parry	Basic actions	Blocking,Attack,Melee,AoE,Physical,Duration,Channelling	Stun,Parry	-
+Parry	Basic actions	Blocking,Attack,Sword,Melee,AoE,Physical,Duration,Channelling	Stun,Parry	-
+Axe Slash	Basic actions	Attack,Melee,Strike,AoE		-
+Mace Strike	Basic actions	Attack,Melee,Strike,AoE		-
+Sword Slash	Basic actions	Attack,Sword,Melee,Strike,AoE,Sustained,Duration		-
+Bow Shot	Basic actions	Attack,Projectile,Repeatable		-
+Claw Stab	Basic actions	Attack,Melee,Strike,AoE		-
+Crossbow Shot	Basic actions	Attack,Ammunition,Projectile		-
+Dagger Stab	Basic actions	Attack,Melee,Strike,AoE		-
+Flail Strike	Basic actions	Attack,Melee,Strike,AoE		-
+Quarterstaff Strike	Basic actions	Attack,Melee,Strike,AoE		-
+Spear Stab	Basic actions	Attack,Melee,Strike,AoE		-
+Spear Throw	Basic actions	Attack,Projectile,AoE,Repeatable		-
+Punch	Basic actions	Attack,Melee,Strike,AoE		-
+Raise Shield	Basic actions	Blocking,Attack,Melee,AoE,Physical,Channelling	Stun	-
+Shrapnel Trap	Basic actions	Attack,Trigger,Trap,AoE,Hazard	Impale	-
+Abyssal Pact	Item skills	Spell,Minion,AoE,Physical,Repeatable		-
+Unleash	Item skills	Spell,Buff		-
+Bone Blast	Item skills	Spell,AoE,Physical,Duration,Repeatable,Bone	Bleed	-
+Chaos Bolt	Item skills	Spell,Projectile,Chaos,Repeatable		-
+Coiling Bolts	Item skills	Spell,Projectile,Physical,Chaos,Repeatable		-
+Crushing Earth	Item skills	Spell,Projectile,AoE,Physical,Duration,Channelling,Staged		-
+Dark Pact	Item skills	Spell,Minion,AoE,Chaos,Nova,Repeatable		-
+Discipline	Item skills	Buff,Persistent,Aura		-
+Enervating Nova	Item skills	Spell,AoE,Lightning,Duration,Nova,Repeatable		-
+Feast of Flesh	Item skills	Spell,Buff,AoE,Nova,Repeatable		-
+Firebolt	Item skills	Spell,Projectile,AoE,Fire,Repeatable		-
+Burning Effigy	Item skills	Totem,Spell,Projectile,AoE,Fire,Duration	Ignite	-
+Freezing Shards	Item skills	Spell,Projectile,Cold,Repeatable		-
+Fulmination	Item skills	Buff,Persistent,Aura,Lightning	Shock	-
+Galvanic Field	Item skills	Buff,Spell,AoE,Sustained,Lightning,Duration,Chaining,Orb	Shock	-
+Heart of Ice	Item skills	Spell,Buff,Persistent,Aura,Cold		-
+Malice	Item skills	Buff,Persistent,Aura,Duration		-
+Maligaro's Extraction	Item skills	Attack,Projectile,AoE,Physical,Channelling	Impale	-
+Mana Drain	Item skills	Spell		-
+Mirror of Refraction	Item skills	Buff,Persistent,Duration		-
+Power Siphon	Item skills	Spell,Physical		-
+Purity of Fire	Item skills	Buff,Persistent,Aura,Fire		-
+Purity of Ice	Item skills	Buff,Persistent,Aura,Cold		-
+Purity of Lightning	Item skills	Buff,Persistent,Aura,Lightning		-
+Reap	Item skills	Spell,AoE,Physical,Duration		-
+Release Toxins	Item skills	Attack,Trigger,AoE,Fire,Chaos,Duration	Poison	100 Fire
+Shard of Winter	Item skills	Spell,Trigger,Projectile,AoE,Cold,Duration,Repeatable,Fragment	Freeze	-
+Sigil of Power	Item skills	Spell,AoE,Duration,Staged		-
+Skeletal Warrior	Item skills	Minion,Persistent,Physical,Undead		-
+Solar Orb	Item skills	Spell,AoE,Sustained,Fire,Duration,Orb,Repeatable	Ignite	-
+Soulrend	Item skills	Spell,Projectile,Chaos,Duration,Repeatable	DoT	-
+Spellslinger	Item skills	Buff,Persistent,Trigger,Invocation,Meta		-
+Spiralling Conspiracy	Item skills	Minion,Persistent,AoE,Physical,Chaos,Duration	DoT	-
+Consecrate	Item skills	Spell,AoE,Duration,Nova		-
+Transience	Item skills	Buff,Persistent,Aura		-
+Conduit	Item skills	Attack,Trigger,AoE,Lightning,Chaining		100 Lightning
+Volatile Dead	Item skills	Spell,AoE,Fire,Duration,Repeatable	Ignite	-
+Wither	Item skills	Spell,AoE,Chaos,Duration,Channelling		-
+Animus Exchange	Kalguuran	Spell		-
+Animus Splinters	Kalguuran	Meta		-
+Conductive Runes	Kalguuran	Attack,AoE,Lightning,Duration,Hazard		100 Lightning
+Fragments Of The Past	Kalguuran	Attack,Trigger,Projectile,AoE,Sustained,Cold,Duration,Fragment		100 Cold
+Leylines	Kalguuran	Buff,Persistent,AoE		-
+Remnants of Kalguur	Kalguuran	Buff,Persistent,Remnant		-
+Bitter Dead	Kalguuran	Spell,AoE,Cold,Duration,Repeatable	DoT	-
+Detonate Living	Kalguuran	Spell,AoE,Physical,Repeatable		-
+Eternal March	Kalguuran	Spell,Minion		-
+Explosive Transmutation	Kalguuran	Buff,Spell,Persistent,Trigger,AoE,Physical,Lightning,Cold,Fire,Chaos		-
+Frostflame Nova	Kalguuran	Spell,AoE,Cold,Fire,Nova,Repeatable	Ignite,Freeze	-
+Grim Pillars	Kalguuran	Spell,AoE,Cold,Duration,Nova		-
+Hollow Shell	Kalguuran	Spell,Buff,AoE,Duration,Nova		-
+Powered by Verisium	Kalguuran	Spell,Repeatable		-
+Rain of Blades	Kalguuran	Attack,Buff,Trigger,AoE,Duration		-
+Refutation	Kalguuran	Buff,Spell,Duration,Repeatable	Stun,Parry	-
+Repulsion	Kalguuran	Spell,Attack,Trigger,AoE,Physical,Duration,Curse,Repeatable	Stun	-
+Runic Reprieve	Kalguuran	Blocking,Spell,Channelling	Stun	-
+Skyfall	Kalguuran	Spell,Minion,AoE,Physical,Cold,Duration,Conditional,Repeatable		-
+Triskelion Cascade	Kalguuran	Spell,Buff		-
+Verisium Manifestations	Kalguuran	Buff,Minion,Persistent,Duration		-
+Voltaic Barrier	Kalguuran	Attack,Trigger,AoE,Lightning,Duration,Chaining		100 Lightning
+Wardbound Minions	Kalguuran	Spell,Minion,Cold,Duration		-
+Ancestral Spirits	Ascendancy	Minion,Trigger,Duration		-
+Apocalypse	Ascendancy	Buff,Spell,Trigger,AoE,Lightning,Cold,Fire,Duration,Conditional,Storm		-
+Archon of Chayula	Ascendancy	Buff,Attack,Trigger,AoE,Sustained,Physical,Chaos,Duration,Conditional,Storm		-
+Align Fate	Ascendancy	Buff,Persistent		-
+Bloodstalker	Ascendancy	Spell,Attack,Trigger,Projectile,AoE,Duration		-
+Ruzhan's Gambit	Ascendancy	Command,Projectile,AoE,Fire,Duration,Hazard		-
+Ruzhan's Fury	Ascendancy	Command,Projectile,AoE,Fire		-
+Ruzhan's Reckoning	Ascendancy	Command,AoE,Fire		-
+Kelari's Deception	Ascendancy	Command,AoE,Physical,Duration		-
+Kelari's Judgement	Ascendancy	Command,AoE,Physical,Channelling		-
+Navira's Well	Ascendancy	Command,Duration		-
+Navira's Fracturing	Ascendancy	Command,AoE,Cold		-
+Navira's Oasis	Ascendancy	Command,AoE,Duration		-
+Kelari's Malediction	Ascendancy	Minion,Persistent,Command,Duration		-
+Elemental Expression	Ascendancy	Attack,Trigger,Projectile,AoE,Lightning,Cold,Fire,Chaining		100 Fire/100 Cold/100 Lightning
+Elemental Storm	Ascendancy	Spell,Trigger,AoE,Lightning,Cold,Fire,Duration,Orb		-
+Encase in Jade	Ascendancy	Spell,Buff,Physical,Duration		-
+Virtuous Barrier	Ascendancy	Buff,Persistent		-
+Meditate	Ascendancy	Spell,Channelling		-
+Moment of Vulnerability	Ascendancy	Spell,AoE,Nova	Freeze,Stun	-
+Dart Traps	Ascendancy	Attack,Trigger,Projectile	Poison	-
+Scapegoat	Ascendancy	Buff,Persistent,Trigger,Duration		-
+Ruzhan, the Blazing Sword	Ascendancy	Minion,Persistent,Command,Fire		-
+Summon Infernal Hound	Ascendancy	Minion,Persistent,Command,Fire	Ignite	-
+Kelari, the Tainted Sands	Ascendancy	Minion,Persistent,Command,Physical		-
+Navira, the Last Mirage	Ascendancy	Minion,Persistent,Command,Cold		-
+Elemental Surge	Ascendancy	Attack,Trigger,AoE,Lightning,Cold,Fire,Duration		100 Cold/100 Fire/100 Lightning
+Unbound Avatar	Ascendancy	Buff,Lightning,Cold,Fire,Duration,Conditional		-
+Assassin's Mark	Ascendancy	Mark,Duration		-
+Blood Boil	Ascendancy	Buff,Persistent,AoE,Physical,Duration		-
+Fire Spell on Hit	Ascendancy	Buff,Persistent,Trigger,Fire,Meta		-
+Keeper of the Flame	Ascendancy	Minion,Companion,Persistent,Meta		-
+Dreamer's Path	Ascendancy	Spell,AoE,Chaos,Travel		-
+Demon Form	Ascendancy	Shapeshift,Buff		-
+Demon Magus	Ascendancy	Minion,Companion,Persistent,Meta		-
+Dominate	Ascendancy	Spell,Minion,Trigger,AoE,Duration,Curse,Repeatable		-
+Exsanguinate	Ascendancy	Spell,Physical,Chaining,Repeatable		-
+Herald of Chayula	Ascendancy	Buff,Attack,Persistent,AoE,Chaos,Herald,Payoff		-
+Hollow Focus	Ascendancy	Attack,Buff,Persistent,AoE,Duration	Stun	-
+Hollow Form	Ascendancy	Attack,Melee,Sustained,Channelling,Meta		-
+Hollow Resonance	Ascendancy	Attack,Trigger,AoE		-
+Honourbound Blade	Ascendancy	Attack,Trigger,Melee,AoE		-
+[DNT] Imbued Attacks	Ascendancy	Spell,Buff,Lightning,Cold,Fire,Duration		-
+Inevitable Agony	Ascendancy	Spell,AoE,Duration,Repeatable		-
+Into the Breach	Ascendancy	Buff,Persistent,Remnant		-
+Into The Shadows	Ascendancy	Spell,Trigger,AoE,Duration		-
+Blood Reservoir	Ascendancy	Buff,Persistent,AoE,Physical,Duration		-
+[DNT] Manaforged Invocation	Ascendancy	Persistent,Trigger,Invocation,Meta		-
+Manifest Weapon	Ascendancy	Minion,Companion,Persistent		-
+Called Shots	Ascendancy	Buff,Persistent,AoE,Meta		-
+Mirage Deadeye	Ascendancy	Buff,Persistent,Trigger,Duration,Meta		-
+Liberator's Chariot	Ascendancy	Banner,Attack,Melee,AoE,Physical,Duration,Channelling,Travel,Conditional	Stun	-
+Primal Bounty	Ascendancy	Buff,Trigger		-
+Pyromantic Pact	Ascendancy	Buff,Persistent,Fire		-
+Queen's Procession	Ascendancy	Buff,Attack,Persistent,AoE,Physical	Stun	-
+Ritual Sacrifice	Ascendancy	Buff,Duration		-
+Sorcery Ward	Ascendancy	Spell,Buff,Persistent,Lightning,Cold,Fire		-
+[DNT] Spiritrealm Infusions	Ascendancy	Buff,Persistent,Lightning,Cold,Fire,Remnant		-
+Summon Squire	Ascendancy	Minion,Companion,Persistent,Meta		-
+Supporting Fire	Ascendancy	Minion,Persistent		-
+Temper Weapon	Ascendancy	Attack,Buff,Trigger,Melee,AoE,Fire,Channelling		-
+Temporal Rift	Ascendancy	Spell,Buff,Persistent		-
+Time Freeze	Ascendancy	Spell,AoE,Duration		-
+Time Snap	Ascendancy	Spell		-
+Vivid Stampede	Ascendancy	Attack,Trigger,AoE,Lightning,Duration	Shock	60 Lightning
+Void Illusion	Ascendancy	Attack,Buff,Persistent,Trigger,AoE,Duration		-
+Wild Protector	Ascendancy	Minion,Companion,Persistent,Physical		-
+Accelerated Growth	Other skills	Spell,Trigger,AoE,Physical,Plant		-
+Bone Shrapnel	Other skills	Spell,Trigger,AoE,Physical		-
+Crater	Other skills	Attack,Trigger,Melee,AoE,Fire,Duration		80 Fire
+Elemental Discharge	Other skills	Spell,Trigger,AoE,Fire	Ignite	-
+Untether	Unique items	Spell,AoE,Physical,Duration		-
+Anchor Drop	Unique items	Attack,Trigger,Melee,Slam,AoE,Duration	Stun	-
+Wildwood's Gifts	Unique items	Buff,Persistent,Remnant		-
+Arctic Cyclone	Unique items	Attack,Sword,Melee,Strike,AoE,Sustained,Duration,Channelling,Wind		-
+Arctic Tomb	Unique items	Buff,Spell,Persistent,Trigger,AoE,Cold,Staged		-
+Life Remnants	Unique items	Buff,Persistent,Remnant		-
+Azmerian Swarms	Unique items	Buff,Minion,Persistent,Physical,Lightning,Cold,Fire,Duration		-
+Azmerian Wolf	Unique items	Minion,Companion,Persistent,Physical	Bleed	-
+Bastion of Light	Unique items	Buff,Persistent,AoE,Duration	Stun	-
+Batwing Brume	Unique items	Attack,Melee,AoE,Sustained,Physical,Duration,Storm		-
+Maul	Unique items	Attack,Shapeshift,Bear,Melee,Strike,AoE		-
+Beetle Swarm	Unique items	Minion,Persistent,Command,Duration	ArmourBreak	-
+Black Powder Blitz	Unique items	Buff,Persistent,AoE,Physical,Fire,Detonator,Travel	Ignite	-
+Blazing Glare	Unique items	Spell,Trigger,AoE,Fire,Nova		-
+Blazing Vortex	Unique items	Attack,Projectile,AoE,Physical,Duration,Repeatable,Wind	DoT	-
+Blessing of Lunaris	Unique items	Spell,Buff,Trigger,AoE,Cold,Duration		-
+Sand Blink	Unique items	Buff,Spell,Travel		-
+Feasting Blade	Unique items	Buff,Persistent,Physical,Duration		-
+Blood Sacrifice	Unique items	Buff,Duration	Bleed	-
+Frostflame	Unique items	Spell,Buff,Persistent,Trigger,Cold,Fire,Duration	Ignite,Freeze	-
+Bonespear Field	Unique items	Attack,Melee,AoE,Sustained,Physical,Duration,Hazard,Bone	Impale	-
+Bunkerbuster	Unique items	Spell,AoE,Physical,Fire	Freeze	-
+Storm Caster	Unique items	Buff,Spell,Persistent,Trigger,AoE,Sustained,Cold,Duration,Storm		-
+Storm Caster	Unique items	Buff,Spell,Persistent,Trigger,AoE,Sustained,Lightning,Duration,Storm		-
+Candlemaker's Incinerate	Unique items	Spell,AoE,Sustained,Fire,Duration,Channelling	Ignite	-
+Thundergod's Wrath	Unique items	Buff,Persistent,Trigger,Lightning,Meta		-
+Cast on Block	Unique items	Buff,Persistent,Trigger,Meta		-
+Cast on Charm Use	Unique items	Buff,Persistent,Trigger,Meta		-
+Chaotic Surge	Unique items	Attack,Trigger,AoE,Chaos,Duration		100 Chaos
+Chayula's Grasp	Unique items	Spell,AoE,Physical,Chaos,Duration,Hazard,Repeatable		-
+Decompose	Unique items	Spell,AoE,Fire,Chaos,Duration	Poison	-
+Decompose	Unique items	Spell,Trigger,AoE,Fire,Chaos,Duration	Poison	-
+Crackling Palm	Unique items	Buff,Attack,Persistent,AoE,Lightning		-
+Requiem	Unique items	Attack,Ammunition,Projectile,AoE,Cold,Conditional		60 Cold
+Crushing Fear	Unique items	Attack,Melee,Strike,AoE,Physical,Chaos		50 Chaos/80 Chaos
+Curtain Call	Unique items	Spell,Trigger,AoE,Duration		-
+Dancing Mirages	Unique items	Spell,Buff,Persistent		-
+Empower Medallion	Unique items	Buff,Spell,Duration,Channelling,Staged		-
+Enduring Legacy	Unique items	Buff,Persistent,Meta		-
+Eternal Screams	Unique items	Spell,Trigger,Physical,Duration		-
+Bursting Fen Toad	Unique items	Attack,Trigger,AoE,Physical,Chaos	Poison	-
+Fangs of Agnar	Unique items	Attack,Sword,Melee,Slam,AoE,Cold,Duration		70 Cold/100 Cold/50 Cold
+Flamewalker	Unique items	Buff,Persistent,AoE,Fire	Ignite	-
+Fungal Terrain	Unique items	Spell,AoE,Physical,Duration,Hazard	DoT	-
+Future-Past	Unique items	Buff,Persistent,Duration		-
+Gemini Surge	Unique items	Attack,Trigger,AoE,Cold,Fire,Duration		100 Cold/100 Fire
+Geyser	Unique items	Spell,Trigger,AoE,Sustained,Cold,Duration	Freeze	-
+Guillotine	Unique items	Attack,Melee,Slam,AoE,Physical,Duration	Bleed	-
+Harbinger of Madness	Unique items	Buff,Persistent,AoE,Physical		-
+Holyflame Link	Unique items	Link,Spell,Buff,Fire,Duration		-
+Cackling Companions	Unique items	Minion,Companion,Persistent,Physical,Pack		-
+Icestorm	Unique items	Spell,AoE,Sustained,Cold,Duration,Payoff,Repeatable,Storm	Freeze	-
+Idle Hands	Unique items	Buff,Persistent		-
+Impurity	Unique items	Buff,Persistent,Aura,Chaos		-
+Infernal Step	Unique items	Attack,Sword,Melee,Strike,AoE,Fire		-
+Lightless Stalker	Unique items	Spell,Minion,Persistent,Trigger,Duration		-
+Lightning Bolt	Unique items	Spell,AoE,Lightning,Repeatable	Shock	-
+Self Sacrifice	Unique items	Buff		-
+Midnight Zenith	Unique items	Buff,Persistent,AoE,Cold,Duration		-
+Mist Raven	Unique items	Minion,Companion,Persistent,Physical,Chaos		-
+Molten Crash	Unique items	Attack,Shapeshift,Bear,Melee,Slam,AoE,Fire,Duration,Travel		100 Fire
+Molten Shower	Unique items	Attack,Trigger,Projectile,AoE,Fire		80 Fire
+Mountain's Wake	Unique items	Attack,Trigger,Melee,Slam,AoE,Physical		-
+Soaring Midnight	Unique items	Attack,Melee,Slam,Projectile,AoE,Physical,Cold,Travel		50 Cold/80 Cold
+Oaksworn Flame	Unique items	Buff,Persistent,AoE,Fire		-
+Perfect Draw	Unique items	Attack,Sword,Melee,AoE,Chaos,Channelling,Travel	Parry	-
+Perfect Squall	Unique items	Attack,Projectile,AoE,Sustained,Duration,Channelling,Repeatable,Wind		-
+Phantasmal Arrow	Unique items	Attack,Projectile,AoE,Fire,Duration,Repeatable	Ignite	20 Fire/100 Fire
+Pinnacle of Power	Unique items	Spell,Buff,Lightning,Cold,Fire,Duration,Conditional		-
+Power Leylines	Unique items	Buff,Persistent,AoE		-
+Radiance	Unique items	Buff,Persistent,AoE,Fire	Ignite	-
+Raise Husk	Unique items	Minion,Trigger,Physical,Duration,Undead	Poison	-
+Reflection	Unique items	Spell,Sword		-
+Righteous Descent	Unique items	Attack,Melee,Slam,AoE,Physical,Lightning,Travel		40 Lightning/80 Lightning
+Runic Tempering	Unique items	Channelling		-
+Sanguine Revelry	Unique items	Buff,Persistent,Remnant	Bleed	-
+Serpent Bearer	Unique items	Buff,Persistent,Trigger,AoE,Physical,Chaos,Nova	Poison	-
+Shadow Illusion	Unique items	Attack,Buff,Persistent,Trigger,AoE,Duration		-
+Shadowstep	Unique items	Buff,Spell,Duration,Travel		-
+Shattering Spite	Unique items	Attack,AoE,Physical,Lightning,Fire		40 Fire/40 Lightning
+Siege of Sands	Unique items	Attack,Sword,Melee,AoE,Channelling,Staged		-
+Rite of Restoration	Unique items	Spell,AoE,Duration,Staged		-
+Siren's Scales	Unique items	Buff,Persistent,Physical,Cold		-
+Spirit Vessel	Unique items	Minion,Companion,Persistent,Meta		-
+Starborn Onslaught	Unique items	Attack,Melee,Slam,AoE,Physical,Cold,Duration,Conditional	Freeze	70 Cold/100 Cold
+Stone Ward	Unique items	Buff,Persistent		-
+Spirit of Ngamahu	Unique items	Spell,Buff,Persistent,AoE,Fire,Duration		-
+Suspend in Time	Unique items	Trigger,AoE,Duration		-
+Tasalio's Charge	Unique items	Attack,Melee,Strike,AoE,Physical,Cold,Payoff	Freeze	40 Cold/80 Cold
+Tear Through Reality	Unique items	Attack,Sword,Melee,AoE,Fire,Chaos,Duration		100 Chaos
+The Stars Answer	Unique items	Spell,Buff,Trigger,AoE,Physical,Cold,Duration		-
+Thunderous Impact	Unique items	Attack,Trigger,Melee,Slam,AoE,Lightning,Duration	Shock	-
+Bloodmoon Crystals	Unique items	Spell,Trigger,Projectile,AoE,Physical,Fragment	Bleed	-
+Herald of the Royal Queen	Unique items	Buff,Attack,Persistent,AoE,Physical,Herald,Payoff		-
+Lightning Bolt	Unique items	Spell,Trigger,AoE,Lightning,Repeatable	Shock	-
+Ember Fusillade	Unique items	Spell,Trigger,Projectile,AoE,Fire,Duration,Repeatable		-
+Spark	Unique items	Spell,Trigger,Projectile,Lightning,Cold,Duration,Repeatable		-
+Valako's Charge	Unique items	Spell,Trigger,AoE,Lightning,Chaining		-
+Warmth	Unique items	Buff,Persistent,Aura		-
+Werewolf Pack	Unique items	Minion,Companion,Persistent,Physical,Pack		-
+Shred	Unique items	Attack,Shapeshift,Werewolf,Trigger,Melee,Strike,Projectile,AoE,Cold,Payoff,Fragment	Freeze	100 Cold
+Rend	Unique items	Attack,Shapeshift,Wyvern,Melee,Strike,AoE,Duration		-
+Bleeding Concoction	Ascendancy	Attack,Projectile,AoE,Physical	Bleed	-
+Explosive Concoction	Ascendancy	Attack,Projectile,AoE,Fire	Ignite	-
+Fulminating Concoction	Ascendancy	Attack,Projectile,AoE,Lightning	Shock	-
+Shattering Concoction	Ascendancy	Attack,Projectile,AoE,Cold		-
+Acidic Concoction	Ascendancy	Attack,Projectile,AoE,Physical,Duration,Payoff,Poison		-
+Covenant of Beidat	Ascendancy	Spell,AoE,Physical,Duration		-
+Covenant of Ghorr	Ascendancy	Spell,Minion,AoE,Duration		-
+Covenant of K'Tash	Ascendancy	Spell,AoE,Duration,Minion,Buff		-
+Blades of the Blackguard	Ascendancy	Attack,Trigger,Melee,AoE,Sustained,Duration		-
+Arohongui's Bloodmoon	Unique items	Spell,Trigger,Projectile,AoE,Physical,Cold,Duration,Repeatable,Fragment		-
+Graven Stakes	Unique items	Attack,Ammunition,Projectile,AoE,Physical,Impale		-
+Conduit of the Stormy Seas	Ascendancy	Attack,Trigger,Melee,Projectile,AoE,Lightning,Duration,Chaining		100 Lightning
+Blood of the Arena	Ascendancy	Recovery,Utility		-
+Sand of the Dunes	Ascendancy	Attack,Trigger,AoE,Sustained,Duration		-
+Forge of the Molten One	Ascendancy	Attack,Trigger,Melee,AoE,Fire,Duration		100 Fire
+Tempest of the Snowy Peaks	Ascendancy	Attack,Trigger,Melee,AoE,Cold,Duration		100 Cold
+Maraketh Standard	Ascendancy	Attack,Buff,Persistent,Trigger,AoE,Duration		-
+Karui Standard	Ascendancy	Attack,Buff,Persistent,Trigger,Melee,Slam,AoE,Duration		-
+Vaal Standard	Ascendancy	Spell,Buff,Persistent,Trigger,AoE,Physical,Duration		-
+Ezomyte Standard	Ascendancy	Buff,Persistent,AoE,Aura,Meta		-
+Kalguuran Standard	Ascendancy	Attack,Buff,Persistent,Trigger,AoE,Lightning,Duration,Hazard		100 Lightning
+Izaro's Prototype	Ascendancy	Totem,AoE,Duration,Nova		-
+Cadigan's Masterwork	Ascendancy	Runic,Utility		-

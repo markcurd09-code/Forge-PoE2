@@ -1,0 +1,541 @@
+﻿Abiding Hex	?Duration ?Power	Spend power charge for longer curses
+Abundant Remnants I	+Remnant	Extra remnants
+Abundant Remnants II	+Remnant	Extra remnants
+Accelerated Growth	?Area ?Plant	Bloom explosion on overgrowth
+Acrimony	+DoT	Non-ailment damage and reduced enemy regeneration
+Acute Affliction	?DoT	Non-ailment effects up to one second
+Adhesive Grenades I	!	Grenades stop on landing
+Adhesive Grenades II	?Hit	More damage after sitting still
+Admixture	?BleedScale ?PoisonScale	Cross-ailment payoff
+Advancing Storm	!	Storm starts at caster and moves
+Aftershock I	+Aftershock ?Slam	Chance of another slam impact
+Aftershock II	+Aftershock ?Slam	Chance of another slam impact
+Ahn's Citadel	!	Creation along fissure
+Ailith's Chimes	?Power	Conditional power charge
+Alignment I	?Hit	Match indicated bow direction
+Alignment II	?Hit	Match indicated bow direction
+Alignment III	?Hit	Match indicated bow direction
+Amanamu's Tithe	?Cull	Abyss modifier on cull
+Ambrosia I	?Flask ?Lightning	Spend mana flask charges for lightning
+Ambrosia II	?Flask ?Lightning	Spend mana flask charges for lightning
+Ammo Conservation I	+Ammo ~Reload	Chance to conserve bolt and reduce reload pressure
+Ammo Conservation II	+Ammo ~Reload	Chance to conserve bolt and reduce reload pressure
+Amplification	+Shock	Greater shock effect
+Ancestral Advantage	?Melee	Boost next strike or slam
+Ancestral Call I	?Melee	Periodic ancestral boost
+Ancestral Call II	?Melee	Periodic ancestral boost
+Ancestral Crescendo	?Melee	Boost final strike
+Ancestral Inferno	?Fire ?Spell	Periodic ancestral boost
+Arakaali's Lust	?PoisonScale ?Hit	Scales with poison stacks
+Arbiter's Ignition	?Ignite ?Elemental	Ignite grants Archon
+Arbiter's Reach	?Presence	Periodic guard for allies
+Arcane Surge	?ManaRegen ?CastSpeed	Surge after spending mana
+Arjun's Medal	?Ammo ?AmmoSustain	Load ammunition on kill
+Armour Break II	+ArmourBreak +Physical ?Endurance	Physical break can grant endurance
+Armour Break III	+ArmourBreak +Physical ?Endurance	Physical break can grant endurance
+Armour Explosion	?Fire ?Area +ArmourBreak	Explosion on full break
+Armour Implosion	-ArmourBreak ?Area	Implosion requires external full break
+Astral Projection	!	Centre skill on target
+Atalui's Bloodletting	+Life +Physical	Pay some life for extra physical
+Atmospheric Mana	?Mana	Low mana casting window
+Atziri's Allure	!	Bypass curse limit and reflect curse
+Atziri's Call	x	Unused record
+Atziri's Communion	+Life -Spirit	Reserve life instead of spirit
+Atziri's Impatience	+Cooldown +Life +Mana +ES	Faster cooldowns drain resources
+Auto Reload	?StunBuildup ?Ammo	Reload on heavy stun
+Barbs I	+Thorns	Add thorns to hits
+Barbs II	+Thorns	Add thorns to hits
+Barbs III	^Thorns	Apply thorns twice
+Battershout	?Physical ?Area	Consume full break for explosion
+Beguiling Shades	?Shade	Sacrifice a shade to avoid detection
+Behead I	!	Steal one rare modifier on kill
+Behead II	!	Steal two rare modifiers on kill
+Bhatair's Vengeance	?Freeze ?Cold	Freeze grants cold infusion
+Bidding I	+MinionDamage +Cooldown	Stronger and more frequent commands
+Bidding II	+MinionDamage +Cooldown	Stronger and more frequent commands
+Biting Frost I	?Hit	Consume freeze for damage
+Biting Frost II	?Hit ?Chill	Consume freeze and leave chill
+Blazing Critical	?Crit ?Fire	Critical hits imbue attacks
+Blindside	-Blind ?Crit	Crit payoff requires external blind
+Blood Reave	-Bleed	Kill externally bleeding foe for Blood-Soaked
+Bloodlust	-Bleed ?Hit	Damage against externally bleeding foes
+Bloodthirst	?BleedScale ?Rage	Rage on hit against bleeding
+Bone Shrapnel	-Pin ?Area ?Physical	Pinned kill explodes for target life
+Boundless Energy I	+EnergyGen	Faster meta energy
+Boundless Energy II	+EnergyGen	Faster meta energy
+Bounty	?Flask ?Charm	Charges on kill
+Bounty II	?Flask ?Charm	Charges on kill
+Brambleslam	?Area ?Maim	Trigger damaging brambles
+Branching Fissures I	+Fissure ~AreaSize	Extra narrower branches
+Branching Fissures II	+Fissure ~AreaSize	Extra narrower branches
+Breachlord's Amalgam	+Cooldown +Projectile	Return with pierce and new cooldown
+Breachlord's Rift	?Freeze ?Electrocute ?ArmourBreak ?Cold ?Lightning	Break and expose after control
+Break Endurance	?ArmourBreak ?Endurance	Full break can grant endurance
+Break Posture	?ArmourBreak ?Daze	Daze on full break
+Breaking Pin	?Pin ?ArmourBreak	Hits break pinned enemies
+Brittle Armour	?Freeze ?Physical	Physical payoff against frozen enemies
+Brutus' Brain	-MinionDamage	Minions neither take nor deal damage
+Burgeon I	?Hit	Scale with channel time
+Burgeon II	?Hit	Scale with channel time
+Burning Inscription	+Mana ?Ignite ?GroundDuration	Expiry creates mana-scaled burning ground
+Burst Nova	+Cooldown ~Hit +ProjectileCount	Circular extra shots with cooldown and lower damage
+Bursting Plague	?PoisonScale ?Area	Poison builds plague for death burst
+Cadence	?AttackSpeed	Speed ramps with lockout risk
+Calculated Traps	!	Manual trap detonation
+Caltrops	?Projectile ?Slow	Spear endpoints drop caltrops
+Cannibalism I	?LifeRecovery	Life on kill
+Cannibalism II	?LifeRecovery	Life on kill
+Catalysing Elements	?Elemental ?Area	Discharge from allied ground boost
+Catha's Brilliance	+MinionLife ?Blind ?Ignite	Companion life scales nearby burns
+Chain Reaction	?Trap	Sequential ambush payoff
+Chaotic Freeze	?Freeze +Chaos	Chaos hits build freeze during debuff
+Charge Inhibitor	?Charge ?Hit	Keep charges for damage
+Charge Profusion I	+Charge	Chance of extra charges
+Charge Profusion II	+Charge	Chance of extra charges
+Charged Mark	?Shock ?GroundDuration	Activated mark leaves shocked ground
+Charged Shots I	?ManaRecovery	Refund mana every third shot
+Charged Shots II	?Lightning	Extra lightning every third shot
+Charged Sparks	?Power ?Lightning	Power gain primes sparks
+Cirel's Cultivation	+Totem -TotemLimit	Single enhanced totem
+Clarity I	+ManaRegen	Increase mana regeneration
+Clarity II	+ManaRegen	Increase mana regeneration
+Clash	?Melee	Life percentage comparison
+Cleaving Stance	?AreaSize	Wider while readied
+Close Combat I	?Hit	Proximity damage
+Close Combat II	?Hit	Proximity damage
+Cloud Of Vipers	?Slow ?Area	Periodic viper bites
+Cold Inhibitor	?Fire ?Lightning	Retain cold infusion for damage
+Combo Finisher I	?Melee ?Combo	Require combo for finisher
+Combo Finisher II	?Melee ?Combo	Require combo for finisher
+Combustion	?Ignite ?Fire	Ignited kills imbue attacks
+Commandment	+Cooldown	Faster minion commands
+Commiserate	?Ailment	Conditional ailment potency
+Compound Fracture	?BleedScale ?StunBuildup	Heavy stun enables aggravation
+Conceal	?Darkness	Gain darkness
+Concoct I	?Flask ?BleedScale	Life flask charges empower bleed
+Concoct II	?Flask ?BleedScale	Life flask charges empower bleed
+Concussive Runes	?StunBuildup ?Ward ?Area	Spend ward on heavy stun shockwave
+Concussive Spells	?Crit ?Physical ?Daze	Physical spell crits daze
+Considered Casting	+Spell ~CastSpeed	Spell damage for slower casts
+Controlled Hazard	!	Three second hazard arming delay
+Cool Headed	!	Shorter incoming ignites
+Corpse Conservation	+Corpse	Chance to preserve corpses
+Corrosion	+PoisonScale ?ArmourBreak	Poison breaks armour
+Corrupting Cry I	+Physical +DoT	Warcry applies corrupted blood
+Corrupting Cry II	+Physical +DoT	Warcry applies corrupted blood
+Coursing Current	?Shock ?Electrocute ?Lightning	Shock or electrocute triggers current
+Crackling Barrier	+Mana +Thorns +Lightning	Maximum mana grants lightning thorns
+Crater	?Area	Crater on landing
+Crazed Minions	?MinionDamage	Recently revived minions
+Creeping Chill	?Power ?Chill	Consume power for chilled ground
+Crescendo I	+Melee	Repeat final strike
+Crescendo II	+Melee +AttackSpeed	Repeat finisher and speed earlier attacks
+Crystalline Shards	+Impale	Crystal explosions impale
+Culmination I	?Combo ?Melee	Other attacks build combo spent on use
+Culmination II	?Combo ?Melee	Other attacks build combo spent on use
+Cursed Ground	+AreaSize +GroundDuration	Curse within ground zone
+Danse Macabre	?MinionDamage	Target another skeleton if available
+Daresso's Passion	+Glory	Lower glory requirement
+Dark Torture	?Darkness ?Stealth	Spend darkness to attack from stealth
+Darktongue's Reproach	-Pin ?Physical ?Area	Trigger Bone Spire against externally pinned foes
+Dauntless	?Hit	Requires standing still to ramp damage
+Deadly Herald	+Hit	Herald damage
+Deadly Resolve	?Melee	Stored channel stages retaliate
+Deatheater	?LifeRecovery ?ManaRecovery	Consume corpses on stealth
+Deathmarch	?MinionLife	Heal allied minions on death
+Decay	+Decay ~Hit	More decay at lower damage
+Decaying Hex	+DoT +Chaos	Curse triggers profane decay
+Deep Freeze	+Freeze	Longer freeze
+Defensive Stance	?Guard	Gain guard on entering ready stance
+Defy I	?Hit	Lucky hits while surrounded
+Defy II	?Hit	Lucky hits while surrounded
+Delayed Gratification	?Hit	Extra use after condition
+Delayed Reaction	!	Hazard triggers at start or expiry
+Deliberation	+Hit ~MovementSpeed	More damage while moving slower
+Derange	+ES +DoT	Additional shield cost for non-ailment damage
+Dialla's Desire	+Level +Quality +Cost +Reservation	Levels and quality with lower costs
+Direstrike I	?AttackDamage	Low life attack boost
+Direstrike II	?AttackDamage	Low life attack boost
+Dismember I	!	Harvest flesh chunks on dismemberment
+Dismember II	!	Harvest flesh chunks on dismemberment
+Doedre's Undoing	?MinionDamage ?Curse	Spawn curse-seeking toads
+Dominus' Grasp	+Chaining	Additional chains
+Double Barrel I	+Ammo ~Reload	Extra bolt with slower reload
+Double Barrel II	+Ammo ~Reload	Extra bolt with slower reload
+Double Barrel III	+Ammo ~Reload	Extra bolt reduces reload pressure
+Drain Ailments	?DoT	Consume ailments for debuff damage
+Dreamer's Knell	x	Unused record
+Durability I	!	Created objects survive extra hits
+Durability II	!	Created objects survive extra hits
+Echoing Cry	?AreaSize	Travel to repeat expanding weaker cries
+Einhar's Beastrite	~Hit	Only harms low-life foes and steals rare mods
+Elemental Army	+MinionResistance	Minion elemental resistance
+Elemental Discharge	?Elemental ?Area	Consume ailments for discharge
+Embitter	+Cold	Redirect gained damage to cold
+Encroaching Ground	?AreaSize	Surfaces grow over time
+Enduring Impact I	?StunBuildup ?Endurance	Heavy stun can grant endurance
+Enduring Impact II	?StunBuildup ?Endurance	Heavy stun can grant endurance
+Energy Capacitor	+EnergyGen	Higher invocation capacity
+Energy Retention	+EnergyGen	Chance to refund trigger energy
+Enraged Warcry I	?Rage ~Cooldown	Spend rage to bypass cooldown
+Enraged Warcry II	?Rage ~Cooldown	Spend rage to bypass cooldown
+Eonyr's Thunder	-Shock +Electrocute +Lightning	Electrocution replaces shock and enables death burst
+Eroding Sands	+ArmourBreak	Sand disks break armour
+Escalating Poison	+PoisonScale +PoisonDuration	Extra stack with shorter duration
+Escalating Totems	+Totem +Duration	Longer totems ramp skill speed
+Esh's Prowess	+Level +Lightning	Lightning rolls only extremes
+Esh's Radiance	+Chaos +Shock	Extra chaos contributes to shock
+Essence Harvest	+Mana ?ManaRecovery	Recoup based on maximum mana
+Eternal Flame I	+Ignite	Longer ignites
+Eternal Flame II	+Ignite	Longer ignites
+Eternal Mark	+Mark +Duration	Preserve first activation
+Excise	+Crit +Cooldown	Critical chance with new cooldown
+Excision	+Impale	Remove another impale
+Execrate	+Ailment +Cooldown	Ailment chance with new cooldown
+Execute I	?Hit	Target on low life
+Execute II	?Hit	Target on low life
+Execute III	?Hit	Target or user on low life
+Expand	?AreaSize	Store seals for wider cast
+Expanse	+AreaSize +Cooldown	Large area with new cooldown
+Exploit Weakness	-ArmourBreak ?Hit	Damage against externally broken armour
+Explosive Retreat	?Projectile ?Area	Drop bomb on retreat
+Exposing Cry	+Exposure	Warcry inflicts exposure
+Extraction	+Chaos +LifeRecovery	Sacrifice life for extra chaos
+Fan The Flames I	?Fire ?Area	Wind hits explode on ignited targets
+Fan The Flames II	?Fire ?Area	Wind hits explode on ignited targets
+Feeding Frenzy I	+MinionDamage +MinionLife	Minions deal and take more damage
+Feeding Frenzy II	+MinionDamage +MinionLife	Minions deal and take more damage
+Fiery Death	?Ignite ?Fire	Ignited death explosions
+Find Weakness	?Crit	Critical weakness against full life
+Fire Inhibitor	?Cold ?Lightning	Retain fire infusion for damage
+Fire Penetration II	+Fire -FirePen	Ignore fire resistance
+Fist Of Kalguur	?Ward ?Physical ?Aftershock	Spend ward for slam and delayed rune
+Fist of War I	?Slam	Periodic ancestral boost
+Fist of War II	?Slam	Periodic ancestral boost
+Fist of War III	?Slam	Infrequent stronger boost
+Fluke	?Cost	Random triggered damage and cost refund
+Focused Curse	+Curse	Faster application
+Font of Anger	?Rage	Totem anger aura
+Font of Blood	?LifeRegen	Totem life aura
+Font of Mana	?ManaRegen	Totem mana aura
+Fortress I	~Hit	Circular wall with lower hit damage
+Fortress II	~Hit ~AreaSize	Circular wall with lower hit damage and area
+Frenzied Riposte	?Frenzy	Consume parry to gain frenzy
+Fresh Clip	?Reload ?Ammo	Damage per bolt reloaded within eight seconds
+From the Icy Brink	?MinionDamage	Cold boost after revival
+Frost Nexus	?Freeze ?Chill	Frozen foes create chilled ground
+Frostfire	?Ignite	Consume freeze to empower ignite
+Frozen Spite	?Freeze ?Cold	Frozen kills launch fragments
+Galvanising Blades I	?Hit	Damage near buried blades
+Galvanising Blades II	?Hit	Damage per nearby buried blade
+Gambleshot	?Fork ?Chaining ?Pierce	Random projectile behaviour
+Garukhan's Resolve	?Combo ?Crit	Combo gate and bifurcated capped crit
+Glacier	+Crystal	Increase crystal life
+Glorious Carnage	?Glory	Glory on kill
+Gorge	?Corpse ?Flask	Consume corpses for flask charges
+Gouge	?BleedScale	Harvest flesh on bleeding
+Greatwolf's Bane	?Endurance ?AttackDamage	Endurance primes beam attacks
+Grounding Rod	?Electrocute ?Chaining ?Lightning	Chaining beam bursts on electrocution
+Growing Storm	?AreaSize	Area grows each second
+Guatelitzi's Ablation	+Life ?Duration ?Power ?LifeRegen ?ManaRegen	Sacrifice life for charges then regenerate
+Haemocrystals	-Bleed ?Projectile ?Area	External bleeding enables fragment bursts
+Hardy Totems I	+TotemLife	Increase totem life
+Hardy Totems II	+TotemLife	Increase totem life
+Harmonic Remnants I	+Remnant	Greater pickup radius
+Harmonic Remnants II	+Remnant	Greater pickup radius
+Hayoxi's Fulmination	+Cooldown +AreaSize	Curse zone with cooldown
+Healing Runes	+Ward	Spend ward to split healing among allies
+Heft	+Physical	Higher maximum physical hit
+Heightened Charges	?Charge	Chance to double consumption benefit
+Heightened Curse	+Curse	Greater curse effect
+Helbrym's Hide	?Shapeshift	Composure after changing shape
+Her Declaration	+Presence	Intimidate entering targets
+Herbalism I	+Flask +LifeRecovery	Life flask recovery
+Herbalism II	+Flask +LifeRecovery	Life flask recovery
+Hex Bloom	?Curse	Spread curse on death
+Hit and Run	?MovementSpeed ?AttackSpeed	Move before fast attack
+Holy Descent	+Consecrated	Consecrated ground on landing
+Hourglass	+Hit +Cooldown	Stronger hit with long cooldown
+Hulking Minions	+MinionLife +MinionDamage +Spirit	Larger minions cost extra spirit
+Hyrri's Draw	+ProjectileCount ~AttackSpeed ~ProjectileSpeed	More shots with slower attacks and travel
+Ice Bite I	?Freeze ?Cold	Freeze grants temporary cold damage
+Ice Bite II	?Freeze ?Cold	Freeze grants temporary cold damage
+Icicle	~Crystal	Reduce crystal life
+Imminent Doom	?Curse ?Area	Delayed blast after curse removal
+Immolate	-Ignite ?Fire	Extra fire against externally ignited foes
+Impact Shockwave	?StunBuildup ?Aftershock	Heavy stun triggers aftershock
+Impale	+Impale	Apply but cannot extract impales
+Impaling Blade I	?Melee	Periodic frontal sword
+Impaling Blade II	?Melee ?Impale	Periodic impaling sword
+Impaling Blade III	?Melee ?Impale	Periodic impaling sword
+Impending Doom	?Curse ?Area	Blast on cursed kill
+Incision	+Bleed	Incision builds bleed chance
+Infernal Empowerment	?Fire	Empowered melee kills combust
+Infernal Legion I	+MinionLife +Ignite	Minion life fuels self and nearby burns
+Infernal Legion II	+MinionLife +Ignite	Minion life fuels self and nearby burns
+Infernal Legion III	+MinionLife +Ignite	Minion life fuels self and nearby burns
+Inferno	?Crit ?Ignite	Crit refreshes ignite
+Infusion Inhibitor	?Hit	Keep infusion for damage
+Inner Rage	?Darkness ?Rage	Darkness grants rage
+Innocence's Ambition	?Pierce	Initial shots pierce ignited foes
+Intense Agony	~Duration ?DoT	Shorter debuffs with full-life payoff
+Ixchel's Torment	?Cost	Random triggered damage area speed and refund
+Jagged Ground	?Endurance ?Jagged	Spend endurance for jagged ground
+Kalisa's Crescendo	?Duration	Pacify late in curse
+Kaom's Madness	+Fissure ~Hit ~AttackSpeed ~AreaSize	More fissures but smaller slower hits
+Khatal's Rejuvenation	?Remnant	Rejuvenation on pickup
+Knockback	+Knockback	Hits knock back
+Kulemak's Dominion	?Spell	Cascade to offerings
+Kurgal's Leash	?Chaos ?MinionDamage	Command grants unholy might
+Last Gasp	?MinionDamage	Delayed minion death
+Lasting Shock	+ShockDuration ~ShockChance	Longer less frequent shocks
+Life Bounty	?Flask	Life flask charges on kill
+Life Drain	?Cull ?LifeRecovery	Life on cull
+Lifetap	+Life +LifeRecovery -ManaCost	Replace mana cost with life
+Lightning Inhibitor	?Fire ?Cold	Keep lightning infusion for damage
+Lockdown	?Pin	Proximity boosts pin
+Long Fuse I	+Hit	Delayed stronger detonations
+Long Fuse II	+Hit	Delayed stronger detonations
+Longshot I	?Projectile	Distance damage
+Longshot II	?Projectile	Distance damage
+Loyalty	+MinionLife	Lower companion life and transfer hits to it
+Lunar Bombardment	?Frenzy ?AttackDamage	Frenzy primes moonbeams
+Lundara's Gale	+Duration +Spell ?Elemental	Repeated twisters gain from ground
+Maim	+Maim	Hits maim
+Malady	swap	Exchange base bleed and poison chance
+Malignant Growth	?Area ?Plant	Delayed overgrowth explosions
+Mana Bounty	?Flask	Mana flask charges on kill
+Mana Flare	?Crit ?Mana ?Fire	Spell crit consumes mana for flare
+Mark for Death I	?ArmourBreak	Stronger break against marked foes
+Mark for Death II	?ArmourBreak	Stronger break against marked foes
+Mark of Siphoning I	?ManaLeech	Marked attacks leech mana
+Mark of Siphoning II	?ManaLeech ?LifeLeech	Marked attacks leech both resources
+Master's Will	+Cooldown	Faster commands
+Measured Ammo Conservation	+Ammo ~Reload	Conserve bolts with slower reload
+Meat Shield I	~MinionDamage	Minions take and deal less damage
+Meat Shield II	~MinionDamage	Minions take and deal less damage
+Medved's Felling	+Rage ?AttackSpeed +LifeRecovery	Rage raises speed and costs life
+Meginord's Pride	+Glory +Hit ?ArmourBreak	Build glory on hit and sunder full breaks
+Minion Instability	?MinionLife ?Area	Low life minions explode
+Minion Pact I	?MinionLife ?Hit	Drain minion life for damage
+Minion Pact II	?MinionLife ?Hit	Drain minion life for damage
+Minion Splash I	+AreaSize	Minion strike splash
+Minion Splash II	^AreaSize	Wider minion strike splash
+Mobility	+MovementSpeed	Faster movement during use
+Momentum	?MovementSpeed ?Hit	Travel during use without teleport
+Morgana's Tempest	+Limit	Additional moving storms
+Multishot I	+ProjectileCount ~AttackSpeed ~CastSpeed ~Hit	Extra shots at speed and damage cost
+Multishot II	+ProjectileCount ~AttackSpeed ~CastSpeed ~Hit	Extra shots at speed and damage cost
+Multitrap	+Trap +Cooldown ~Hit	Extra trap spends another cooldown
+Murderous Intent	+Cull	Empowered skills cull
+Muster	?MinionDamage	Scale with undead variety
+Mysticism I	?Spell ?ES	Spell boost at full shield
+Mysticism II	?Spell ?ES	Spell boost at full shield
+Mórrigan's Insight	?Hit ?Freeze	Consume freeze for exchange
+Neural Overload	?Electrocute	Mark and electrocute primed foes
+Ngamahu's Fire	?Endurance ?Slam	Spend endurance for ancestral boost
+Nimble Reload	+Reload	Faster bolt reload
+Nova Projectiles	!	Fire radially
+Oisín's Oath	+Elemental +ManaLeech	Mana leech uses elemental instead of physical
+Olroth's Conviction	+Empower	Empower extra uses
+Olroth's Hubris	+Ward +Physical +Cold +Freeze	Ward cost scales hits and physical builds freeze
+Open Wound	?BleedScale ?Physical	Bleeding amplifies physical damage
+Open Wound II	?BleedScale ?Physical +BleedDuration	Longer bleed amplifies physical damage
+Opening Move	?Daze	Travel hits daze full-life foes
+Overabundance I	+Limit ~Duration	More instances for shorter time
+Overabundance II	+Limit ~Duration	Higher limit shorter duration
+Overabundance III	^Limit	Double limit but self-curse
+Overamplification	+Shock	Stronger shocks also reflected
+Overchannel	?Hit	Sustained channel bonus
+Overextend	+CritDamage	Stronger crits daze user
+Overpowering Fury	?StunBuildup ?Physical	Heavy stun grants physical boost
+Overreach	+AreaSize ?Accuracy	Larger area with nearby accuracy penalty
+Paquate's Pact	+Physical +DoT +LifeRecovery	Life cost for corrupted blood warcry
+Payload	?Grenade +Cooldown	Chance to repeat with longer cooldown
+Perfected Endurance	?Endurance	Perfect timing grants endurance
+Perfection	?Hit	Perfect timing streak lost on miss
+Perpetual Charge	+Charge	Chance to retain spent charges
+Pervasive Profanity	?Corpse ?Chaos	Consume corpse to boost chaos
+Phasing	+ProjectileSpeed	Faster shots miss nearby foes
+Pierce I	+Pierce ~Projectile	Lower damage after piercing
+Pierce II	+Pierce	Pierce one enemy
+Pierce III	^Pierce ~Projectile	Unlimited pierce with damage decay
+Pinned	+Pin	Extend pin
+Pinpoint Critical	+CritChance ~CritDamage	More frequent weaker crits
+Planned Fuse	+Grenade	Manual detonation for damage
+Poison Spores	?PoisonScale ?Area	Trigger poison pustule
+Polar Sparks	?Power ?Cold	Power primes polar sparks
+Potent Exposure	+Exposure	Stronger exposure
+Practical Magic	?StunBuildup ?Spell	Heavy stun grants spell damage
+Practical Magic II	?StunBuildup ?Spell	Heavy stun grants spell damage
+Practiced Combo	+Combo	Chance of extra combo
+Precision I	+Accuracy	Increase accuracy
+Precision II	+Accuracy	Increase accuracy
+Profanity	?Corpse ?Chaos	Consume corpse to boost chaos
+Prolonged Electrocution	+Electrocute ?Lightning	Longer electrocution enables jolt
+Prototype Seventeen	+Rage ?CritChance	Rage grants crit then resets
+Punch Through	?Projectile	Boost next projectile attack
+Puppet Master I	?MinionDamage	Revival can grant Puppet Master
+Puppet Master II	?MinionDamage	Revival can grant Puppet Master
+Pursuit I	?Melee	Melee payoff after projectile hit
+Pursuit II	?Melee	Melee payoff after projectile hit
+Pursuit III	?Melee -Projectile	Projectile setup within two seconds and no projectile damage
+Quench	?Frenzy ?Cold ?Chill	Consume frenzy to enhance buried blades
+Quill Burst	+Thorns +Area	Area burst from thorns
+Rageforged I	?Rage ?Hit	Spend rage for damage
+Rageforged II	?Rage ?Hit	Rage payoff with chance to conserve
+Raging Cry	?Rage	Warcry gains rage by power
+Rakiata's Flow	?Elemental	Invert enemy resistances
+Rapid Clip	?Reload ?Ammo	Damage per bolt reloaded in four seconds
+Ratha's Assault	+Ammo +AttackSpeed -Reload	Roll to reload extra bolts
+Rearm I	?Hazard	Chance to rearm
+Rearm II	?Hazard	Chance to rearm
+Refraction I	+Deflection +Armour	Plating extends armour to elemental hits
+Refraction II	+Deflection +Armour	Plating extends armour to elemental hits
+Reinforced Totems I	+TotemResistance	Totem elemental resistance
+Reinforced Totems II	+TotemResistance	Totem elemental resistance
+Remnant Potency	+Remnant	Stronger remnants
+Remnant Potency III	+Remnant	Delayed stronger remnants
+Remnant Resonance	+Remnant	Delayed stronger remnants
+Rending Apex	?ArmourBreak	Final strike breaks armour
+Reprieve	+Slow	Brief area slow
+Resilient Shades I	+Shade	Greater shade life
+Resilient Shades II	+Shade	Greater shade life and resistances
+Retaliate I	?Hit	Requires incoming heavy stun buildup
+Retaliate II	?Hit ?StunBuildup	Damage and stun during incoming buildup
+Retreat I	?Projectile	Projectile payoff after melee
+Retreat II	?Projectile	Projectile payoff after melee
+Retreat III	?Projectile -Melee	Melee setup with no melee damage
+Ricochet I	?Chaining	Chain on terrain
+Ricochet II	?Chaining	Chain on terrain
+Ricochet III	+Chaining +Pierce -ProjectileCount	Terrain chains and pierce without extra shots
+Rigwald's Ferocity	!	Weapon-dependent speed versus damage trade
+Rip	?LifeRegen ?Remnant	Bleeding kills drop regeneration remnants
+Rising Tempest	?Elemental	Different elemental types used within eight seconds
+Ritualistic Curse	+AreaSize	Wider but slower curse
+Romira's Requital	+MinionLife +LifeRecovery	Companion absorbs hits with life recoup
+Runeforged Blades	?Ward ?Projectile	Spend ward and full break for secondary nova
+Runic Extraction	?Ward	Kills can drop runic remnants
+Runic Infusion	+Ward +Physical	Ward cost grants physical damage
+Rusted Spikes	?BleedScale	Aggravate bleeding
+Sacrificial Lamb I	!	Prioritise for sacrifice
+Sacrificial Lamb II	!	Prioritise and allow detonation
+Sacrificial Offering	+LifeRecovery +Hit	Sacrifice life for damage and buffs
+Salvo	?ProjectileCount	Build seals for extra shots
+Sand and Death	?Blind	Blind kills grant Sand-Ingrained
+Sandstorm	+Lightning	Sand disks gain lightning
+Scouring Flame	+Ward +Ignite	Ward cost boosts ignite
+Searing Flame I	+Ignite ~Hit	Trade hit damage for ignite
+Searing Flame II	+Ignite ~Hit	Trade hit damage for ignite
+Searing Flame III	+Ignite ~Hit	Trade hit damage for ignite
+Second Wind I	+Cooldown	Additional cooldown uses
+Second Wind II	+Cooldown	Additional cooldown uses
+Second Wind III	+Cooldown ?LifeRecovery	Additional uses and life recovery
+Seismic Upheaval	+Fissure ~Hit ~AttackSpeed	Extra fissures with slower weaker hits
+Selfless Remnants	+Presence	Remnants affect allies instead
+Seraph's Heart	!	Chance to defend at 90% resistance without changing sheet
+Sevira's Devotion	?Physical ?Area	Blood nova on hit
+Sevira's Malice	?Physical ?DoT	Consume freeze for corrupted blood
+Sharpened Blades	?Dismember ?Physical	Dismember grants physical buff
+Shifting Rapid Casting	?CastSpeed	Per distinct spell in eight seconds
+Shock Siphon	?Shock ?ES	Recover shield on shocked kill
+Shocking Leap	?Crit ?Shock	First crit creates shocked ground
+Short Fuse I	!	Earlier detonation
+Short Fuse II	~Hit	Faster detonation at damage cost
+Silas' Hunger	+LifeRecovery ?Hit	Vampiric boost inflicts corrupted blood on user
+Sin's Lament	-Freeze ?Fork	First impact forks on externally frozen foes
+Sione's Temper	?ProjectileCount	Increasing chance of extra spell shots
+Sitting Duck	?Pin ?Physical	Pinned foes take more physical damage
+Skitterbots	!	Traps move towards enemies
+Skittering Stone I	?MinionDamage	Shattered formations summon minions
+Skittering Stone II	?MinionDamage	Shattered formations summon minions
+Slow Potency	+Slow	Stronger slows
+Solerai's Spite	-Ignite	Consume and spread external ignite
+Soul Drain	?Cull ?ManaRecovery	Mana on cull
+Spar	?StunBuildup	Proximity stun bonus
+Spectral Staggershot	?Projectile	Delayed spectral shots
+Spectral Twinshot	?Projectile	Stored spectral shot after pause
+Spectral Volley	?Projectile	Spectral volley
+Spell Cascade	?Area +Spell	Side cascades on random axis
+Spell Echo	+Spell	Repeat spell
+Splinter Totem I	-TotemLimit ?Totem	One primary totem that splits
+Splinter Totem II	-TotemLimit ?Totem	One primary totem that splits
+Splintering Ice	?Cold ?Crystal	Crystal life loss triggers fragments
+Steadfast I	?StunThreshold	Stun resistance while channelled
+Steadfast II	?StunThreshold ?AilmentThreshold	Channelled stun and ailment thresholds
+Stoicism I	?Hit	Ramp until travel or dodge
+Stoicism II	?Hit	Ramp until travel or dodge
+Stomping Ground	?Area	Footstep shockwaves
+Stormchain	-Shock ?Chaining	Initial chain on externally shocked foes
+Stormfire	?Shock ?Lightning	Ignite damage on shocked foes adds lightning
+Streamlined Rounds	+AttackSpeed +Ammo ~Hit ~Reload	Faster larger magazine but weaker hits and slower reload
+Strong Hearted	!	Shorter incoming shocks
+Stunforged	?StunBuildup	Strike heavy stunned foes for Forged in Flame
+Styrn's Ferocity	+Physical ?ArmourBreak	Physical hits break crushed foes
+Styrn's Mountain	?Block ?Melee	Block to empower other melee attacks
+Subjugation	+Elemental	Lower nearby enemy elemental resistances
+Supercritical	+CritDamage ~CritChance	Stronger less frequent crits
+Syzygy	?Slam ?StunBuildup	Crush ignited fully broken foes and intimidate on heavy stun
+Tacati's Ire	?Rage ?PoisonScale	Rage accelerates poison
+Tangmazu's Thurible	+Evasion +Deflection	Minion inherits avoidance
+Tasalio's Rhythm	?Hit	Perfect timing streak narrows window
+Tawhoa's Tending	+TotemLife ?Physical	Totem death explodes
+Tear	?OnKill	Bleeding kills may repeat kill effects
+Tecrod's Revenge	?MinionDamage	Last stand with speed and Soul Eater
+Tectonic Ground	+Aftershock ?Jagged	Aftershocks create jagged ground
+Tectonic Slams	+Aftershock ~AreaSize	Extra weaker smaller aftershocks
+Thornskin I	+Thorns	Increase thorns
+Thornskin II	+Thorns	Increase thorns
+Thrill of the Kill I	?Cull ?Lightning	Cull shocked or electrocuted enemy
+Thrill of the Kill II	?Cull ?Lightning ?Shock	Cull grants lightning and shock chance
+Tireless	?Empower	Chance to preserve empowerment
+Trickster's Shard	?Spell	Mimic casts at threshold
+Tul's Avalanche	?Block ?Spell	Blocks store echoes
+Tul's Stillness	+Chaos +Freeze	Extra chaos contributes to freeze
+Uhtred's Augury	n2	Level boost with exactly two other supports
+Uhtred's Constellation	+Cooldown ?Hit	Two extra uses and cooldown skill variety bonus
+Uhtred's Exodus	n0	Level boost while sole support
+Uhtred's Omen	n1	Level boost with one other support
+Uhtred's Rite	?Flask ?Hit	Life flask damage window
+Unleash	?Spell	Store seals for spell repeats
+Unstable Ground	?GroundDuration ?Hit	Enemies on jagged ground take more damage
+Upheaval	+Fissure ~Hit ~AttackSpeed	Extra fissure with slower weaker hits
+Upwelling I	?MinionDamage	Minion bonus below full mana
+Upwelling II	?MinionDamage	Minion bonus below full mana
+Urgent Totems I	+TotemPlacement	Faster totem placement
+Urgent Totems II	+TotemPlacement	Faster totem placement
+Urgent Totems III	+TotemPlacement +Totem	Faster placement and totem actions
+Uruk's Smelting	+ArmourBreak ?Physical	Repeated full breaks amplify physical up to cap
+Uul-Netol's Embrace	+Chaos +ArmourBreak	Chaos contributes to break
+Vampirism	?Hit	Periodic vampiric boost
+Vanguard I	?StunBuildup ?Guard	Stun grants guard
+Vanguard II	?StunBuildup ?Guard	Stun grants guard
+Varashta's Blessing	?Hit	Recent distinct commands
+Verglas	?Crystal ?Cold	Crystal destruction grants cold
+Vilenta's Propulsion	+CastSpeed	Cast speed also scales projectile speed
+Viridi's Lead	?Crit ?MinionDamage	User crit empowers companion crit
+Vitality I	+LifeRegen	Life regeneration
+Vitality II	+LifeRegen	Life regeneration
+Volatile Shades	?Shade ?Area	Death explosion
+Volatility	?Crit	Critical hits grant volatility
+Volcanic Eruption	?Fire ?Area	Hit ignited target for eruption
+Volt	?MovementSpeed ?Lightning	Move to charge extra lightning
+Vorana's Siege	+AreaSize ?Hit	Larger area with isolated target damage
+Vruun's Aftermath	?Crystal ?Empower	Destroy crystals for extra empowered attacks
+Vruun's Inevitability	?Combo ?AreaSize	Spend combo for area
+Warm Blooded	!	Shorter incoming freeze
+Wasting Hex	+DoT	Curse triggers damaging debuff
+Wildfire	+Ignite	Delayed ignite spread
+Wildshards I	?ProjectileCount	Chance for radial spell shots
+Wildshards II	?ProjectileCount	Chance for radial spell shots
+Wind Blades	+Physical +Wind	Physical hit damage feeds wind blades
+Window of Opportunity I	?Hit	Perfect release bonus with narrower window
+Window of Opportunity II	?Hit	Perfect release bonus with narrower window
+Withering Touch	+Wither ?Chaos	Hits can wither
+Xibaqua's Rending	?Fire ?Area	Fire trigger on landing
+Xoph's Pyre	+Chaos +Ignite	Extra chaos contributes to ignite
+Zarokh's Refrain	^Spell +Cooldown	Three echoes and new cooldown
+Zarokh's Revolt	?Spell +Cooldown	Store seals with new cooldown
+Zenith I	?Spell ?ManaRegen	Spell bonus above 90% mana
+Zenith II	+Cost ?Spell ?ManaRegen	Mana efficiency and high mana bonus
+Zerphi's Infamy	+Glory +LifeRecovery +AreaSize +Hit	Spend life for glory to use stronger wide attack

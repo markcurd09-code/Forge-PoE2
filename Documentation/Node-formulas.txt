@@ -1,0 +1,221 @@
+52||Excess life regen/s,Missing ES|ES restored in 1s~M(x,y)~s.35;ES recharge disabled~1~s0
+1502|Channelling|Seconds channelled,#Curses on you|Curses removed at 2s~B(x>=2&&y>0)~s5
+1594|Plant|?Flask used,#Eligible allied plants nearby|Plants overgrown~x*y~u2
+2814|WeaponHit|#Enemies ignited in 8s|Attack area increase %~M(40,4*x)~d.3
+2967|Curse|?Enemy pinned|Curse expiry suspended~x~u5;Pinned enemy damage reduction %~25*x~s.45
+4331|WeaponHit|?Next attack after qualifying stun,Seconds since stun,?Slam,?Strike|Ancestral boost~B(x>0&&y<=4)~u1;Slam more damage %~B(x>0&&y<=4)*30*z~d.7;Slam area %~B(x>0&&y<=4)*25*z~u.2;Extra strike targets~B(x>0&&y<=4)*2*w~u3;Boosted attack damage increase %~30*B(x>0&&y<=4)~d.55
+4544|WeaponHit|Seconds since mana flask|Attack mana cost efficiency %~25*B(x<=8)~u.25
+4661|Banner|?Target affected|All elemental res %~25*x~s.8
+4810||Seconds elapsed,#Corpses available at ticks|Defilers gained and corpses spent~M(F(x/3),y)~u2
+4959|Cold|?Frozen target,~Enemy elemental resistance %|Resistance ignored on hits in points~x*P(y)~d.6
+5332||#Red supports,#Green supports,#Blue supports|Ignite immunity~B(x>y&&x>z)~s8;Shock immunity~B(y>x&&y>z)~s8;Chill immunity~B(z>x&&z>y)~s8
+5580|Totem|Seconds since totem hit,Normal leech amount|Ravenous remaining seconds~P(8-x)~u.25;Extra leech~B(x<8)*y~s.05
+6088|Poison|?Target already poisoned|Poison magnitude increase %~30*(1-x)~d.5;Poison chance points~50*(1-x)~d.35
+6655|WeaponHit|Bleed age in seconds,?Attack hits|Aggravates bleed~B(x>4)*y~d6
+6695||Seconds since mana flask,Damage taken,Available mana|Mana taken before life~B(x<=8)*M(z,.02*y)~s.05
+7062|Crossbow|?Reloaded recently,#Bolts fired|Expected ammunition saved~.3*x*y~u1
+8607|WeaponHit|Seconds since mana flask|Attack mana cost efficiency %~30*B(x<=8)~u.25
+8916|Shapeshift|Seconds since shifted heavy stun|Intimidate seconds left~P(6-x)~u1;Enemy damage taken increase %~10*B(x<6)~d.7;Enemy damage dealt reduction %~10*B(x<6)~s.65
+9085|Bleed|Base bleed DPS,~Duration increase %,Seconds between applications|Base duration s~1~u0;Duration s~P(1+y/100)~u0;Aggravated DPS before aggravation factor~1.5*x~d0;Single-target uptime %~100*M(1,P(1+y/100)/D(z))~u0
+9290|Bleed|~Net bleed magnitude increase %|Blood Ground DoT increase %~x~d.45;More ground area %~20~u.25
+9323||Seconds since Glory skill|Maximum Rage bonus~15*B(x<=20)~u.5
+9444|Quarterstaff|#Power charges consumed|Additional effective power charges~B(x>0)~d5
+10451||?Entering stealth,ES recharge delay s|Delay saved s~x*M(1,y)~s5
+10500|Blocking|@Block,%Block cap|Shield skill damage increase %~3*F(M(x,y)/2)~d.55
+10873|WeaponHit|#Rage|Physical damage increase %~12*F(x/10)~d.6~Physical
+11392||Physical damage incoming|Taken as fire before mitigation~.05*x~s0;Remaining physical~.95*x~s0;Gain as extra fire %~5~d.8
+11526|Bow|Distance in metres|Crit damage bonus increase % (linear estimate)~50*M(1,x/7)~d.35
+11645|Fragment|Detonation time s|Fragment area increase %~10*x~u.25
+12324||#Infusions collected|Expected extra infusions~.05*x~u3
+12750||Seconds elapsed|Charm charges generated before cap~.2*x~u.6
+12906||Seconds since unpin|Maim remaining s~P(4-x)~u.8;Movement slow %~30*B(x<4)~u.1;Evasion reduction %~15*B(x<4)~d.2;Attack damage increase %~40*B(x<4)~d.5~Attack
+13228||#Power charges after normal gain,#Power charge limit|Expected extra power charges per gain~.02*P(y-x)~u10
+13468||Maximum life,#Allies affected|Life per ally per second~x*.02*B(y>0)~u.12;Total ally life per second~x*.02*y~u0
+13542||Elemental damage taken|Life recouped over full recovery~.2*x~s.05
+13693|Freeze|#Monster power|Surpassing extra consumption chance %~5*x~d.18
+14540||Normal heavy stun buildup,?Sprinting|Heavy stun buildup avoided~x*.65*y~s.1
+14793||#Character level,Nightguard reserved,Eligible incoming loss|Nightguard maximum~100+10*x~s.02;Newly reserved for 5s~M(P(100+10*x-y),z)~s0;Uncovered loss~P(z-P(100+10*x-y))~s0;Spirit available~0~u0
+15287||?Pinned monster,%Physical damage reduction|Physical mitigation ignored by hits %~x*y~d.65
+15606|WeaponHit|#Glory consumed within 6s|Attack damage increase %~M(60,3*x)~d.6~Attack
+15617||Life flask recovery applied,Seconds since use|Initial Guard still in 4s window~.08*x*B(y<4)~s.12
+16150|Companion|~Net companion damage increase %|Player damage increase %~x~d.6~Damage
+16618||@Strength,@Dexterity,@Intelligence|Damage increase %~2*F(M(x,M(y,z))/5)~d.6~Damage
+17600|Companion|Life leeched from hits|Companion leech~x~u.06
+17825||?Surrounded|Dodge distance bonus m~.5*x~u5;Movement speed increase %~10*x~u1
+18081||#Glory skill uses in 6s|Elemental penetration %~20*x~d.6
+18357|Impale|#Impales extracted in 8s|Impale magnitude increase %~M(40,4*x)~d.5
+18419|Totem|?Totem active|Maximum elemental res bonus %~x~s4;All elemental res bonus %~10*x~s.9;Life regen % per second~x~s6~Regen
+19044|Caster|@Mana|Spell damage increase %~3*F(x/100)~d.7~Spell
+19288||%Evade chance,%Deflect chance|Unlucky evade %~x*x/100~s0;Lucky deflect %~2*y-y*y/100~s0;Evade points lost~x-x*x/100~s-.8;Deflect points gained~y-y*y/100~s.6
+19955|Cold||Cold skill level bonus~1~d16
+20677|Remnant|?Stealth broken,#Remnants nearby|Remnants collected~x*y~u2;Remnant effect increase %~20~u.3
+21206|Fire|#Burning kills,Average monster max life|Expected explosions~.05*x~u2;Expected base fire damage across kills~.005*x*y~d0
+21877||Metres from nearest shade|Haunted detection reduction %~20*B(x<=2)~u.12;More damaging ailment DoT %~10*B(x<=2)~d.6
+22247|Strike|?Next strike after life flask,Physical hit before boost|More physical %~30*x~d.6;Physical leech before limits~x*y*1.3*.3~s.04
+22532||Seconds since immobilisation|Intimidate seconds left~P(4-x)~u1;Enemy damage taken increase %~10*B(x<4)~d.7;Enemy damage dealt reduction %~10*B(x<4)~s.65
+22967|Blocking|#Successful blocks|Life gained~10*x~s.1
+23362||?Dodge rolling|Unaffected by chill~x~s4
+23537||Seconds since entering blood stance|Armour increase %~30*B(x<8)~s.4~Armour;Bleeding faster %~10*B(x<8)~d.4
+23557|Totem|?Overgrown melee totem,?Fissure,?Strike,?Slam|Extra fissure branches~x*y~u4;Splash active~x*z~u5;Extra aftershock chance %~25*x*w~d.45
+23630|Ignite|#Ignites inflicted|Reflected ignites~x~s-2
+23685||?Life flask used,?Bleeding,?Corrupted Blood|Bleeding removed~x*y~s4;Corrupted Blood removed~x*z~s4
+23939||Damage taken|Life recoup~.04*x~s.05;Mana recoup~.04*x~u.04;ES recoup~.04*x~s.05
+24764||#Infusions collected|Expected extra infusions~.1*x~u3
+25100||Flask recovery|Additional recovery~.3*x~s.06
+25362||#Combo consumed|Skill damage increase %~M(40,8*x)~d.65~Damage
+25619||?Blind inflicted by hit|Self blind~x~s-6
+25823|Totem|?Totem active,@BootArmour|Additional boots armour~.5*x*y~s.035;Critical bonus reduction %~50*x~s.22;Armour applying to elemental damage %~25*x~s.35
+26563|Bone|#Defilers available|Defilers spent~B(x>=1)~u-1;Bone spell crit increase %~30*B(x>=1)~d.25
+27290|SwordAttack|#Enemies killed recently|Sword area increase %~M(30,3*x)~u.3
+27417|Trap|#Trap order after stealth|Lucky hit chance %~x==1?11:x==2?33:x==3?66:0~d.18
+27491||Damage taken|Bypass to life before other modifiers~x*.05~s-.05
+27512||?Onslaught from flask active,?Life flask used while poisoned|Skill speed increase %~20*x~d1.3~SkillSpeed;Movement speed increase %~10*x~u.8;Poison removed~y~s5
+28329|Fragment|?Fragment triggered recently|Additional projectiles~3*(1-x)~u4
+28408|Shapeshift|#Rage spent returning to human,Maximum life,Missing life|Life restored~M(z,x*.01*y)~s.05
+28492||Evasion before conversion|Armour gained before modifiers~x~s.035;Evasion lost~x~s-.018
+28542|Fire|?Target armour fully broken,%Effective fire damage taken increase|Fire hit damage taken increase %~x*y~d.55
+28613|Warcry|#Warcry power|Additional power~P(10-x)~u.55
+28975|Lightning|Maximum lightning damage|Increase to maximum~.1*x~d0;Mean roll gain assuming uniform rolls~.05*x~d.25
+29514|Grenade||Extra projectiles~1~u6;Detonation time multiplier from this modifier~1.5~u0
+29726|Trap|#Ailments on kill|Cooldown gain chance %~M(100,10*x)~u.15
+29762|Warcry|?Enemy debilitated by warcry|Enemy damage reduction %~10*x~s.8;Movement reduction %~20*x~u.15
+29875||Seconds since mana flask,Damage taken,Available mana|Mana taken before life~B(x<=8)*M(z,.2*y)~s.05
+29881|Shapeshift|?Returned to human,Seconds shifted|Arcane Surge triggered~x*B(y>=8)~u6
+30985||#Infusions collected|Expected extra infusions~.05*x~u3
+31172|ManualAttack|@Dexterity|Attack speed increase %~M(12,F(x/20))~d2~Speed
+31356|Fragment||Extra projectiles~1~u6;Detonation time multiplier from this modifier~.7~u0
+31373|Warcry||Extra empowered attacks~1~u5
+31433|WeaponHit|Incoming physical hit|Damage redirected to one random element~.05*x~s0;Physical remaining~.95*x~s0
+31925||#Curses on you|Damage increase %~30*x~d.6~Damage
+31955|Blocking|#Successful blocks|ES restored~10*x~s.1;Life restored~10*x~s.1
+32151||#Red supports,#Green supports,#Blue supports|Maximum elemental res bonus %~B(M(x,M(y,z))>=5)~s5
+32349||Base martial requirement,Life from strength before penalty|One hand use of two handed swords axes and maces~1~u0;New requirement~3*x~u0;Life lost~.5*y~s-.5
+32655|Companion|?Beast target,?Companion nearby|Culling enabled~x*y~d6
+33099|||Additional charm slots~1~u6
+33229|Bone|#Defilers available,Physical hit|Physical damage prevented~B(x>=1)*M(150,y)~s.1;Defilers spent~B(x>=1&&y>0)~u-1
+33255|Companion|?Companion reaches low life,?Life flask usable|Flask use triggered~x*y~u4
+33369||Normal life leech amount|Extra life leech~.5*x~s.05;Leech persists at full unreserved life~1~u3;Other recovery disabled~1~s0
+33420|Grenade|#Mana flask charges|Martial weapon grenade uses available~F(x/10)~u2;Charges per use~10~u0
+33496||?Using fissures|Surpassing extra branch chance %~12*x~u.3
+33755|Poison|#Necrotic poisons|Wither chance per hit % for 4s~M(100,10*x)~d.25
+33922||?Applying exposure|Extra resistance reduction points~5*x~d1
+34340||Maximum life,#Allies affected|Life per ally per second~.01*x*B(y>0)~u.12;Total ally life per second~.01*x*y~u0
+34473|||Chaos resistance change %~-7~s1
+34497||Damage over time,Seconds since DoT started|Damage after multiplier~x*(y<1?.5:1.5)~s0;Damage prevented~x*(y<1?.5:-.5)~s.05
+35220||?Using fissures|Surpassing extra branch chance %~30*x~u.3
+35809||Seconds since life flask|Life regen % per second~B(x<=10)~s6~Regen
+35966||?Hit recently|Life regen % per second~.5*x~s6~Regen
+36507|Minion|Minion maximum life|Minion life regen per second~x*.03~u.1
+36776||Shade physical damage|Physical converted to chaos~x~u0
+36976|Mark|?Target marked|Culling enabled~x~d6
+37484||Base maximum rage,#Rage spent recently|Maximum rage~2*x~u0;Rage regen per second~F(y/4)~u1;Normal rage effect disabled~1~u0
+37514|Quarterstaff|?Critical hit|Knockback triggered~x~u3
+37619|Slam||Surpassing aftershock chance %~5~d.5
+37688|Trap|#Trap order after stealth|Surpassing rearm chance %~x==1?10:x==2?20:x==3?40:0~d.4
+37778|||General reservation efficiency change %~-20~u.4;Minion efficiency increase %~40~u.4;Net minion efficiency change %~20~u0
+37787||Seconds since mana flask,Damage taken,Available mana|Mana taken before life~B(x<=8)*M(z,.02*y)~s.05
+37872||#Nearby allies|Accuracy per ally~100*B(x>0)~u.025;Attack damage increase %~35*B(x>0)~d.55~Attack
+38398|Herald||Herald crit chance points~8~d1
+38545||Seconds since mana flask,Damage taken,Available mana|Mana taken before life~B(x<=8)*M(z,.02*y)~s.05
+38570|Grenade|#Different grenades fired in 8s|Gain as extra fire %~4*x~d.8
+38628|Poison|#Poisons inflicted recently|Poison duration increase %~M(100,10*x)~d.25
+39102||#Power charges after normal gain,#Power charge limit|Expected extra power charges per gain~.02*P(y-x)~u10
+40292|WeaponHit|@Strength|Accuracy from strength~x~d.025
+40926||?Empowered fissure|Jagged ground area in square metres~x*4*System.Math.PI~u.3
+41394||?Archon active|All elemental res %~20*x~s.75;Movement speed increase %~10*x~u1
+41601|Poison|#Impales on target|Poison magnitude increase %~x~d.55
+41861|Companion||Different companions allowed~2~u3;More companion reservation efficiency %~30~u.25;Less other reservation efficiency %~20~u-.25
+41935|Shapeshift|?Shapeshifted|Maximum fire res bonus %~x~s3;Stun threshold increase %~25*x~s.2~Stun
+42045||?ES recharge began|Elemental Archon triggered~x~u5
+42680|Caster|Fire spell base fire damage|Converted chaos eligible for ignite~x~d0;Remaining fire~0~d0
+42959|Poison|?Target already poisoned|Poison magnitude increase %~60*(1-x)~d.55
+43235||?Using fissures|Surpassing extra branch chance %~12*x~u.3
+43250||?Hit by fire recently,?Hit by cold recently,?Hit by lightning recently|Fire cap bonus %~x~s3;Cold cap bonus %~y~s3;Lightning cap bonus %~z~s3
+43370||Seconds since entering sand stance|Skill speed increase %~10*B(x<8)~d1.3~SkillSpeed;Evasion increase %~30*B(x<8)~s.4~Evasion
+43486||#Power charges after normal gain,#Power charge limit|Expected extra power charges per gain~.02*P(y-x)~u10
+43711||?Using thorns|Thorns critical chance points~6*x~d1
+44017||Base accuracy|Final accuracy~2*x~d0;Added accuracy~x~d.025;Critical hit chance %~0~d0
+44322||Damage taken by shades|Life recouped~x*.1~s.05;Shade life increase %~25~u.3
+44373||?Unwithered enemy entering presence|Wither duration s~8*x~u.6;Wither magnitude increase %~20~d.25
+44424||Seconds since boosted killing blow|Skill speed increase %~20*B(x<8)~d1.3~SkillSpeed;Movement speed increase %~10*B(x<8)~u.8
+44765||Armour movement penalty %|Movement penalty removed %~x~u1
+45202|Totem|#Base totem limit,Available spirit|New limit~2*x~u0;Affordable totems~M(2*x,F(y/75))~u4;Placement charges required~0~u0
+45599||@Block,%Block cap|Damage increase %~F(M(x,y))~d.6~Damage
+45612|Blocking|#Successful blocks|Mana recovered~5*x~u.08
+45874||?Using fissures|Fissure limit increase~x~u6
+46124|Remnant|?Remnant collected recently,Maximum mana|Mana regen per second~.02*x*y~u.2
+46365|Minion||More minion damage %~20~d.7;More minion life %~20~u.3;Minion size increase %~20~u0
+47418||?Used mana flask,#Curses on you|Curses removed~x*B(y>0)~s5
+47490||#Boosted skill uses|Glory gained~x~u1
+47635|Lightning|?Low mana|Additional lightning penetration %~10*x~d.65
+47759|Curse|Base curse activation delay s|Extra curse limit~1~u8;New delay s~2*x~u0;Added delay s~x~u-3
+47994|Trap|#Trap order after stealth|Damage increase %~50*B(x==1)~d.7;Immobilisation buildup %~50*B(x==2)~u.25;Non-damaging ailment magnitude %~50*B(x==3)~u.45
+48418||@Strength|Additional stun threshold~3*x~s.05
+48549||?Enemy has elemental ailment,?Exposure applied|Expiry suspended~x*y~u6;Exposure effect increase %~20*y~d.3
+48925|Cold|#Enemies frozen in 8s|Skill duration increase %~M(40,8*x)~u.3
+49214|Shapeshift|?Shapeshifted|Maximum cold res bonus %~x~s3;Life leeched increase %~15*x~s.35~LifeLeech;Life regen rate increase %~15*x~s.35~LifeRegenRate
+49363|Caster|?Storm or plant spell,Base damage,Cost,Duration s|New damage~(1+.5*x)*y~d0;New cost~(1-.5*x)*z~u0;New duration s~(1-.75*x)*w~u0;More damage %~50*x~d.8
+49467||?At maximum Satiated|Skill speed increase %~20*x~d1.3~SkillSpeed;Movement speed increase %~10*x~u.8
+49547||Physical damage prevented,#Monster power|ES recouped~.05*x*y~s.05
+49770|Shock|#Buried blades nearby|Shock magnitude increase %~2*x~d.5
+49819||Darkness spent in 8s|Blind effect increase %~M(30,F(x))~u.2;Chaos damage increase %~M(30,F(x))~d.6~Chaos
+50673|||Deflected damage prevention points~-5~s.6
+50884|Fire/Cold/Lightning||Elemental penetration %~12~d.7
+51602|Mark|#Enemies near marked target,?Mark active|Enemies blinded~x*y~s2;Marked enemies cannot crit~y~s5
+51850||Armour|Armour applied to chaos hits~.2*x~s.01
+51868||?Ignited|Maximum fire res bonus %~2*x~s3;Armour increase %~50*x~s.45~Armour;Fire damage increase %~50*x~d.55~Fire
+52229|Orb||Orb limit bonus~1~u6
+52618|Caster|Seconds spent shifted,Seconds since return to human|Spell damage increase %~B(y<8)*M(80,10*F(x))~d.7~Spell
+52684||#Blinded enemies nearby|Physical damage increase %~5*x~d.6~Physical
+52880||Maximum life|Corrupted blood removal per second~.02*x~s.1
+53187||?Gained rage recently,#Nearby allies|Rage per ally per second~5*x*B(y>0)~u1
+53237||#Buried blades nearby|Rage effect increase %~2*x~u.35
+53287|Trap||Extra cooldown uses~1~u6
+53607|Totem|#Summoned totems nearby|Armour increase %~10*x~s.32~Armour;Evasion increase %~10*x~s.28~Evasion;Attack damage increase %~10*x~d.6~Attack
+53683|Crossbow|Reload time s|Expected reload time s~.7*x~u0;Expected seconds saved~.3*x~d8
+53910||?Using minions|Fire resistance change %~-10~s1;Cold resistance change %~-10~s1;Lightning resistance change %~-10~s1;Minion elemental gained as extra chaos %~20*x~d.5
+54031||@Dexterity|Life bonus~F(x/4)~s.5
+54289||#Power charges after normal gain,#Power charge limit|Expected extra power charges per gain~.10*P(y-x)~u10
+54425||~Mana regen rate increase %,Flask mana before modifier|Change to mana recovered~x*y/100~u.05
+54603||Fissure lifetime s|Scheduled aftershocks~F(x/4)~d3
+54911|Fire|?Target ignited|Fire resistance reduction points~5*x~d1
+55048||Seconds since hit on low life|More damage %~20*B(x<8)~d.8;More critical damage taken %~50~s-.5
+55114|Hazard|?Electrocute applied,?Freeze applied|Extra electrocute uses~x~u4;Extra freeze uses~y~u4;Surpassing rearm chance %~10~d.45
+55208|Bow|?Wand present,Normal wand bonus|Can equip wand with bow~1~u0;Retained wand bonus~x*.5*y~u0
+55450|Companion|?Shapeshifted,?Companion nearby|Companion skill speed increase %~20*x*y~d1;Companion movement increase %~10*x*y~u.4
+55958||Enemy maximum life,Seconds on blood ground|Corrupted blood gained before limits~.02*x*y~d0
+55982|Impale|#Necrotic poisons|Impale magnitude increase %~M(45,15*x)~d.5
+56016|Projectile|?Armour fully broken|Pierce enabled~x~u5
+56112|Warcry|?Warcry while ignited|Ignite removed~x~s5
+56349|||Maximum life~1~s0;Chaos immunity~1~s0;Bleed immunity~1~s0
+56388|Banner|?Banner placed,#Damaging ailments|Damaging ailments removed~x*y~s4;Banner aura magnitude increase %~15~u.5
+56997||?Hit heavy stuns|Culling enabled~x~d6
+57388|WeaponHit|?Critical hit,Normal stun buildup|Extra stun buildup~.3*x*y~d.08
+57513||Maximum ES before conversion,Maximum mana before conversion,Base mana cost|Mana after simple conversion~x+y~u0;Remaining ES~0~s0;New cost~2*z~u0
+57538|Curse|#Impales on target|Curse magnitude increase %~M(20,2*x)~u.6
+58714|Grenade||Extra cooldown uses~1~u6
+58817|Totem|?Ballista in use|Ballista limit bonus~x~u6
+59263|SwordAttack|#Enemies killed recently|Sword attack speed increase %~M(20,2*x)~d2~Speed
+59387||#Elemental infusions consumed|Power charges before cap~x~u3
+59451||#Withered stacks|Chaos hit damage taken increase %~5*M(10,x)~d.6;Damage over time enabled~0~d0
+60267||?Low mana at flask use,?Unreserved mana filled|Flask effect retained~x*y~u4
+60404||?Target heavy stunned,Minimum hit,Maximum hit|Mean lucky roll gain (uniform integer hits)~x*Lucky(y,z)~d.25
+60619|Shapeshift|?Shapeshifted|Maximum lightning res bonus %~x~s3;Faster ES recharge start %~20*x~s.3;Recharge rate increase %~20*x~s.3
+60764|Bow|~Net projectile speed increase %|Bow damage increase %~x~d.6~Bow
+60955|Warcry|#Active molten fissures|Aftershocks triggered per warcry~x~d3
+60992|Companion|Life recovery from flask|Life restored per companion before cap~x~u.07
+61197||Seconds standing on Blood Ground|Satiated gained before cap~F(x)~u2
+61942||?Non-unique sceptre,?Talisman equipped,Base spirit|Pair allowed~x*y~u0;Spirit remaining~.5*z~u0;Non-minion reservation efficiency multiplier~.5~u0
+62210|Command||Extra maximum Puppet Master stacks~1~u5;Command mana efficiency increase %~15~u.3
+62455|Banner|Seconds since leaving banner|Linger seconds left~P(2-x)~u3
+62609|Totem|Totem age s,#Nearby allies,?Totem active|Allies with Onslaught~B(x>=4)*y*z~u4;Attack speed increase with active totem %~8*z~d1.5~Speed
+63031||Seconds elapsed,#Rare and unique monsters nearby|Glory gained at constant count~F(x/2)*y~u2
+63074|Chaos||Chaos skill level bonus~1~d16
+63451||#Heavy stuns on rare or unique enemies|Endurance charges before cap~x~u3
+63541||Deflected critical hit before prevention|Extra prevention before caps~x*.15~s.05
+63659|Trap||Trap skill level bonus~1~d16;Trap limit bonus~1~u6
+63739|Remnant|?Collected remnant recently|Life regen % per second~2*x~s6~Regen
+64327||Time to empty heavy stun buildup s|New time s~x/1.5~s0;Seconds saved~x/3~s2
+64601||?Both hands empty,@ItemEvasion,@ItemES,#Skill level 1-40|Quarterstaff skills usable~x~u0;More attack speed %~x*F(y/75)~d2;Crit chance points~.1*x*F(z/10)~d3;Base physical minimum~x*Low[(int)w]~d0;Base physical maximum~x*High[(int)w]~d0
+65193|ManualAttack|#Enemies within two metres|Attack speed increase %~3*x~d2~Speed
+65256|Hazard|Seconds armed|Critical damage bonus %~M(100,25*F(x))~d.35

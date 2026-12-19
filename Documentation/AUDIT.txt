@@ -1,0 +1,74 @@
+﻿FORGE 1.37   /   ROUTE FORECAST
+Preview uses the full selected order and the existing Effects model. Weapon totals are isolated estimates. They omit gear-wide additive bonuses, actual rotation timing, support multipliers and crit outcomes. Gear defence estimates include tree scaling and flat values. Resistance totals cover direct unconditional lines only. Saved branch history is not reconstructed. The step list is the reference for conditional and unmodelled changes.
+
+FORGE 1.36   /   RESCAN CONTINUATION
+Applied F5 review now calculates the future order using the current build and connected scanned nodes, including when the saved mode was a simulation. Tests exercise an obsolete lock, a valid lock, the saved points shortcut, cancellation, first continuation and the first differing step. Offline synthetic tests only.
+
+FORGE 1.35   /   INTERFACE
+Offline tests switch between gear and history and between summary and details. Layout bounds and button widths checked at simulated 96, 120, 144 and 192 DPI viewport sizes. Screenshots use example items and a synthetic profile. No changes to the scoring formulas or passive route calculation. Small windows scroll the fixed workspace. These checks do not verify live gameplay or native scaling on multiple monitors.
+
+FORGE 1.34   /   CURRENCY AND SAVED ROUTES
+Offline tests cover the supplied currency coordinates, all 52 scaled slot centres, gap rejection, stack replacement, saved path order across display lengths, attribute selections, continuations and review-only F5 captures. The layout assumes a left-aligned game panel. If your UI scale changes, recalibrate. Empty cells are not removed automatically. No live game checks were performed.
+
+FORGE 1.33   /   SUPPORT INTERACTIONS
+The table gemrules.tsv contains named rules for the 541 previously tracked records. Source references for mechanics include https://poe2db.tw/us/Support_Gems, https://poe2db.tw/us/Bone_Shrapnel, https://poe2db.tw/us/Burning_Inscription and https://poe2k.com/db/gems/supports/darktongues-reproach. The original skill and compatibility snapshots remain in force. The estimates and wording are local to Forge.
+
+Forge-Probes.tsv shows synthetic tests. Each available support was paired with one sample ability, sometimes with a companion attack or extra links to meet socket requirements. 279 pairings were listed and 260 used approximate compatibility. The test compares the F8 weighted score of a deliberately artificial ring containing many stats, then searches matching passive lines for the first changed node score. The ring combines parsed lines and injected numbers which cannot all occur together on a real item. 373 changed both, 31 only F8 and 111 only a node. 24 behaviour notes had no numeric effect. Two unused entries were excluded. A changed score does not guarantee the final verdict or recommended route changes. Forge-Interactions.tsv gives candidate text matches only, not proof of relevance. To repeat all probes set FORGE_PROBE=1 before running Test.cmd and Verify.exe test.
+Base relevance factors are 1.18, 1.36 for stronger cues, 0.75 for weaker ones and 0 for exclusions. Conditional estimates generally use 1.09. These are planning choices, not measured effects. Factors combine within each applicable skill with a ceiling of 1.6 and are averaged over the rotation. Newly enabled utility relevance respects explicit uptime values. Exact effects, complete compatibility and live behaviour were not tested. No game inputs were sent during verification.
+
+FORGE 1.32   /   ITEM EXPLANATIONS
+
+The local explanation uses signed contributions from the existing comparison engine. Passive changes, custom ratings and estimated effects can appear among the reasons. Only a short selection is shown. The original verdict and underlying weights remain unchanged. No new gameplay accuracy rating was assigned.
+Offline tests include life gains and losses, identical items, marginal changes, missing gear, a resistance cap loss, a Parry shield, a confirmed Blade Conduit requirement, inventory consistency and an uncut gem upgrade. The packaged regression suite was run without a live game.
+
+FORGE 1.31   /   COLLECTION
+Synthetic checks passed for three grid shapes, manual alignment, duplicate handling, page serialisation, comparisons, set shortlist, uncut Skill, Spirit and Support categories, a support tier and Lineage exclusion, confirmed level, sockets, quality, requirements and gear risk. No live game validation. See README for limitations. The prior support rules remain estimates.
+Cutting data includes 327 rows across 291 distinct names. Equipment-granted skills may be absent. Recommended support candidate lists use six database pages with Blade Eruption added for Charged Slash. Sources
+https://poe2db.tw/us/Uncut_Skill_Gem
+https://poe2db.tw/us/Uncut_Spirit_Gem
+https://poe2db.tw/us/Uncut_Support_Gem
+https://poe2db.tw/us/Support_Gems
+https://www.pathofexile.com/developer/docs
+See 1.29 below for the six ability links.
+
+FORGE 1.30   /   ATTRIBUTE CHOICES
+Verified 305 selectable attribute nodes, a two-step Intelligence requirement, a fixed Intelligence gain, the Falcon Technique threshold, defensive and spell priorities, locked paths across six starts, stable short previews, step labels and selected detail text. The planner uses heuristic estimates. It does not read gem attribute requirements, optimise a full combat simulation or spend points for you. No live game test.
+
+FORGE 1.29   /   SUPPORT LINKS
+Offline checks cover 641 distinct catalogue names and six support list counts, conditional Blade Eruption detection, F8 and passive scoring, saved links, build undo, removing skills, blocked ailments, isolated spell and attack effects, and incomplete colour totals. This is an implementation test and does not verify live DPS or in-game compatibility. See README and Forge-Supports.tsv for coverage and assumptions.
+Database snapshot and compatibility sources
+https://poe2db.tw/us/Support_Gems
+https://poe2db.tw/us/Parry
+https://poe2db.tw/us/Bloodied_Blade
+https://poe2db.tw/us/Blade_Conduit
+https://poe2db.tw/us/Conduit_of_the_Stormy_Seas
+https://poe2db.tw/us/Charged_Slash
+https://poe2db.tw/us/Fireball
+
+Earlier baseline (without configured links)
+
+FORGE 1.28   /   AUTOMATIC INPUTS
+
+Of the 201 calculators previously requiring inputs, 14 can evaluate with compatible saved build data and another seven with sheet totals. A further 12 can use partial inputs across the tested profiles. 168 still need context. These are input availability counts, including zero results and inactive gates. A result does not guarantee allocation, route eligibility or a gear score. The other 20 original calculators remain automatic.
+Forge-Input-Audit.tsv was generated from the running C# rules using synthetic profile variations. The tests cover automatic thresholds, global armour and block, passive cap bonuses, manual overrides, shared counts, undo, skill changes and simulated OCR agreement. Real game OCR and combat were not verified. Gear-only estimates use set I. Rates and weights are approximate. Operations use the bundled English snapshot.
+Charged Slash can charge existing blades. Conduit placement supplies no default Buried Blade count. Confirm a source such as Blade Eruption before entering a count. A user-supplied count is shared by Blade Transistor and Bladekeeper.
+https://poe2db.tw/us/Charged_Slash
+https://poe2db.tw/us/Blade_Conduit
+https://poe2db.tw/us/Conduit_of_the_Stormy_Seas
+https://poe2db.tw/us/Blade_Eruption
+https://mobalytics.gg/poe-2/guides/block
+
+Previous version reference follows.
+
+FORGE 1.27   /   PASSIVE CALCULATORS
+
+All 221 IDs in the previous review list have an individual calculation. The 268 flagged lines and 72 companion lines are grouped into 221 primary calculations and 119 linked lines to avoid counting split effects twice. The comparison used the 1.26 review list and checked IDs and source text against the bundled mechanics. See Forge-Node-Review.tsv for formulas and worked values. Examples use synthetic inputs and do not set profile values.
+
+20 calculators need no manual inputs. 201 take one or more inputs, some shared. Of the same 221 nodes, 178 have no special tree flag, 27 are keystone previews and 16 have unlock constraints. Restricted nodes stay out of automatic paths. Other filters, penalties, locked routes and manual overrides still apply. These counts describe implementation coverage. They do not measure gameplay accuracy.
+
+Offline verification passed all 221 examples, 1,768 range checks, selected arithmetic assertions, a connected set I gear swap across the Falcon Technique threshold from 79 to 80 Dexterity, and profile persistence. The ability audit exercised 564 profiles and six starts. The regression suite includes gear, scanning with simulated input, locked routes, setup and overlay logic. These checks catch missing rules, invalid numbers and regressions. Only selected cases have independent expected numbers. No live game verification or new independent rating.
+
+Limits
+A calculator describes the listed effect under the entered conditions. It does not simulate an encounter, enemy behaviour, every triggered skill, alternative resource conversion or the precise damage of a rotation. Route weights estimate value. Only effects with matching fields or gear-sensitive rules affect item calculations directly. A threshold estimate based on flat item deltas can miss multiplicative interactions. Alternate two-handed changes do not update set I totals. Sniper assumes a linear distance curve to the stated seven-metre endpoint. Blade Transistor requires a confirmed Buried Blade count. Conduit counts alone are insufficient evidence.
+
+Sources include the bundled tree and effect text, https://poe2db.tw/us/Buried_Blade and https://poe2db.tw/us/Conduit_of_the_Stormy_Seas. See README and NOTICE for the data snapshot.
