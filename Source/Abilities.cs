@@ -359,7 +359,7 @@ partial class Forge {
     if(!q.Rank.Contains("Spell damage")||q.Combo==true||!fire.Contains("Cast Speed"))throw new Exception("Spell");
     f.ChangeSkills(new[]{"Skeletal Sniper"});
     if(q.Rank[0]!="Minion damage"||q.Rank[2]!="Spirit"||f.Latest()==fire||new Plan(q,10,false,true).routes[0].ids.SequenceEqual(caster))throw new Exception("Minion");
-    var saved=f.json.Deserialize<Dictionary<string,Profile>>(File.ReadAllText(file))["Duelist"];
+    var saved=f.json.Deserialize<Dictionary<string,Profile>>(File.ReadAllText(file))["New character"];
     if(saved.Abilities.Single()!="Skeletal Sniper"||saved.StartZone!=1)throw new Exception("Persistence");
     f.CloseSkills();f.pop.Dispose();f.coach.Dispose();
    }

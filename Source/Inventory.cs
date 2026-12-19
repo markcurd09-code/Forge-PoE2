@@ -393,7 +393,7 @@ partial class Forge {
   var p=new Profile{Known=true,ChaosKnown=true,Res=new[]{75,75,75},Passives=new int[0]};
   new Skills(Ability.combo).Apply(p);
   var bag=new Bag();p.Bags["Inventory"]=bag;
-  string item="Item Class: Body Armours\nRarity: Rare\nVortex Shelter\nVagabond Armour\n--------\nArmour: 134 (augmented)\n+21 to maximum Life";
+  string item="Item Class: Body Armours\nRarity: Rare\nPractice Coat\nVagabond Armour\n--------\nArmour: 134 (augmented)\n+21 to maximum Life";
   string prior=item.Replace("134","15").Replace("21","2");
   p.Gear["Body"]=prior;
   bag.Calibrate(new Point(721,430),new Point(1106,570),1280,720);
@@ -402,7 +402,7 @@ partial class Forge {
   var gear=Assess(p,bag.items[0]);
   if(!gear.gear||gear.score<=0)throw new Exception("Gear scan "+gear.detail);
   var plan=Combine(p,bag,new List<Entry>{gear});
-  if(!plan.Contains("Vortex Shelter")||p.Gear["Body"]!=prior)throw new Exception("Shortlist "+plan);
+  if(!plan.Contains("Practice Coat")||p.Gear["Body"]!=prior)throw new Exception("Shortlist "+plan);
   foreach(int rows in new[]{5,12,24}){
    var g=new Bag{rows=rows,cols=rows==24?24:12};int size=360/g.cols,x=rows==5?870:40,y=rows==5?375:105;
    using(var bm=new Bitmap(1280,720)){

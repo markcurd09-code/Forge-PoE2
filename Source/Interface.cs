@@ -160,7 +160,7 @@ partial class Forge {
   gearSave=ActionBtn("Save copied gear",36,431,174,()=>ReadItem(true));hints.SetToolTip(gearSave,"Press Ctrl+C over an equipped item in PoE2 first.");
   var menu=new ContextMenuStrip{Font=Font,ShowImageMargin=false};
   menu.Items.Add("Import PoB gear",null,(o,e)=>Safe(Import));
-  menu.Items.Add("Load combo gear",null,(o,e)=>Safe(LoadCombo));
+
   menu.Items.Add("Try example",null,(o,e)=>Safe(Demo));
   gearMore=ActionBtn("More...",218,431,107,()=>menu.Show(gearMore,new Point(0,gearMore.Height)));
   gearMore.Disposed+=(o,e)=>menu.Dispose();
@@ -211,7 +211,7 @@ partial class Forge {
   render("Equipment",itemsPage);
   p.Gear["Shield"]=Sample(0);p.Gear["2H weapon"]=Finisher;RefreshLists();
   loading=true;
-  p.Res=new[]{32,-10,-10};p.Known=true;p.ChaosKnown=true;known.Checked=true;
+  p.Res=new[]{25,-5,10};p.Known=true;p.ChaosKnown=true;known.Checked=true;
   for(int i=0;i<3;i++)res[i].Value=p.Res[i];
   loading=false;
   var details=Item.Compare(p,new Item(Sample(1)+"\n8% increased Attack Speed\nAdds 3 to 16 Lightning Damage to Attacks"),"Shield");

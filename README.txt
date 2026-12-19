@@ -1,6 +1,10 @@
-﻿FORGE 1.37    /    GEAR AND PASSIVE TREE
+﻿FORGE 1.38    /    COMMUNITY EDITION
 
-Close older versions and extract the ZIP. Run Forge.exe on Windows 10 or 11. Existing saved gear is reused. This unsigned preview includes a Source folder with code, embedded data and build scripts. Documentation contains the audits and notices. Tools contains the optional updater.
+Extract the complete ZIP to a new folder. Close older Forge windows and launch Forge.exe on Windows 10 or 11. This unsigned release starts with a blank profile in %LOCALAPPDATA%\ForgeCommunity\profiles.json and never imports the old profiles automatically. First launch opens Guided setup. Use a nickname for your character.
+
+FEEDBACK
+Select Feedback at the bottom right. Describe the issue or suggestion in 3 to 3,000 characters. To include screenshots, select Add screenshot or use Win + Shift + S to crop a region and choose Paste image. Up to two PNG or JPEG images are converted to JPEG, resized to 2048 pixels on the longest side if needed and given generic names. Review both previews and remove unwanted images. Hide private information in the picture before attaching it.
+Send feedback first checks GitHub for the delivery configuration. If unavailable, nothing is sent. When configured, it submits the message and any chosen images to a Google-hosted mail relay over HTTPS. The developer receives them by email. Network service providers can process connection information. No account, local filename, log, build or saved profile is attached automatically. A success indicator means the mail service accepted the request. It cannot confirm inbox delivery. If sending fails, the open draft remains available.
 
 PATH FORECAST
 Open Passive routes and select Why this path? below the map. The compact rows show one change per category. Open the explanation for totals and the individual steps. Press Esc to close.
@@ -14,7 +18,7 @@ Already applied the scan? In Continue my scanned tree choose Recalculate. In Pla
 
 FIND YOUR WAY AROUND
 Equipment shows the active character, main skill and gear. Select a slot to inspect it. Recent checks switches the left list to past comparisons. Full details opens the original breakdown and Summary brings back the four scores. The numbers are estimated score changes. Elemental and lightning overlap damage and should not be added together.
-More under Equipped opens PoB import, combo gear and a demo. Edit build controls priority and weapon scoring. Abilities opens the rotation and support editor. Passive routes contains Passive bonuses and F5 scans below the map. Settings holds the check key, overlay position and log.
+More under Equipped opens PoB import and a demo. Edit build controls priority and weapon scoring. Abilities opens the rotation and support editor. Passive routes contains Passive bonuses and F5 scans below the map. Settings holds the check key, overlay position and log.
 Bags / Stash lets you select a layout and page. Done saves the selection and closes. Use page opens it without closing. Choose a unique name per stash tab.
 
 F8 EXPLANATIONS
@@ -125,15 +129,8 @@ Rescan tree starts an empty session without changing saved points. At 16:9 and 1
 Plan from zero (simulation)
 Preview a fresh tree from your chosen starting pair with the same 123 point target. Fresh and continuation locks are independent. The route menu offers damage and defence alternatives when distinct. Check attributes, gem and equipment requirements, and any conditional drawbacks before changing your character.
 
-Preview combo gear substitutes Arvil's Wheel and Onslaught Scratch only for planning. It starts unchecked. Turn it off to use only the saved equipment. Use Load combo gear on Equipment to save both items if desired.
 Teal marks allocated points and gold marks a proposed route. Click the map to inspect a node. Drag to pan, use the wheel to zoom, or click an allocation step to centre it. Full map and Fit route reset the view. Copy steps transfers the ordered list to your clipboard.
 Scores are heuristics based on supported stats and your selection. They weight attack, sword, lightning, bleed, parry, block and selected defensive effects by priority and equipment. Some travel nodes score zero. Keystone, jewel, special and restricted nodes are excluded from automatic picks. This does not optimise every conditional passive or model refund costs, ascendancies, support gems, weapon-specific passive sets, or exact DPS. Always check the in-game tooltip. The 4,456-position map uses the bundled 1.0 graph with passive names and stats from Path of Building Community, dev/src/TreeData/1_0/tree.json. Game data copyright Grinding Gear Games.
-
-SET UP THE DUELIST
-1. Click Load combo gear and confirm. This replaces only Shield and 2H weapon with your copied Arvil's Wheel and Onslaught Scratch. The original main weapon stays saved. No changes are made in PoE.
-2. The included set II copy has 94.25 physical weapon DPS. If you only want to replace the saved sword, skip step 1 and use Ctrl+C over the sword in set II, then Save copied gear.
-3. Switch to set I and press F7 with the character sheet open. Resistance checks use this snapshot for shared gear and the shield set. Set II estimates subtract set I weapon and shield resistances and add the two-hander. This assumes identical other bonuses. Missing or inactive weapons leave set II changes unprojected.
-4. F8 detects the weapon class. The 2H slot is independent. The setup assumes one one-handed sword with a Parry shield and a two-handed sword. Resave a changed baseline. Select a different preset in Edit build to switch the rotation off. It starts enabled for Duelist. It overrides the Physical / Mixed hits menu.
 
 CONDUIT COMBO
 The preset uses Parry, Conduit of the Stormy Seas, Blade Conduit, Bloodied Blade and Charged Slash. It favours physical weapon damage that can convert to lightning, added lightning, bleed magnitude and effect duration. Check whether the shield grants Parry. The breakdown shows alternative changes per average base hit assuming Bloodied Blade physical, Blade Conduit converting 100% of physical to lightning, and Charged Slash converting 75%. These are not additive. Readied Spin cannot itself shock. Hitting the placed conduit and sending projectiles through it are separate triggers.
@@ -170,15 +167,12 @@ F5    Open the passive tree and tap once per view.
 GEAR
 Save each equipped item via Ctrl+C and Save copied gear. The score summarises offence, defence and utility. Each scored stat shows a raw difference and a weighted contribution. Scroll in Forge or select a recent check to see every changed line from both copies, including requirements, socket details and modifiers that are unscored. A positive score with REVIEW can still be a poor swap. Check the warnings and unscored lines. The comparison is a physical sword-and-shield estimate. Some conditional effects and item types are unsupported. Tooltips already include local weapon/armour bonuses in their displayed totals. These are not counted twice.
 
-DUELIST    /    USE THE FIVE SCREENSHOTS
-Choose your Forge character. Click Passive bonuses, select Your five screenshots and click Apply. No need to capture them again. New gear comparisons include the tree adjustment. Previously saved comparisons are historical. Use Passive bonuses > Disable passive adjustments > Apply to turn this off. Existing build priorities are suspended while the passive model is enabled.
-
 F5    /    REFRESH YOUR TREE
-1. Use the same zoom as the reference shots, a 16:9 game window, default UI scale and your chosen class start for PoE 2 version 1.0. Move the pointer off nodes and clear search highlights.
+1. Use the fully zoomed-out view, a 16:9 game window, default UI scale and your chosen class start for PoE 2 version 1.0. Move the pointer off nodes and clear search highlights.
 2. Tap F5 on the centre, then on your allocated branches. Each press captures the visible game client once. Keep any private windows and chat out of view. Pan manually for additional branches. No continuous capture.
 3. Forge matches node positions against the graph and keeps connected bright nodes from the selected start. Added points are applied automatically when the captures cover the previously applied set. After a respec, clear views, capture all branches, select Passive bonuses > This session's F5 scans and Apply to replace the old set. Undo last view restores bonuses automatically applied by that view if they are still active. A later manual selection stays in place. Clear views leaves saved bonuses alone. Scans below 1920 pixels wide or outside the supported aspect ratio are preview only. Empty or weaker repeat scans leave the previous view intact. If a low-resolution preview is present, clear views and rescan at 1920 x 1080 or higher. Check the count before replacing a saved set.
-4. Use F5 / Passive tree to inspect or export the current session. Close the map before scanning. Captures stay in memory until exit or clear (18 views per region per profile maximum). PNG exports include visible game content. Saved node IDs and attribute choices persist. The example selection comes from five Duelist screenshots. Blank areas are outside the captures or covered by interface panels.
-5. The reference matches 53 regular points, including eleven inferred attribute choices. The separate Master at Arms ascendancy is excluded. Class-specific tree variants, keystones, weapon-set-specific allocations, disconnected passives, jewels, unrecognised stats and future versions are not reliably modelled. Errors can occur with highlights, tooltips or UI changes. Version 1.0 node coordinates and stat facts derived from Path of Building Community, PathOfBuilding-PoE2, dev/src/TreeData/1_0/tree.json, downloaded 19 December 2026. Game data © Grinding Gear Games. Unofficial fan tool.
+4. Use F5 / Passive tree to inspect or export the current session. Close the map before scanning. Captures stay in memory until exit or clear (18 views per region per profile maximum). PNG exports include visible game content. Saved node IDs and attribute choices persist.
+5. Ascendancy points are excluded. Class-specific tree variants, keystones, weapon-set-specific allocations, disconnected passives, jewels, unrecognised stats and future versions are not reliably modelled. Errors can occur with highlights, tooltips or UI changes. Version 1.0 node coordinates and stat facts derived from Path of Building Community, PathOfBuilding-PoE2, dev/src/TreeData/1_0/tree.json, downloaded 19 December 2026. Game data © Grinding Gear Games. Unofficial fan tool.
 https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/dev/src/TreeData/1_0/tree.json
 
 SCORING
@@ -213,7 +207,7 @@ English standard copies only. Designed for the sword setup above or a standard o
 Optional import reads supported slots from a saved Path of Building 2 XML file's active item set, first weapon pair only. It replaces the profile's saved gear after confirmation. Imported items may omit base properties or include variant lines. Replace them with in-game copies for reliable comparisons. Import is experimental, tested only with synthetic data.
 
 PRIVACY
-One manual check key sends Ctrl+C to a foreground game process matching a supported PathOfExile name. This overwrites your clipboard. Forge checks for a changed clipboard sequence and reads text once. The two copy buttons read clipboard text on demand. F7 captures the foreground game client area once. No traffic inspection, game file access, automatic equipping or network calls. Saved gear, settings and up to 40 comparisons per character are stored in %LOCALAPPDATA%\ForgeAdvisor\profiles.json. Close Forge and remove that file to reset all profiles. Unofficial project, unaffiliated with Grinding Gear Games. Check current rules at https://www.pathofexile.com/developer/docs before use.
+One manual check key sends Ctrl+C to a foreground game process matching a supported PathOfExile name. This overwrites your clipboard. Forge checks for a changed clipboard sequence and reads text once. The two copy buttons read clipboard text on demand. F7 captures the foreground game client area once. No traffic inspection, game file access, automatic equipping or unattended feedback uploads. Saved gear, settings and up to 40 comparisons per character are stored in %LOCALAPPDATA%\ForgeCommunity\profiles.json. Close Forge and remove that file to reset all profiles. Unofficial project, unaffiliated with Grinding Gear Games. Check current rules at https://www.pathofexile.com/developer/docs before use.
 Version 1.1 - Click Try example repeatedly to cycle through orange review, green upgrade, red downgrade and yellow sidegrade. Green stat lines show increases, red lines show decreases. Blue indicates missing information or no scored change. Both F8 and Compare copied item display the overlay.
 Version 1.2 - Overlay uses a single rendered image to prevent the background obscuring details. Long results remain available in the Forge window.
 

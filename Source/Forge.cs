@@ -349,7 +349,7 @@ partial class Forge:Form{
  [DllImport("user32.dll")]static extern uint GetWindowThreadProcessId(IntPtr h,out int pid);
  [DllImport("user32.dll")]static extern uint GetClipboardSequenceNumber();
  static Color bg=Color.FromArgb(13,19,29),panel=Color.FromArgb(29,41,57),gold=Color.FromArgb(245,199,123),ink=Color.FromArgb(230,235,242);
- static string file=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"ForgeAdvisor","profiles.json");
+ static string file=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"ForgeCommunity","profiles.json");
  JavaScriptSerializer json=new JavaScriptSerializer{MaxJsonLength=32000000};
  Dictionary<string,Profile> db=new Dictionary<string,Profile>();
  Profile p;ComboBox profiles,focus,style,ring,key,position;CheckBox known;NumericUpDown[] res=new NumericUpDown[3];Label status;ListBox gear,history;TextBox result;Popup pop=new Popup();int example;Timer hide=new Timer{Interval=8500};bool loading,busy;
@@ -364,7 +364,7 @@ partial class Forge:Form{
  Header();
  if(!test&&File.Exists(file))db=json.Deserialize<Dictionary<string,Profile>>(File.ReadAllText(file));
  bool firstUse=db.Count==0&&!test;
- if(db.Count==0)db["Duelist"]=new Profile();
+ if(db.Count==0)db["New character"]=new Profile();
  Equipment();
  comboBox.CheckedChanged+=(o,e)=>{if(!loading&&p!=null){p.Combo=comboBox.Checked;style.Enabled=!comboBox.Checked;Settings();status.Text=p.Combo==true?"Combo active. Save your two-handed sword and Parry shield separately.":"Standard scoring active.";}};
  pop.trace=Record;
@@ -409,7 +409,7 @@ partial class Forge:Form{
  void Save(){Directory.CreateDirectory(Path.GetDirectoryName(file));File.WriteAllText(file+".tmp",json.Serialize(db));if(File.Exists(file))File.Replace(file+".tmp",file,null);else File.Move(file+".tmp",file);}
  void NewProfile(){using(var d=new Form{Text="New character",ClientSize=new Size(320,90),StartPosition=FormStartPosition.CenterParent}){
  var t=new TextBox{Left=12,Top=12,Width=290,MaxLength=32};var ok=new Button{Text="Create",DialogResult=DialogResult.OK,Left=225,Top=50};d.Controls.Add(t);d.Controls.Add(ok);d.AcceptButton=ok;if(d.ShowDialog(this)!=DialogResult.OK)return;var name=t.Text.Trim();if(name==""||db.ContainsKey(name))return;db[name]=new Profile();profiles.Items.Add(name);profiles.SelectedItem=name;Save();}}
- void LoadProfile(){StopBag();CancelOffer();revert.Enabled=false;editingPath=false;mapping=false;scanState.Text=scanHint;generation++;if(IsHandleCreated){pop.Hide();}loading=true;p=db[profiles.Text];var chosen=global::Skills.Of(p);if(chosen!=null)p.Combo=chosen.Conduit;if(p.Rank==null||p.Share==null||p.Rank.Length!=3||p.Share.Length!=3||p.Rank.Distinct().Count()!=3||p.Rank.Any(t=>!Priorities.names.Contains(t))||p.Share.Any(t=>t<1||t>100)||p.Share.Sum()!=100){p.Rank=Priorities.Default();p.Share=new[]{50,30,20};if(profiles.Text=="Duelist")p.Focus="Top 3";}if(!p.Combo.HasValue)p.Combo=profiles.Text=="Duelist";if(p.Abilities==null&&p.Combo==true)p.Abilities=Ability.combo.ToArray();comboBox.Checked=p.Combo==true;style.Enabled=!comboBox.Checked;chaos.Value=p.Chaos;focus.SelectedItem=p.Focus;style.SelectedItem=p.Style;ring.SelectedItem=p.Ring;known.Checked=p.Known;for(int i=0;i<3;i++)res[i].Value=p.Res[i];loading=false;RefreshLists();
+ void LoadProfile(){StopBag();CancelOffer();revert.Enabled=false;editingPath=false;mapping=false;scanState.Text=scanHint;generation++;if(IsHandleCreated){pop.Hide();}loading=true;p=db[profiles.Text];var chosen=global::Skills.Of(p);if(chosen!=null)p.Combo=chosen.Conduit;if(p.Rank==null||p.Share==null||p.Rank.Length!=3||p.Share.Length!=3||p.Rank.Distinct().Count()!=3||p.Rank.Any(t=>!Priorities.names.Contains(t))||p.Share.Any(t=>t<1||t>100)||p.Share.Sum()!=100){p.Rank=Priorities.Default();p.Share=new[]{50,30,20};}if(!p.Combo.HasValue)p.Combo=false;if(p.Abilities==null&&p.Combo==true)p.Abilities=Ability.combo.ToArray();comboBox.Checked=p.Combo==true;style.Enabled=!comboBox.Checked;chaos.Value=p.Chaos;focus.SelectedItem=p.Focus;style.SelectedItem=p.Style;ring.SelectedItem=p.Ring;known.Checked=p.Known;for(int i=0;i<3;i++)res[i].Value=p.Res[i];loading=false;RefreshLists();
  Rail(false);WelcomeGear();if(!string.IsNullOrEmpty(p.LastCandidate))LiveBuild(true);}
  void WelcomeGear(){
   ShowText("Check an item\n\n"+(key.Text=="Off"?"Hotkeys are off. Copy an item in game, then choose Compare copied item.":"Hover over an item in PoE2 and hold "+key.Text+" briefly.")+"\nForge compares it with the gear saved for this character.\n\nSave equipped gear\nPress Ctrl+C over an equipped item, then click Save copied gear.\nGuided setup walks you through every slot.\n\nReview a previous check\nSelect Recent checks, then pick an item from the list.");
@@ -644,7 +644,7 @@ partial class Forge:Form{
 #else
  [STAThread]static void Main(){Application.EnableVisualStyles();Test();}
  static void Test(){
- ExplainTests();CollectionTests();CheckLinks();ScenarioChecks();Item.EquipmentTests();PassiveAudit();TestAbilities();TestBuildChanges();GuideTests();TestAdvice();TestPriorities();PlanTests();
+ FeedbackChecks();ExplainTests();CollectionTests();CheckLinks();ScenarioChecks();Item.EquipmentTests();PassiveAudit();TestAbilities();TestBuildChanges();GuideTests();TestAdvice();TestPriorities();PlanTests();
  var gate=new PressGate();
  if(gate.Begin(0,0,false)||gate.Begin(0,300,true))throw new Exception("up or stale");
  for(int i=0;i<6;i++){long start=i*300;if(gate.Begin(start,0,true)&&gate.Finish(start+50,true))throw new Exception("short pulse");}

@@ -326,7 +326,7 @@ partial class Forge{
   TextRenderer.DrawText(e.Graphics,label,c.Font,rect,active?teal:ink,TextFormatFlags.NoPrefix|TextFormatFlags.VerticalCenter|TextFormatFlags.SingleLine|TextFormatFlags.EndEllipsis|TextFormatFlags.NoPadding);
  }
  void Header(){
-  Text="Forge 1.37   /   Path of Exile 2";AutoScaleMode=AutoScaleMode.None;Font=Px(14);BackColor=bg;
+  Text="Forge 1.38   /   Path of Exile 2";AutoScaleMode=AutoScaleMode.None;Font=Px(14);BackColor=bg;
   FormBorderStyle=FormBorderStyle.Sizable;MaximizeBox=true;StartPosition=FormStartPosition.CenterScreen;AutoScroll=true;
   var area=Screen.FromPoint(Cursor.Position).WorkingArea;
   ClientSize=new Size(Math.Min(1080,area.Width-40),Math.Min(752,area.Height-70));MinimumSize=new Size(560,420);
@@ -336,7 +336,8 @@ partial class Forge{
   itemsPage=Place(new Panel(),0,69,1060,608);itemsPage.BackColor=bg;
   prefs=Place(new Panel(),0,69,1060,608);prefs.BackColor=bg;
   planPage=Place(new Panel(),0,69,1060,608);planPage.BackColor=bg;
-  status=Caption("",22,682,1016);status.Height=44;status.Font=Px(14);status.ForeColor=teal;
+  ActionBtn("Feedback",919,684,119,OpenFeedback);
+  status=Caption("",22,682,884);status.Height=44;status.Font=Px(14);status.ForeColor=teal;
   Workspace();host=itemsPage;
  }
  void Tab(bool planning,bool deferPlan=false){
@@ -464,9 +465,9 @@ partial class Forge{
   bool locked=(atlas.plan.fresh?p.LockedFresh:p.LockedNext)!=null;
   var full=routes.SelectedIndex<0||atlas.plan.routes.Count==0?null:atlas.plan.routes[routes.SelectedIndex];
   locked=locked&&!editingPath;
-  cancelPath.Visible=preset.Visible=editingPath;legend.Visible=!editingPath&&atlas.plan.fresh&&p.Passives.Length>0;
+  cancelPath.Visible=editingPath;preset.Visible=false;legend.Visible=!editingPath&&atlas.plan.fresh&&p.Passives.Length>0;
   lockRoute.Text=editingPath?"Save path":atlas.plan.fresh?"Replan zero":"Recalculate";lockRoute.Enabled=editingPath?full!=null:atlas.plan.fresh||atlas.plan.owned.Count>0&&atlas.plan.owned.Count<Plan.Limit;
-  routes.Enabled=editingPath;cancelPath.Enabled=editingPath;preset.Enabled=editingPath;
+  routes.Enabled=editingPath;cancelPath.Enabled=editingPath;preset.Enabled=false;
   atlas.route=null;progress.Text="ALLOCATION ORDER";
   budget.Enabled=full!=null;UpdateOutlook(full);
   if(full==null){

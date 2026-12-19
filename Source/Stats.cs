@@ -109,7 +109,7 @@ partial class Item{
   if(effects.Other.Count!=0||effects.Get("Mana leech %")!=6.44||effects.Get("Armour vs elemental %")!=29||effects.Get("Strike range %")!=25||effects.Get("Jagged Ground on slam %")!=25||effects.Get("Maximum block cap %")!=10)throw new Exception("effect coverage");
   var mitts=new Item(@"Item Class: Gloves
 Rarity: Rare
-Soul Mitts
+Training Wraps
 Spiral Wraps
 --------
 Evasion Rating: 116 (augmented)
@@ -136,14 +136,14 @@ Gain 3 Life per Enemy Hit with Attacks
 +20(17-20) to Intelligence
 { Suffix Modifier ""of Victory"" (Tier: 7) — Life }
 Gain 8(7-9) Life per enemy killed");
-  if(mitts.Other.Count!=0||mitts.Get("Life on hit")!=3||mitts.Get("Life on kill")!=8||mitts.Get("Req int")!=24||mitts.Get("Evasion Rating")!=116||mitts.Get("Energy Shield")!=36||mitts.Get("Mana")!=24||mitts.Get("Accuracy Rating")!=82||mitts.Get("Intelligence")!=20)throw new Exception("Soul Mitts");
+  if(mitts.Other.Count!=0||mitts.Get("Life on hit")!=3||mitts.Get("Life on kill")!=8||mitts.Get("Req int")!=24||mitts.Get("Evasion Rating")!=116||mitts.Get("Energy Shield")!=36||mitts.Get("Mana")!=24||mitts.Get("Accuracy Rating")!=82||mitts.Get("Intelligence")!=20)throw new Exception("Training Wraps");
   var gloveTest=new Profile{Focus="Damage"};
   gloveTest.Gear["Gloves"]=mitts.Raw.Replace("Gain 3 Life per Enemy Hit with Attacks","");
   string check=Compare(gloveTest,mitts,"Gloves");
   if(check.Contains("Unscored")||!check.Contains("Life on hit")||!check.Contains("Check equip requirements")||!check.Contains("Weighted change  +1.05 pts"))throw new Exception(check);
   var hits=new Item(mitts.Raw.Replace("Gain 3 Life per Enemy Hit with Attacks","+3 Life gained per Enemy Hit with Attacks\nGain 2(1-3) Mana per Enemy hit with Attacks\nGain 4 Life on Hit with Spells"));
   if(hits.Get("Life on hit")!=3||hits.Get("Mana on hit")!=2||hits.Get("Life on spell hit")!=4||hits.Other.Count!=0)throw new Exception("hit variants");
-  Console.WriteLine("Gear and Soul Mitts PASS");
+  Console.WriteLine("Gear and Training Wraps PASS");
  }
 }
 

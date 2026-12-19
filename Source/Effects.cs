@@ -25,7 +25,7 @@ class Effects{
   if(!string.IsNullOrEmpty(raw)&&raw.Contains("Item Class:"))return skills.Has("WeaponHit")&&System.Text.RegularExpressions.Regex.IsMatch(raw,@"(?im)^Item Class: (?:One[- ]Hand(?:ed)? |Two[- ]Hand(?:ed)? )?"+(tag=="Quarterstaff"?"Quartersta(?:ff|ves)":tag)+@"s?\s*$");
   return skills.Has(tag)||tag=="Dagger"&&skills.Has("Dagger & Trap")&&skills.Has("WeaponHit")&&!skills.Has("Trap");
  }
- public static string[] initialPicks={"28370=Str","48635=Str","52125=Str","54099=Str","56608=Str","21755=Dex","54282=Dex","56978=Dex","7741=Dex","63526=Int","2847=Int"};
+
  public Effects(IEnumerable<int> ids,string[] picks=null,Profile profile=null){
  current=profile;if(profile!=null)model=Skills.Of(profile);
  foreach(int id in ids.Distinct()){
@@ -113,27 +113,27 @@ partial class Forge{
  bool appliedScan=false;
  using(var form=new Form{Text="Forge    /    Passive effects",ClientSize=new Size(830,594),BackColor=bg,ForeColor=ink,Font=Font,StartPosition=FormStartPosition.CenterParent}){
  var choose=new ComboBox{DropDownStyle=ComboBoxStyle.DropDownList,Left=16,Top=14,Width=505};
- choose.Items.AddRange(new[]{"Example Duelist  /  53 matched main-tree points","This session's F5 scans  /  "+map.Connected().Length+" connected points","Saved selection  /  "+p.Passives.Length+" points","Disable passive adjustments"});
+ choose.Items.AddRange(new[]{"This session's F5 scans  /  "+map.Connected().Length+" connected points","Saved selection  /  "+p.Passives.Length+" points","Disable passive adjustments"});
  var report=new TextBox{ReadOnly=true,Multiline=true,ScrollBars=ScrollBars.Vertical,Left=16,Top=58,Width=798,Height=468,BackColor=panel,ForeColor=ink};
  var apply=new Button{Text="Apply to "+profiles.Text,FlatStyle=FlatStyle.Flat,Bounds=new Rectangle(540,12,274,34)};
  var hint=new Label{Text=check?"Apply updates your points and recalculates the next steps. An existing path stays saved until you choose Save path.":"Choose your class start in Abilities. Scan from the centre. Conditional effects, attribute choices and ascendancy skills are listed separately or omitted. Rescan after changing points.",Bounds=new Rectangle(16,536,798,56)};
  form.Controls.AddRange(new Control[]{choose,report,apply,hint});
  int[] ids=new int[0];string[] picks=null;
  choose.SelectedIndexChanged+=(o,e)=>{
- ids=new[]{Node.initial,map.Connected(),Node.Connected(p.Passives,Skills.Zone(p)),new int[0]}[choose.SelectedIndex];
- apply.Enabled=(choose.SelectedIndex!=0||p.StartZone==0)&&ids.Length>0||choose.SelectedIndex==3;
- picks=new[]{Effects.initialPicks,map.Picks(),p.Picks,new string[0]}[choose.SelectedIndex];var eff=new Effects(ids,picks,p);
- if(choose.SelectedIndex==1){
+ ids=new[]{map.Connected(),Node.Connected(p.Passives,Skills.Zone(p)),new int[0]}[choose.SelectedIndex];
+ apply.Enabled=ids.Length>0||choose.SelectedIndex==2;
+ picks=new[]{map.Picks(),p.Picks,new string[0]}[choose.SelectedIndex];var eff=new Effects(ids,picks,p);
+ if(choose.SelectedIndex==0){
   var seen=picks.Where(v=>ids.Any(i=>v.StartsWith(i+"="))).ToArray();
   picks=seen.Concat(p.Picks.Where(v=>ids.Any(i=>v.StartsWith(i+"="))&&!seen.Any(t=>t.Split('=')[0]==v.Split('=')[0]))).ToArray();
   eff=new Effects(ids,picks,p);
   if(map.tiles.Any(t=>t.weak)){apply.Enabled=false;hint.Text="Preview only. Start a new scan at 1920 x 1080 or higher, 16:9.";}
  }
- report.Text=((choose.SelectedIndex==1?ScanDiff(p,ids,picks):"")+eff.Report()+"\n"+eff.review+" lines require context or judgement." +"\n\nSCORE INPUTS\nWeapon and added damage, attack speed, accuracy, armour, evasion, energy shield, mana, block, base crit, stun and life recovery affect matching item changes. Rates are percentages except flat bonuses and per-attribute values.\n\nOTHER EFFECTS\nRecent kill/hit, electrocuted target, shocked ground, ailment, parry, efficiency, flasks and choices do not directly change the score. Choice is the total unassigned attribute budget. Open Effect rules for conditional lines and route values. Totals outside SCORE INPUTS are for reference only. Socket counts exclude jewel contents. Spell and elemental bonuses affect matching flat spell damage.\n\nMATCHED NODES\n"+string.Join("\n",ids.Where(i=>Node.index.ContainsKey(i)).OrderBy(i=>Node.index[i].y).Select(i=>i+"  "+Node.index[i].name+"   "+Plan.info[i][2]+"\n     "+string.Join("   ",Node.index[i].effects.Split(';').Select(v=>v.StartsWith("Rule=")?Mechanic.all[int.Parse(v.Substring(5))].Status(p,Skills.Of(p)):v)).Replace("Choice",picks.Where(x=>x.StartsWith(i+"=")).Select(x=>x.Split('=')[1]).FirstOrDefault()??"Choice").Replace(";","   ")))).Replace("\n","\r\n");};
- choose.Enabled=!check;choose.SelectedIndex=check?1:2;if(check)apply.Text="Apply and recalculate";
+ report.Text=((choose.SelectedIndex==0?ScanDiff(p,ids,picks):"")+eff.Report()+"\n"+eff.review+" lines require context or judgement." +"\n\nSCORE INPUTS\nWeapon and added damage, attack speed, accuracy, armour, evasion, energy shield, mana, block, base crit, stun and life recovery affect matching item changes. Rates are percentages except flat bonuses and per-attribute values.\n\nOTHER EFFECTS\nRecent kill/hit, electrocuted target, shocked ground, ailment, parry, efficiency, flasks and choices do not directly change the score. Choice is the total unassigned attribute budget. Open Effect rules for conditional lines and route values. Totals outside SCORE INPUTS are for reference only. Socket counts exclude jewel contents. Spell and elemental bonuses affect matching flat spell damage.\n\nMATCHED NODES\n"+string.Join("\n",ids.Where(i=>Node.index.ContainsKey(i)).OrderBy(i=>Node.index[i].y).Select(i=>i+"  "+Node.index[i].name+"   "+Plan.info[i][2]+"\n     "+string.Join("   ",Node.index[i].effects.Split(';').Select(v=>v.StartsWith("Rule=")?Mechanic.all[int.Parse(v.Substring(5))].Status(p,Skills.Of(p)):v)).Replace("Choice",picks.Where(x=>x.StartsWith(i+"=")).Select(x=>x.Split('=')[1]).FirstOrDefault()??"Choice").Replace(";","   ")))).Replace("\n","\r\n");};
+ choose.Enabled=!check;choose.SelectedIndex=check?0:1;if(check)apply.Text="Apply and recalculate";
  apply.Click+=(o,e)=>Safe(()=>{var before=p.Passives;var old=p.Picks;
- if(choose.SelectedIndex==1&&before.Except(ids).Any()&&MessageBox.Show(form,"This removes "+before.Except(ids).Count()+" saved points. Have you covered every branch and confirmed these removals?","Replace saved points",MessageBoxButtons.YesNo,MessageBoxIcon.Warning,MessageBoxDefaultButton.Button2)!=DialogResult.Yes)return;
- if(choose.SelectedIndex==1){
+ if(choose.SelectedIndex==0&&before.Except(ids).Any()&&MessageBox.Show(form,"This removes "+before.Except(ids).Count()+" saved points. Have you covered every branch and confirmed these removals?","Replace saved points",MessageBoxButtons.YesNo,MessageBoxIcon.Warning,MessageBoxDefaultButton.Button2)!=DialogResult.Yes)return;
+ if(choose.SelectedIndex==0){
   ApplyScanned(map,ids,picks);appliedScan=true;form.Close();return;
  }
  p.Picks=picks;p.Passives=ids.ToArray();try{Save();}catch{p.Passives=before;p.Picks=old;throw;}LiveBuild(true);if(plannerActive)Replan();status.Text=ids.Length+" passive nodes applied.";form.Close();});

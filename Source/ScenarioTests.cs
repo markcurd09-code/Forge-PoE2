@@ -15,7 +15,7 @@ partial class Forge {
   build.Gear["Ring 1"]=ring28;
   build.Gear["Shield"]="Item Class: Targes\nRarity: Unique\nArvil's Wheel\nHardwood Targe\n--------\nBlock chance: 28% (augmented)\nArmour: 19 (augmented)\nEvasion Rating: 13 (augmented)";
   build.Gear["Weapon"]="Item Class: One Hand Swords\nRarity: Rare\nTest\nSword\n--------\nPhysical Damage: 20-30";
-  var more=new Dictionary<string,int>{{"@Strength",108},{"@Dexterity",79},{"@Intelligence",17},{"@Mana",331},{"@Life",859},{"@Level",44}};
+  var more=new Dictionary<string,int>{{"@Strength",108},{"@Dexterity",79},{"@Intelligence",17},{"@Mana",350},{"@Life",1000},{"@Level",45}};
   if(SheetNumber("59","58",3000)!=null||SheetNumber("59","59",3000)!=59||SheetNumber("59%","59%",3000)!=null)throw new Exception("Sheet agreement");
   Func<int,double> first=k=>Scenario.index[k].Evaluate(build)[0];
   if(Scenario.index[31172].Evaluate(build)!=null||first(45599)!=28||first(10500)!=42||first(9290)!=8||first(60764)!=10||first(51850)!=3.8&&Math.Abs(first(51850)-3.8)>.001)throw new Exception("Gear baselines");
@@ -24,7 +24,7 @@ partial class Forge {
   build.Gear.Remove("Amulet");
   var beforeScan=new Snapshot(build);
   build.SheetTotals=Baselines(build,more);
-  if(first(31172)!=3||first(16618)!=6||first(19044)!=9||Math.Abs(first(52880)-17.18)>.001||Scenario.index[31172].Evaluate(build,"Ring 1",new Item(ring28.Replace("+5 ","+6 ")))[0]!=4)throw new Exception("F7 recalculation");
+  if(first(31172)!=3||first(16618)!=6||first(19044)!=9||Math.Abs(first(52880)-20)>.001||Scenario.index[31172].Evaluate(build,"Ring 1",new Item(ring28.Replace("+5 ","+6 ")))[0]!=4)throw new Exception("F7 recalculation");
   build.SheetTotals["@Block"]=39-Scenario.Gear(build,"@Block");
   if(first(45599)!=39)throw new Exception("Sheet block");
   beforeScan.Apply(build);if(Scenario.index[31172].Evaluate(build)!=null)throw new Exception("Undo sheet");

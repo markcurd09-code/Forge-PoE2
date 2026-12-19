@@ -199,7 +199,7 @@ partial class Forge{
  static void TestAdvice(){
   string oldFile=file;file=Path.Combine(Path.GetTempPath(),"forge-check-"+Guid.NewGuid()+".json");
   try{using(var f=new Forge(true)){
-   var q=f.p;q.Ring="Ring 2";q.Known=true;q.ChaosKnown=true;q.Res=new[]{32,-10,-10};q.Combo=true;
+   var q=f.p;q.Ring="Ring 2";q.Known=true;q.ChaosKnown=true;q.Res=new[]{32,-10,5};q.Combo=true;
    string ring="Item Class: Rings\nRarity: Rare\nNew Star\nGold Ring\n--------\n+15% to Cold Resistance";
    var item=new Item(ring);q.Gear["Ring 2"]=ring.Replace("New Star","Old Star");
    q.Gear["Ring 1"]=ring.Replace("New Star","Other Star");
@@ -209,7 +209,7 @@ partial class Forge{
    if(f.pending.Valid(q,f.generation,f.pending.until,game)||f.pending.Valid(new Profile(),f.generation,1,game)||f.pending.Valid(q,f.generation+1,1,game))throw new Exception("stale");
    f.ConfirmSwap(new IntPtr(55));if(!q.Gear["Ring 2"].Contains("Old Star"))throw new Exception("focus");
    f.Offer(item,item.Target(q),game);f.ConfirmSwap(game);f.ConfirmSwap(game);
-   var saved=f.json.Deserialize<Dictionary<string,Profile>>(File.ReadAllText(file))["Duelist"];
+   var saved=f.json.Deserialize<Dictionary<string,Profile>>(File.ReadAllText(file))["New character"];
    if(saved.Gear["Ring 2"]!=ring||!saved.Gear["Ring 1"].Contains("Other Star")||!saved.Known||f.pending!=null||saved.Res[1]!=-10)throw new Exception("confirmed");
    if(f.Offer(item,"Ring 2",game))throw new Exception("identical");
    f.UndoSwap();if(!q.Gear["Ring 2"].Contains("Old Star"))throw new Exception("undo");

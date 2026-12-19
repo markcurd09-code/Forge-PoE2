@@ -235,7 +235,7 @@ partial class Forge{
   try{using(var f=new Forge(true)){
    var data=new[]{113,-5,82,12};
    f.ApplyScan(data,null);
-   f.pop.Frame.Save("saved.png");var saved=f.json.Deserialize<Dictionary<string,Profile>>(System.IO.File.ReadAllText(file))["Duelist"];
+   f.pop.Frame.Save("saved.png");var saved=f.json.Deserialize<Dictionary<string,Profile>>(System.IO.File.ReadAllText(file))["New character"];
    if(!saved.Known||!saved.ChaosKnown||!new Snapshot(saved).totals.SequenceEqual(data)||!f.known.Checked||f.res[1].Value!=-5||f.chaos.Value!=12)throw new Exception("save");
    try{f.ApplyScan(new[]{1,2},null);throw new Exception("partial");}catch(ArgumentException){}
    if(f.p.Res[0]!=113)throw new Exception("partial overwrite");

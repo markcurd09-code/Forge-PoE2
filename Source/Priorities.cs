@@ -264,7 +264,7 @@ partial class Forge{
   var saved=serializer.Deserialize<Profile>(serializer.Serialize(q));
   if(saved.Single!="Armour"||saved.Share.Sum()!=100||saved.Rank[2]!="Lightning damage")throw new Exception("Save");
   using(var f=new Forge(true)){
-   f.OpenPrefs();f.shares[0].Value=60;if(!f.applyPrefs.Enabled||f.p.Share.Sum()!=100||f.p.Share[0]!=60)throw new Exception("Rebalance");
+   f.OpenPrefs();f.strategy.SelectedItem="Top 3";f.shares[0].Value=60;if(!f.applyPrefs.Enabled||f.p.Share.Sum()!=100||f.p.Share[0]!=60)throw new Exception("Rebalance");
    f.shares[0].Value=50;f.chooseStat[1].SelectedIndex=0;if(!f.applyPrefs.Enabled||f.p.Rank.Distinct().Count()!=3)throw new Exception("Duplicate");
    f.strategy.SelectedItem="Single stat";if(!f.applyPrefs.Enabled||f.chooseStat[1].Enabled)throw new Exception("Single");
    f.pop.Dispose();
@@ -290,7 +290,7 @@ partial class Forge{
    f.shares[0].Value=98;f.shares[2].Value=45;
    if(q.Share.Sum()!=100||q.Share.Min()<1||q.Share[2]!=45)throw new Exception("Boundary");
    f.strategy.SelectedItem="Single stat";f.chooseStat[0].SelectedItem="Block";
-   var copy=f.json.Deserialize<Dictionary<string,Profile>>(System.IO.File.ReadAllText(file))["Duelist"];
+   var copy=f.json.Deserialize<Dictionary<string,Profile>>(System.IO.File.ReadAllText(file))["New character"];
    if(copy.Single!="Block"||copy.Focus!="Single stat"||copy.LastCandidate!=Sample(1)||!copy.Known||copy.Res[2]!=-4||!copy.LockedNext.SequenceEqual(q.LockedNext))throw new Exception("Build persistence");
    f.UndoBuild();if(original!=f.json.Serialize(q))throw new Exception("Build restore");
    f.prefs.Parent=null;f.prefs.CreateControl();

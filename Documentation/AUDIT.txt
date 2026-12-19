@@ -1,4 +1,7 @@
-﻿FORGE 1.37   /   ROUTE FORECAST
+﻿FORGE 1.38   /   COMMUNITY EDITION
+Isolated profile storage, no imported tree or preset equipment. Offline tests verify blank state, screenshot resizing, message field limits and payload selection. Delivery requires a configured mail service.
+
+FORGE 1.37   /   ROUTE FORECAST
 Preview uses the full selected order and the existing Effects model. Weapon totals are isolated estimates. They omit gear-wide additive bonuses, actual rotation timing, support multipliers and crit outcomes. Gear defence estimates include tree scaling and flat values. Resistance totals cover direct unconditional lines only. Saved branch history is not reconstructed. The step list is the reference for conditional and unmodelled changes.
 
 FORGE 1.36   /   RESCAN CONTINUATION

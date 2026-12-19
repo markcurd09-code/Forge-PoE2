@@ -37,7 +37,7 @@ partial class Forge {
   duelist=Place(new CheckBox{Text="Include F5 scan",Font=Px(15)},48,353,165,34);guideZone=Box(Skills.zones,214,353,315);guideZone.SelectedIndex=0;
   choices=Caption("",48,396,488,13);choices.Height=78;choices.ForeColor=teal;
   character.TextChanged+=(s,e)=>{if(introNote!=null&&character.Text.Length>0)introNote.Text="Creates a separate profile. Your existing characters stay unchanged.";};
-  build[0].Checked=true;
+  build[4].Checked=true;
   ActionBtn("Start new setup",48,480,214,StartGuide,true);
   Caption("BEFORE YOU START",554,86,452);
   var how=Caption("1    Run PoE 2 in borderless windowed mode.\n      Use English item text and equip your gear.\n\n2    Start setup, then Alt+Tab to PoE 2.\n      Keep Forge running in the background.\n\n3    Follow the card in the game. Return here\n      with Alt+Tab to go back, skip or pause.",554,117,466,14);
@@ -237,7 +237,7 @@ partial class Forge {
   string original=file;file=System.IO.Path.Combine(System.IO.Path.GetTempPath(),Guid.NewGuid()+".json");
   try{using(var f=new Forge(true)){
    var prior=f.json.Serialize(f.p);f.adviceReady=f.treeKeyOK=f.resKeyOK=true;
-   f.OpenGuide();f.character.Text="Duelist";f.StartGuide();
+   f.OpenGuide();f.character.Text="New character";f.StartGuide();
    if(f.guiding)throw new Exception("Reused profile");
    f.character.Text="Rowan";f.build[3].Checked=true;
    f.guide.Parent=null;f.guide.CreateControl();
@@ -259,7 +259,7 @@ partial class Forge {
    if(f.stage!="Resistances"||!f.p.Known||!f.feedback.Contains("77%"))throw new Exception("Totals");
    f.AdvanceGuide();if(f.stage!="Passive tree")throw new Exception("Tree");
    f.AdvanceGuide();f.AdvanceGuide();
-   if(f.guideOpen||f.guiding||f.p.GuideStep!=-1||prior!=f.json.Serialize(f.db["Duelist"]))throw new Exception("Complete");
+   if(f.guideOpen||f.guiding||f.p.GuideStep!=-1||prior!=f.json.Serialize(f.db["New character"]))throw new Exception("Complete");
    f.OpenGuide();f.build[1].Checked=true;f.character.Text="New player";f.StartGuide();
    if(f.p.Combo!=false||GuideSlots(f.p).Contains("Passive tree")||f.p.Gear.Count!=0||f.p.Rank[0]!="Elemental damage")throw new Exception("Standard");
    f.CloseGuide();f.pop.Dispose();f.coach.Dispose();f.guideTimer.Dispose();

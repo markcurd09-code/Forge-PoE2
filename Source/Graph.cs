@@ -9,7 +9,7 @@ class Node {
  public static Node Parse(string l){var a=l.Split('\t');return new Node{id=int.Parse(a[0]),x=(int)Math.Round(.144*int.Parse(a[1])),y=(int)Math.Round(.144*int.Parse(a[2])),r=a[3]=="2"?16:a[3]=="1"?10:6,name=a[4],effects=a[5],links=a[6].Split(new[]{','},StringSplitOptions.RemoveEmptyEntries).Select(int.Parse).ToArray()};}
  public static Node[] all=Read();
  static Node[] Read(){using(var sr=new StreamReader(typeof(Node).Assembly.GetManifestResourceStream("nodes.tsv")))return sr.ReadToEnd().Split(new[]{'\r','\n'},StringSplitOptions.RemoveEmptyEntries).Select(Parse).ToArray();}
- public static int[] initial={59779,59915,11311,97,2455,38057,52442,14254,48588,7741,34061,13081,56910,44605,47150,44836,14926,50609,11916,8092,59028,41210,43578,28370,63526,29558,20827,31869,48635,44330,16538,5108,9217,47733,61281,21755,19223,9825,12526,934,56608,56978,7275,8875,23724,38270,54282,29402,4046,50687,52125,54099,2847};
+ public static int[] initial={59779,59915};
  public static Dictionary<int,Node> index=all.ToDictionary(n=>n.id);
  public static int[] Connected(IEnumerable<int> ids,int zone=0){
  var set=new HashSet<int>(ids.Where(index.ContainsKey));var reached=new HashSet<int>(Skills.starts[zone]);reached.IntersectWith(set);

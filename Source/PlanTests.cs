@@ -9,7 +9,7 @@ partial class Forge {
   if(choices.Length!=305||choices.Any(id=>!Plan.IsChoice(id)))throw new Exception("Choice coverage");
   var p=new Profile{Passives=new int[0],Abilities=new[]{"Charged Slash"}};
   p.ScenarioInputs["@Strength"]=80;p.ScenarioInputs["@Dexterity"]=59;p.ScenarioInputs["@Intelligence"]=17;
-  p.Gear["Gloves"]="Item Class: Gloves\nRarity: Rare\nSoul Mitts\nSpiral Wraps\n--------\nRequires: Level 33, 24 Dex, 24 (unmet) Int";
+  p.Gear["Gloves"]="Item Class: Gloves\nRarity: Rare\nTraining Wraps\nSpiral Wraps\n--------\nRequires: Level 33, 24 Dex, 24 (unmet) Int";
   Func<int[],Plan.Pathway> simulate=ids=>{
    var route=new Plan.Pathway{ids=ids,label="Recommended"};
    new Plan.Allocation(p,false,Skills.Of(p),false).Fill(route);return route;
@@ -100,7 +100,7 @@ partial class Forge {
      }
      var ids=f.atlas.plan.routes.Last().ids;
      f.StorePath(m==1,plan.routes.Last());f.editingPath=false;f.Replan();
-     var copy=f.json.Deserialize<Dictionary<string,Profile>>(System.IO.File.ReadAllText(file))["Duelist"];
+     var copy=f.json.Deserialize<Dictionary<string,Profile>>(System.IO.File.ReadAllText(file))["New character"];
      copy.Focus="Defence";copy.Combo=false;
      if(!new Plan(copy,123,false,m==1).routes.Single().ids.SequenceEqual(ids))throw new Exception("Lock");
      if(m==0){
@@ -131,7 +131,7 @@ partial class Forge {
        !p.LockedFresh.SequenceEqual(simBefore)||!f.setupLabel.Text.Contains("Recalculated"))throw new Exception("Rescan after zero-based mode");
     p.LockedNext=routeBefore;
     f.ApplyScanned(map,update,savedPicks);
-    var stored=f.json.Deserialize<Dictionary<string,Profile>>(System.IO.File.ReadAllText(file))["Duelist"];
+    var stored=f.json.Deserialize<Dictionary<string,Profile>>(System.IO.File.ReadAllText(file))["New character"];
     if(stored.PathFresh()||!stored.Passives.SequenceEqual(update)||!stored.LockedNext.SequenceEqual(routeBefore)||
        !f.editingPath||!f.atlas.plan.routes.SelectMany(r=>r.ids).Any()||
        f.atlas.plan.routes.Any(r=>r.ids.Intersect(update).Any()))throw new Exception("Rescan changed saved path or reused allocated points");
